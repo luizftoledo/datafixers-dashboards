@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-11-28T21:24:06.111405+00:00",
+  "generated_at": "2026-11-29T21:29:00.895566+00:00",
   "counts": {
-    "items": 100,
-    "domains": 28,
+    "items": 45,
+    "domains": 19,
     "categories": {
-      "reportagem_autoral": 69,
-      "republicacao": 1,
-      "eco_repercussao": 2,
-      "citacao_fonte": 1,
-      "mencao": 9,
+      "reportagem_autoral": 26,
+      "republicacao": 0,
+      "eco_repercussao": 0,
+      "citacao_fonte": 0,
+      "mencao": 1,
       "entrevista": 1,
       "palestra_curso": 0,
       "perfil_bio": 17
     },
     "recent": {
       "last_1_day": 0,
-      "last_7_days": 2,
-      "last_30_days": 8
+      "last_7_days": 1,
+      "last_30_days": 4
     }
   },
   "date_range": {
-    "min": "2017-11-08",
+    "min": "2021-02-06",
     "max": "2026-11-26"
   },
   "methodology": {
@@ -36,34 +36,31 @@
         "known_external_sources": 48
       },
       "searches": {
-        "google-news-rss:\"Luiz Fernando Toledo\"": 40,
-        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 1,
-        "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 6,
-        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 18
+        "google-news-rss:\"Luiz Fernando Toledo\"": 0,
+        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 0,
+        "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 0,
+        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 0
       }
     },
     "enrich": {
-      "fetched": 73,
-      "reused": 32,
-      "kept": 100,
-      "dropped": 5,
+      "fetched": 30,
+      "reused": 18,
+      "kept": 45,
+      "dropped": 3,
       "categories": {
         "perfil_bio": 17,
-        "reportagem_autoral": 69,
-        "mencao": 9,
-        "entrevista": 1,
-        "republicacao": 1,
-        "citacao_fonte": 1,
-        "eco_repercussao": 2
+        "reportagem_autoral": 26,
+        "mencao": 1,
+        "entrevista": 1
       },
       "domains": {
-        "bbc.com": 62,
+        "bbc.com": 25,
         "intercept.com.br": 1,
         "piaui.folha.uol.com.br": 1,
         "apublica.org": 3,
         "ojoioeotrigo.com.br": 1,
-        "estadao.com.br": 4,
-        "g1.globo.com": 2,
+        "estadao.com.br": 1,
+        "g1.globo.com": 1,
         "escavador.com": 1,
         "icfj.org": 1,
         "devstudies.cam.ac.uk": 1,
@@ -75,16 +72,7 @@
         "repositorio.fgv.br": 1,
         "talks.ox.ac.uk": 1,
         "cima.ned.org": 1,
-        "scielo.br": 1,
-        "www1.folha.uol.com.br": 1,
-        "sbtnews.sbt.com.br": 1,
-        "piaui.uol.com.br": 5,
-        "latamjournalismreview.org": 1,
-        "cartacapital.com.br": 1,
-        "jornaldiadia.com.br": 1,
-        "abraji.org.br": 1,
-        "cnnbrasil.com.br": 2,
-        "gaz.com.br": 1
+        "scielo.br": 1
       },
       "errors": [
         {
