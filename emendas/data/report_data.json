@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T21:14:49.152252+00:00",
-  "snapshot_date": "2026-11-29",
+  "generated_at": "2026-12-01T03:45:33.039033+00:00",
+  "snapshot_date": "2026-12-01",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 29179795600.25,
     "total_pago": 39320282529.37
   },
-  "run_date": "2026-11-29",
+  "run_date": "2026-12-01",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "26/11/2026",
+      "base_siafi_date": "28/11/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49722539278.0,
         "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 42086319588.0,
-        "liquidado": 30036573239.0,
-        "pago": 28803382103.0
+        "empenhado": 42140283158.0,
+        "liquidado": 30118957732.0,
+        "pago": 29548218729.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 24181714547.0,
-            "liquidado": 19274205590.0,
-            "pago": 18376231295.0
+            "empenhado": 24199988120.0,
+            "liquidado": 19346296540.0,
+            "pago": 19038347518.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11176561619.0,
             "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7743544115.0,
-            "liquidado": 5170182096.0,
-            "pago": 4954953194.0
+            "empenhado": 7743565311.0,
+            "liquidado": 5170841100.0,
+            "pago": 4978539816.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11985052517.0,
             "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10161060926.0,
-            "liquidado": 5592185553.0,
-            "pago": 5472197614.0
+            "empenhado": 10196729727.0,
+            "liquidado": 5601820092.0,
+            "pago": 5531331395.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "26/11/2026",
+      "base_siafi_date": "28/11/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -3582,7 +3582,7 @@
         },
         {
           "author": "JOAO LEAO",
-          "party": "PP",
+          "party": "Nao identificado",
           "empenhado": 1514700.0
         },
         {
@@ -3597,22 +3597,22 @@
         },
         {
           "author": "ROGERIO CORREIA",
-          "party": "PT",
+          "party": "Nao identificado",
           "empenhado": 425500.0
         },
         {
           "author": "REIMONT",
-          "party": "PT",
+          "party": "Nao identificado",
           "empenhado": 400000.0
         },
         {
           "author": "MARANGONI",
-          "party": "PODE",
+          "party": "Nao identificado",
           "empenhado": 400000.0
         },
         {
           "author": "TALIRIA PETRONE",
-          "party": "PSOL",
+          "party": "Nao identificado",
           "empenhado": 400000.0
         },
         {
@@ -3627,17 +3627,17 @@
         },
         {
           "author": "WALDENOR PEREIRA",
-          "party": "PT",
+          "party": "Nao identificado",
           "empenhado": 359000.0
         },
         {
           "author": "KIM KATAGUIRI",
-          "party": "MISSÃO",
+          "party": "Nao identificado",
           "empenhado": 354550.18
         },
         {
           "author": "PEDRO CAMPOS",
-          "party": "PSB",
+          "party": "Nao identificado",
           "empenhado": 320835.57
         },
         {
@@ -3647,12 +3647,12 @@
         },
         {
           "author": "NELY AQUINO",
-          "party": "PODE",
+          "party": "Nao identificado",
           "empenhado": 297000.0
         },
         {
           "author": "BIA KICIS",
-          "party": "PL",
+          "party": "Nao identificado",
           "empenhado": 294000.0
         }
       ],
@@ -4257,7 +4257,7 @@
       }
     },
     "party_lookup": {
-      "camara_mapeados": 513,
+      "camara_mapeados": 0,
       "senado_mapeados": 81
     }
   },
@@ -6597,6 +6597,17 @@
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-11-28",
       "interval_days": 1,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-01",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 344496016027.02,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-11-29",
+      "interval_days": 2,
       "source_changed": false
     }
   ],
@@ -9080,7 +9091,17 @@
       "empenhado": 42086319588.0,
       "liquidado": 30036573239.0,
       "pago": 28803382103.0
+    },
+    {
+      "date": "2026-12-01",
+      "last_update": "",
+      "base_siafi_date": "28/11/2026",
+      "dotacao_inicial_emenda": 49722539278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 42140283158.0,
+      "liquidado": 30118957732.0,
+      "pago": 29548218729.0
     }
   ],
-  "updated_at": "2026-11-29T21:14:49.152252+00:00"
+  "updated_at": "2026-12-01T03:45:33.039033+00:00"
 }
