@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:45:33.039033+00:00",
-  "snapshot_date": "2026-12-01",
+  "generated_at": "2026-12-02T11:43:51.451860+00:00",
+  "snapshot_date": "2026-12-02",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 29179795600.25,
     "total_pago": 39320282529.37
   },
-  "run_date": "2026-12-01",
+  "run_date": "2026-12-02",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "28/11/2026",
+      "base_siafi_date": "30/11/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49722539278.0,
         "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 42140283158.0,
-        "liquidado": 30118957732.0,
-        "pago": 29548218729.0
+        "empenhado": 42175396928.0,
+        "liquidado": 30939639279.0,
+        "pago": 29626462383.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 24199988120.0,
-            "liquidado": 19346296540.0,
-            "pago": 19038347518.0
+            "empenhado": 24224949807.0,
+            "liquidado": 20142429192.0,
+            "pago": 19112010141.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11176561619.0,
             "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7743565311.0,
-            "liquidado": 5170841100.0,
-            "pago": 4978539816.0
+            "empenhado": 7743393521.0,
+            "liquidado": 5176621631.0,
+            "pago": 4979067902.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11985052517.0,
             "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10196729727.0,
-            "liquidado": 5601820092.0,
-            "pago": 5531331395.0
+            "empenhado": 10207053600.0,
+            "liquidado": 5620588456.0,
+            "pago": 5535384340.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "28/11/2026",
+      "base_siafi_date": "30/11/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -3582,7 +3582,7 @@
         },
         {
           "author": "JOAO LEAO",
-          "party": "Nao identificado",
+          "party": "PP",
           "empenhado": 1514700.0
         },
         {
@@ -3597,22 +3597,22 @@
         },
         {
           "author": "ROGERIO CORREIA",
-          "party": "Nao identificado",
+          "party": "PT",
           "empenhado": 425500.0
         },
         {
           "author": "REIMONT",
-          "party": "Nao identificado",
+          "party": "PT",
           "empenhado": 400000.0
         },
         {
           "author": "MARANGONI",
-          "party": "Nao identificado",
+          "party": "PODE",
           "empenhado": 400000.0
         },
         {
           "author": "TALIRIA PETRONE",
-          "party": "Nao identificado",
+          "party": "PSOL",
           "empenhado": 400000.0
         },
         {
@@ -3627,17 +3627,17 @@
         },
         {
           "author": "WALDENOR PEREIRA",
-          "party": "Nao identificado",
+          "party": "PT",
           "empenhado": 359000.0
         },
         {
           "author": "KIM KATAGUIRI",
-          "party": "Nao identificado",
+          "party": "MISSÃO",
           "empenhado": 354550.18
         },
         {
           "author": "PEDRO CAMPOS",
-          "party": "Nao identificado",
+          "party": "PSB",
           "empenhado": 320835.57
         },
         {
@@ -3647,12 +3647,12 @@
         },
         {
           "author": "NELY AQUINO",
-          "party": "Nao identificado",
+          "party": "PODE",
           "empenhado": 297000.0
         },
         {
           "author": "BIA KICIS",
-          "party": "Nao identificado",
+          "party": "PL",
           "empenhado": 294000.0
         }
       ],
@@ -3748,7 +3748,7 @@
     "apoiamento": {
       "available": true,
       "year": 2026,
-      "rows_processed": 39075,
+      "rows_processed": 39832,
       "top_supporters": [
         {
           "supporter": "PEDRO LUCAS FERNANDES",
@@ -3756,7 +3756,7 @@
           "empenhado": 300221568.96,
           "pago": 167719641.12,
           "authors_count": 7,
-          "share_empenhado": 0.013284099100803259,
+          "share_empenhado": 0.013279383097991641,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3778,7 +3778,7 @@
           "empenhado": 265885329.63,
           "pago": 204991808.13,
           "authors_count": 6,
-          "share_empenhado": 0.01176480117830992,
+          "share_empenhado": 0.011760624543145276,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3800,7 +3800,7 @@
           "empenhado": 253247402.51,
           "pago": 162601919.27,
           "authors_count": 7,
-          "share_empenhado": 0.011205602594169629,
+          "share_empenhado": 0.011201624480716923,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3822,7 +3822,7 @@
           "empenhado": 231146022.01,
           "pago": 164891500.52,
           "authors_count": 7,
-          "share_empenhado": 0.010227668430932748,
+          "share_empenhado": 0.010224037494976117,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3844,7 +3844,7 @@
           "empenhado": 206812470.11,
           "pago": 109142114.71,
           "authors_count": 6,
-          "share_empenhado": 0.009150965927398742,
+          "share_empenhado": 0.009147717232796636,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -3866,7 +3866,7 @@
           "empenhado": 200203562.52,
           "pago": 158026289.52,
           "authors_count": 8,
-          "share_empenhado": 0.008858537293181232,
+          "share_empenhado": 0.008855392413994134,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3888,7 +3888,7 @@
           "empenhado": 177807859.98,
           "pago": 97883151.1,
           "authors_count": 6,
-          "share_empenhado": 0.007867580071139968,
+          "share_empenhado": 0.007864786992779548,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -3910,7 +3910,7 @@
           "empenhado": 174677430.13,
           "pago": 112742538.31,
           "authors_count": 6,
-          "share_empenhado": 0.007729065904754231,
+          "share_empenhado": 0.007726322000462234,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3929,10 +3929,10 @@
         {
           "supporter": "PROFESSORA DORINHA SEABRA",
           "group": "Parlamentar",
-          "empenhado": 166338434.99,
+          "empenhado": 166825763.99,
           "pago": 87083093.27,
           "authors_count": 6,
-          "share_empenhado": 0.007360084961031177,
+          "share_empenhado": 0.007379027557255587,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -3940,7 +3940,7 @@
             },
             {
               "author": "COM. DESENV REGIONAL E TURISMO",
-              "empenhado": 56607930.23
+              "empenhado": 57095259.23
             },
             {
               "author": "COM. AGRICULTURA E REFORMA AGRARIA",
@@ -3954,7 +3954,7 @@
           "empenhado": 163262257.99,
           "pago": 77731846.13,
           "authors_count": 8,
-          "share_empenhado": 0.0072239713557989815,
+          "share_empenhado": 0.007221406765685156,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3976,7 +3976,7 @@
           "empenhado": 155486928.06,
           "pago": 76368203.64,
           "authors_count": 8,
-          "share_empenhado": 0.006879931273371316,
+          "share_empenhado": 0.00687748882131019,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3998,7 +3998,7 @@
           "empenhado": 140182297.74,
           "pago": 61196206.68,
           "authors_count": 7,
-          "share_empenhado": 0.006202737337651374,
+          "share_empenhado": 0.006200535296963321,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4020,7 +4020,7 @@
           "empenhado": 136288881.76,
           "pago": 72484953.32,
           "authors_count": 5,
-          "share_empenhado": 0.00603046282753494,
+          "share_empenhado": 0.006028321946212526,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4041,8 +4041,8 @@
           "group": "Parlamentar",
           "empenhado": 133070028.61,
           "pago": 113910640.61,
-          "authors_count": 6,
-          "share_empenhado": 0.005888036137861522,
+          "authors_count": 7,
+          "share_empenhado": 0.005885945819596779,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4064,7 +4064,7 @@
           "empenhado": 130185375.12,
           "pago": 56180329.67,
           "authors_count": 6,
-          "share_empenhado": 0.005760396997990983,
+          "share_empenhado": 0.005758351993039393,
           "top_supported_authors": [
             {
               "author": "COM. DESENV REGIONAL E TURISMO",
@@ -4086,7 +4086,7 @@
           "empenhado": 129803393.67,
           "pago": 62380173.67,
           "authors_count": 5,
-          "share_empenhado": 0.005743495216236773,
+          "share_empenhado": 0.005741456211605541,
           "top_supported_authors": [
             {
               "author": "COM. DESENV REGIONAL E TURISMO",
@@ -4107,8 +4107,8 @@
           "group": "Parlamentar",
           "empenhado": 125419340.52,
           "pago": 108721425.52,
-          "authors_count": 3,
-          "share_empenhado": 0.005549511164026494,
+          "authors_count": 4,
+          "share_empenhado": 0.005547541025889609,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4130,7 +4130,7 @@
           "empenhado": 125014089.63,
           "pago": 49382025.34,
           "authors_count": 9,
-          "share_empenhado": 0.005531579764220352,
+          "share_empenhado": 0.005529615991929676,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4152,7 +4152,7 @@
           "empenhado": 124968804.15,
           "pago": 69104088.28,
           "authors_count": 6,
-          "share_empenhado": 0.0055295759881218145,
+          "share_empenhado": 0.005527612927193923,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4173,8 +4173,8 @@
           "group": "Parlamentar",
           "empenhado": 124566710.21,
           "pago": 105708868.49,
-          "authors_count": 5,
-          "share_empenhado": 0.005511784275936392,
+          "authors_count": 6,
+          "share_empenhado": 0.005509827531264051,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4198,7 +4198,7 @@
         },
         {
           "author": "COM. DESENV REGIONAL E TURISMO",
-          "empenhado": 2695571747.52
+          "empenhado": 2698481804.52
         },
         {
           "author": "COM. ASSUNTOS SOCIAIS",
@@ -4214,15 +4214,15 @@
         },
         {
           "author": "COM. ESPORTE",
-          "empenhado": 1565021128.28
+          "empenhado": 1565805128.28
         },
         {
           "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-          "empenhado": 1056457472.9
+          "empenhado": 1057316972.9
         },
         {
           "author": "COM. TURISMO",
-          "empenhado": 681037573.12
+          "empenhado": 684075616.48
         },
         {
           "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
@@ -4230,7 +4230,7 @@
         },
         {
           "author": "COM. AGRICULTURA PEC ABAST D. RURAL",
-          "empenhado": 66995999.59
+          "empenhado": 67430524.59
         },
         {
           "author": "COM. CULTURA",
@@ -4240,24 +4240,24 @@
       "top_supporter_groups": [
         {
           "group": "Parlamentar",
-          "empenhado": 22600069954.45
+          "empenhado": 22608096079.81
         }
       ],
       "totals": {
-        "total_empenhado": 22600069954.45,
+        "total_empenhado": 22608096079.81,
         "total_pago": 13296416383.02,
-        "top1_share": 0.013284099100803257,
-        "top5_share": 0.05563313723161429
+        "top1_share": 0.01327938309799164,
+        "top5_share": 0.05561338684962658
       },
       "source": {
         "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/apoiamento-emendas-parlamentares-documentos/2026",
         "download_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares-apoiamento/2026_ApoiamentoEmendasParlamentares.zip",
-        "last_modified": "Fri, 27 Nov 2026 03:14:39 GMT",
-        "etag": "\"5f5bb3414601f3a38f229b6522609578\""
+        "last_modified": "Tue, 01 Dec 2026 19:23:49 GMT",
+        "etag": "\"793e930ed38324838b9603d2a07cd1c0\""
       }
     },
     "party_lookup": {
-      "camara_mapeados": 0,
+      "camara_mapeados": 513,
       "senado_mapeados": 81
     }
   },
@@ -6608,6 +6608,17 @@
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-11-29",
       "interval_days": 2,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-02",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 344496016027.02,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-01",
+      "interval_days": 1,
       "source_changed": false
     }
   ],
@@ -9101,7 +9112,17 @@
       "empenhado": 42140283158.0,
       "liquidado": 30118957732.0,
       "pago": 29548218729.0
+    },
+    {
+      "date": "2026-12-02",
+      "last_update": "",
+      "base_siafi_date": "30/11/2026",
+      "dotacao_inicial_emenda": 49722539278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 42175396928.0,
+      "liquidado": 30939639279.0,
+      "pago": 29626462383.0
     }
   ],
-  "updated_at": "2026-12-01T03:45:33.039033+00:00"
+  "updated_at": "2026-12-02T11:43:51.451860+00:00"
 }
