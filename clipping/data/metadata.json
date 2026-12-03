@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-02T12:00:35.787418+00:00",
+  "generated_at": "2026-12-03T16:06:06.357458+00:00",
   "counts": {
-    "items": 96,
-    "domains": 26,
+    "items": 98,
+    "domains": 23,
     "categories": {
-      "reportagem_autoral": 69,
+      "reportagem_autoral": 73,
       "republicacao": 0,
       "eco_repercussao": 1,
       "citacao_fonte": 1,
-      "mencao": 7,
+      "mencao": 5,
       "entrevista": 1,
       "palestra_curso": 0,
       "perfil_bio": 17
     },
     "recent": {
       "last_1_day": 1,
-      "last_7_days": 2,
-      "last_30_days": 6
+      "last_7_days": 3,
+      "last_30_days": 7
     }
   },
   "date_range": {
-    "min": "2017-11-08",
-    "max": "2026-12-01"
+    "min": "2020-04-24",
+    "max": "2026-12-02"
   },
   "methodology": {
     "names": [
@@ -33,35 +33,35 @@
   "sources": {
     "discovery": {
       "seeds": {
-        "known_external_sources": 48
+        "known_external_sources": 47
       },
       "searches": {
         "google-news-rss:\"Luiz Fernando Toledo\"": 40,
-        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 1,
-        "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 5,
-        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 18
+        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 0,
+        "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 4,
+        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 19
       }
     },
     "enrich": {
-      "fetched": 68,
-      "reused": 34,
-      "kept": 96,
+      "fetched": 73,
+      "reused": 31,
+      "kept": 98,
       "dropped": 6,
       "categories": {
         "perfil_bio": 17,
-        "reportagem_autoral": 69,
-        "mencao": 7,
+        "reportagem_autoral": 73,
+        "mencao": 5,
         "entrevista": 1,
         "citacao_fonte": 1,
         "eco_repercussao": 1
       },
       "domains": {
-        "bbc.com": 59,
+        "bbc.com": 66,
         "intercept.com.br": 1,
         "piaui.folha.uol.com.br": 1,
         "apublica.org": 3,
         "ojoioeotrigo.com.br": 1,
-        "estadao.com.br": 5,
+        "estadao.com.br": 3,
         "g1.globo.com": 2,
         "escavador.com": 1,
         "icfj.org": 1,
@@ -75,11 +75,8 @@
         "talks.ox.ac.uk": 1,
         "cima.ned.org": 1,
         "scielo.br": 1,
-        "www1.folha.uol.com.br": 1,
         "sbtnews.sbt.com.br": 1,
         "piaui.uol.com.br": 5,
-        "latamjournalismreview.org": 1,
-        "cartacapital.com.br": 1,
         "abraji.org.br": 1,
         "cnnbrasil.com.br": 2
       },
