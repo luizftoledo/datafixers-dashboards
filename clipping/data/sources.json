@@ -4,33 +4,31 @@
       "known_external_sources": 47
     },
     "searches": {
-      "google-news-rss:\"Luiz Fernando Toledo\"": 40,
+      "google-news-rss:\"Luiz Fernando Toledo\"": 0,
       "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 0,
       "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 0,
-      "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 18
+      "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 0
     }
   },
   "enrich": {
-    "fetched": 72,
-    "reused": 28,
-    "kept": 87,
-    "dropped": 13,
+    "fetched": 29,
+    "reused": 18,
+    "kept": 44,
+    "dropped": 3,
     "categories": {
       "perfil_bio": 17,
-      "reportagem_autoral": 62,
-      "mencao": 5,
-      "entrevista": 1,
-      "citacao_fonte": 1,
-      "eco_repercussao": 1
+      "reportagem_autoral": 25,
+      "mencao": 1,
+      "entrevista": 1
     },
     "domains": {
-      "bbc.com": 56,
+      "bbc.com": 24,
       "intercept.com.br": 1,
       "piaui.folha.uol.com.br": 1,
       "apublica.org": 3,
       "ojoioeotrigo.com.br": 1,
       "estadao.com.br": 1,
-      "g1.globo.com": 2,
+      "g1.globo.com": 1,
       "escavador.com": 1,
       "icfj.org": 1,
       "devstudies.cam.ac.uk": 1,
@@ -42,22 +40,12 @@
       "repositorio.fgv.br": 1,
       "talks.ox.ac.uk": 1,
       "cima.ned.org": 1,
-      "scielo.br": 1,
-      "fiquemsabendo.com.br": 1,
-      "sbtnews.sbt.com.br": 1,
-      "piaui.uol.com.br": 4,
-      "latamjournalismreview.org": 1,
-      "abraji.org.br": 1,
-      "cnnbrasil.com.br": 2
+      "scielo.br": 1
     },
     "errors": [
       {
         "url": "https://devstudies.cam.ac.uk/news/luiz-fernando-toledo-2024s-fourth-most-awarded-journalist-brazil",
         "error": "HTTPSConnectionPool(host='devstudies.cam.ac.uk', port=443): Max retries exceeded with url: /news/luiz-fernando-toledo-2024s-fourth-most-awarded-journalist-brazil (Caused by NameResolutionError(\"HTTPSConnection(host='devstudies.cam.ac.uk', port=443): Failed to resolve 'devstudies.cam.ac.uk' ([Errno -5] No address associated with hostname)\")) | jina: 422 Client Error: Unprocessable Entity for url: https://r.jina.ai/http://https://devstudies.cam.ac.uk/news/luiz-fernando-toledo-2024s-fourth-most-awarded-journalist-brazil"
-      },
-      {
-        "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2024/06/12/vereador-senador-politicos-favorecidos-pec-das-praias.htm",
-        "error": "403 Client Error: Forbidden for url: https://noticias.uol.com.br/politica/ultimas-noticias/2024/06/12/vereador-senador-politicos-favorecidos-pec-das-praias.htm | jina: 401 Client Error: Unauthorized for url: https://r.jina.ai/http://https://noticias.uol.com.br/politica/ultimas-noticias/2024/06/12/vereador-senador-politicos-favorecidos-pec-das-praias.htm"
       }
     ]
   }
