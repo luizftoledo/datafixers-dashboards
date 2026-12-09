@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:55:24.358370+00:00",
-  "snapshot_date": "2026-12-08",
+  "generated_at": "2026-12-09T00:00:08.559156+00:00",
+  "snapshot_date": "2026-12-09",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -13,12 +13,12 @@
   "metrics": {
     "total_empenhado_atual": 344648056293.2,
     "total_empenhado_snapshot_anterior": 344612538628.04,
-    "delta_liquido_desde_snapshot_anterior": 35517665.16,
-    "delta_positivo_desde_snapshot_anterior": 47336666.15,
-    "delta_negativo_desde_snapshot_anterior": -11819000.99,
-    "autores_com_aumento": 115,
-    "destinos_com_aumento": 30,
-    "pares_autor_destino_com_aumento": 124,
+    "delta_liquido_desde_snapshot_anterior": 0.0,
+    "delta_positivo_desde_snapshot_anterior": 0.0,
+    "delta_negativo_desde_snapshot_anterior": 0.0,
+    "autores_com_aumento": 0,
+    "destinos_com_aumento": 0,
+    "pares_autor_destino_com_aumento": 0,
     "total_autores_mapeados": 1614,
     "total_destinos_mapeados": 5459,
     "total_linhas_csv": 95021,
@@ -27,8 +27,8 @@
     "current_year_total_empenhado": 43800494182.78,
     "current_year_total_liquidado": 30943716240.24,
     "current_year_total_pago": 40385215916.11,
-    "current_year_total_empenhado_por_ano_emenda": 42175127708.97,
-    "current_year_total_pago_por_ano_emenda": 29626174941.9,
+    "current_year_total_empenhado_por_ano_emenda": 43800494182.78,
+    "current_year_total_pago_por_ano_emenda": 40385215916.11,
     "_pago_e_empenhado_source": "por_data_documento"
   },
   "top_authors_today": [
@@ -1021,7 +1021,7 @@
     "total_liquidado": 30943716240.24,
     "total_pago": 40385215916.11
   },
-  "run_date": "2026-12-08",
+  "run_date": "2026-12-09",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "5/12/2026",
+      "base_siafi_date": "7/12/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49644939278.0,
         "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 42678007475.0,
-        "liquidado": 31092678250.0,
-        "pago": 30586856080.0
+        "empenhado": 42742544008.0,
+        "liquidado": 31106066318.0,
+        "pago": 30604013792.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 24444243521.0,
-            "liquidado": 20220224087.0,
-            "pago": 20032394899.0
+            "empenhado": 24457900190.0,
+            "liquidado": 20231774783.0,
+            "pago": 20048592814.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11098961619.0,
             "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7776021305.0,
-            "liquidado": 5188846520.0,
-            "pago": 4986669674.0
+            "empenhado": 7775719177.0,
+            "liquidado": 5189751884.0,
+            "pago": 4986808629.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11985052517.0,
             "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10457742649.0,
-            "liquidado": 5683607643.0,
-            "pago": 5567791507.0
+            "empenhado": 10508924641.0,
+            "liquidado": 5684539651.0,
+            "pago": 5568612349.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "5/12/2026",
+      "base_siafi_date": "7/12/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -6706,6 +6706,17 @@
       "previous_snapshot_date": "2026-12-06",
       "interval_days": 2,
       "source_changed": true
+    },
+    {
+      "date": "2026-12-09",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 344648056293.2,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-08",
+      "interval_days": 1,
+      "source_changed": false
     }
   ],
   "siop_daily_history": [
@@ -9258,6 +9269,17 @@
       "empenhado": 42678007475.0,
       "liquidado": 31092678250.0,
       "pago": 30586856080.0
+    },
+    {
+      "date": "2026-12-09",
+      "last_update": "",
+      "base_siafi_date": "7/12/2026",
+      "dotacao_inicial_emenda": 49644939278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 42742544008.0,
+      "liquidado": 31106066318.0,
+      "pago": 30604013792.0
     }
-  ]
+  ],
+  "updated_at": "2026-12-09T00:00:08.559156+00:00"
 }
