@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T04:01:56.304271+00:00",
-  "snapshot_date": "2026-12-10",
+  "generated_at": "2026-12-11T06:31:37.410533+00:00",
+  "snapshot_date": "2026-12-11",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 30943716240.24,
     "total_pago": 40385215916.11
   },
-  "run_date": "2026-12-10",
+  "run_date": "2026-12-11",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "8/12/2026",
+      "base_siafi_date": "9/12/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49644939278.0,
         "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 43429513356.0,
-        "liquidado": 31263550179.0,
-        "pago": 30638734236.0
+        "empenhado": 43524784648.0,
+        "liquidado": 31949266602.0,
+        "pago": 30747789905.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 25096563338.0,
-            "liquidado": 20334907039.0,
-            "pago": 20081425402.0
+            "empenhado": 25124310918.0,
+            "liquidado": 20969469134.0,
+            "pago": 20134482102.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11098961619.0,
             "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7770610634.0,
-            "liquidado": 5199312314.0,
-            "pago": 4987023272.0
+            "empenhado": 7772807888.0,
+            "liquidado": 5230547089.0,
+            "pago": 4995109131.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11985052517.0,
             "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10562339384.0,
-            "liquidado": 5729330826.0,
-            "pago": 5570285562.0
+            "empenhado": 10627665842.0,
+            "liquidado": 5749250379.0,
+            "pago": 5618198672.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "8/12/2026",
+      "base_siafi_date": "9/12/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -3657,7 +3657,7 @@
         },
         {
           "author": "TABATA AMARAL",
-          "party": "PSB",
+          "party": "Nao identificado",
           "empenhado": 1100000.0
         },
         {
@@ -3672,22 +3672,22 @@
         },
         {
           "author": "TARCISIO MOTTA",
-          "party": "PSOL",
+          "party": "Nao identificado",
           "empenhado": 960082.19
         },
         {
           "author": "PAULO FOLLETTO",
-          "party": "PSB",
+          "party": "Nao identificado",
           "empenhado": 943850.56
         },
         {
           "author": "ALENCAR SANTANA",
-          "party": "PT",
+          "party": "Nao identificado",
           "empenhado": 927690.06
         },
         {
           "author": "DANIEL ALMEIDA",
-          "party": "PCdoB",
+          "party": "Nao identificado",
           "empenhado": 899096.0
         }
       ],
@@ -4288,8 +4288,8 @@
       }
     },
     "party_lookup": {
-      "camara_mapeados": 512,
-      "senado_mapeados": 81
+      "camara_mapeados": 0,
+      "senado_mapeados": 80
     }
   },
   "daily_history": [
@@ -6726,6 +6726,17 @@
       "autores_com_aumento": 0,
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-12-09",
+      "interval_days": 1,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-11",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 344648056293.2,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-10",
       "interval_days": 1,
       "source_changed": false
     }
@@ -9300,7 +9311,17 @@
       "empenhado": 43429513356.0,
       "liquidado": 31263550179.0,
       "pago": 30638734236.0
+    },
+    {
+      "date": "2026-12-11",
+      "last_update": "",
+      "base_siafi_date": "9/12/2026",
+      "dotacao_inicial_emenda": 49644939278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 43524784648.0,
+      "liquidado": 31949266602.0,
+      "pago": 30747789905.0
     }
   ],
-  "updated_at": "2026-12-10T04:01:56.304271+00:00"
+  "updated_at": "2026-12-11T06:31:37.410533+00:00"
 }
