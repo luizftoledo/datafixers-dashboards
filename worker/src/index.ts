@@ -62,6 +62,24 @@ async function cachedSearch(env: Env, keyParts: unknown[], query: () => Promise<
   return Response.json(results, { headers: CORS });
 }
 
+// Somente os dois agregados públicos. Sem parâmetros de busca ou dados pessoais.
+async function aggregateCache(req: Request, build: () => Promise<Response>): Promise<Response> {
+  if (req.method !== 'GET' || typeof caches === 'undefined') return build();
+  const cache = (caches as CacheStorage & { default?: Cache }).default;
+  if (!cache) return build();
+  const url = new URL(req.url);
+  const key = new Request(url.origin + url.pathname);
+  const hit = await cache.match(key).catch(() => undefined);
+  if (hit) return hit;
+  const response = await build();
+  if (response.ok) {
+    const copy = new Response(response.clone().body, response);
+    copy.headers.set('Cache-Control', 'public, max-age=1800');
+    await cache.put(key, copy).catch(() => undefined);
+  }
+  return response;
+}
+
 export default {
   async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext) {
     // Cron 06:00 UTC = scrape + check watchlist; cron 11:00 UTC = digest
@@ -124,13 +142,15 @@ export default {
       }
 
       if (path === '/api/coverage') {
-        try {
-          const coverage = await env.DB.prepare('SELECT checked_at, official_valid, loaded_official, missing_official, invalid_source_ids FROM ibama_coverage WHERE id = 1').first();
-          return Response.json(coverage || { status: 'pending' }, { headers: CORS });
-        } catch (error) {
-          if (/no such table/i.test(String(error))) return Response.json({ status: 'pending' }, { headers: CORS });
-          throw error;
-        }
+        return await aggregateCache(req, async () => {
+          try {
+            const coverage = await env.DB.prepare('SELECT checked_at, official_valid, loaded_official, missing_official, invalid_source_ids FROM ibama_coverage WHERE id = 1').first();
+            return Response.json(coverage || { status: 'pending' }, { headers: CORS });
+          } catch (error) {
+            if (/no such table/i.test(String(error))) return Response.json({ status: 'pending' }, { headers: CORS });
+            throw error;
+          }
+        });
       }
 
       if (path === '/api/uf') {
@@ -330,15 +350,16 @@ export default {
         if (!raw) return Response.json({ erro: 'cpfs= obrigatório (separados por vírgula)' }, { status: 400, headers: CORS });
         const cpfs = raw.split(/[,;\s\n]+/).map(s => normCpfCnpj(s)).filter(s => s.length >= 3).slice(0, 50);
         if (!cpfs.length) return Response.json([], { headers: CORS });
-        const placeholders = cpfs.map(() => 'cpf_cnpj_norm LIKE ?').join(' OR ');
+        const exact = url.searchParams.get('exact') === '1';
+        const placeholders = cpfs.map(() => exact ? 'cpf_cnpj_norm = ?' : 'cpf_cnpj_norm LIKE ?').join(' OR ');
         const sql = `SELECT cpf_cnpj_norm, cpf_cnpj, nome_infrator, COUNT(*) AS n,
-                            ROUND(SUM(valor)/1000000.0, 2) AS valor_milhoes,
+                            SUM(valor) AS valor_total, ROUND(SUM(valor)/1000000.0, 2) AS valor_milhoes,
                             MIN(data_auto) AS primeiro, MAX(data_auto) AS ultimo
                      FROM autos_infracao
                      WHERE ${placeholders}
                      GROUP BY cpf_cnpj_norm ORDER BY SUM(valor) DESC`;
-        const params = cpfs.map(c => c + '%');
-        return cachedSearch(env, ['multi', ...cpfs], async () =>
+        const params = exact ? cpfs : cpfs.map(c => c + '%');
+        return cachedSearch(env, [exact ? 'multi-exact-v2' : 'multi', ...cpfs], async () =>
           (await env.DB.prepare(sql).bind(...params).all()).results);
       }
 
@@ -645,35 +666,37 @@ JSON:`;
 
       // === LULOMETRO ===
       if (path === '/api/lul/stats') {
-        const stats = await env.DB.prepare(`
-          SELECT
-            COUNT(*) AS total,
-            COUNT(DISTINCT president) AS presidentes,
-            COUNT(DISTINCT mandate) AS mandatos,
-            MIN(date) AS data_min,
-            MAX(date) AS data_max
-          FROM lulometro_records
-        `).first();
-        const byPres = await env.DB.prepare(`
-          SELECT president_slug, president, mandate, COUNT(*) AS n
-          FROM lulometro_records
-          WHERE president IS NOT NULL
-          GROUP BY president_slug, president, mandate ORDER BY n DESC
-        `).all();
-        const byType = await env.DB.prepare(`
-          SELECT type, COUNT(*) AS n FROM lulometro_records
-          WHERE type IS NOT NULL GROUP BY type ORDER BY n DESC
-        `).all();
-        const bySource = await env.DB.prepare(`
-          SELECT source, COUNT(*) AS n, MAX(date) AS latest_date FROM lulometro_records
-          WHERE source IS NOT NULL AND source != '' GROUP BY source ORDER BY n DESC
-        `).all();
-        return Response.json({
-          stats,
-          by_president: byPres.results,
-          by_type: byType.results,
-          by_source: bySource.results,
-        }, { headers: CORS });
+        return await aggregateCache(req, async () => {
+          const stats = await env.DB.prepare(`
+            SELECT
+              COUNT(*) AS total,
+              COUNT(DISTINCT president) AS presidentes,
+              COUNT(DISTINCT mandate) AS mandatos,
+              MIN(date) AS data_min,
+              MAX(date) AS data_max
+            FROM lulometro_records
+          `).first();
+          const byPres = await env.DB.prepare(`
+            SELECT president_slug, president, mandate, COUNT(*) AS n
+            FROM lulometro_records
+            WHERE president IS NOT NULL
+            GROUP BY president_slug, president, mandate ORDER BY n DESC
+          `).all();
+          const byType = await env.DB.prepare(`
+            SELECT type, COUNT(*) AS n FROM lulometro_records
+            WHERE type IS NOT NULL GROUP BY type ORDER BY n DESC
+          `).all();
+          const bySource = await env.DB.prepare(`
+            SELECT source, COUNT(*) AS n, MAX(date) AS latest_date FROM lulometro_records
+            WHERE source IS NOT NULL AND source != '' GROUP BY source ORDER BY n DESC
+          `).all();
+          return Response.json({
+            stats,
+            by_president: byPres.results,
+            by_type: byType.results,
+            by_source: bySource.results,
+          }, { headers: CORS });
+        });
       }
 
       if (path === '/api/lul/busca') {
