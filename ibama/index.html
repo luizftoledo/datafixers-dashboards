@@ -100,7 +100,12 @@
     border:1px solid #e5e5e5;border-radius:8px;padding:12px 14px;margin-bottom:8px;background:#fff;
     display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;
   }
-  .multi-row .nome{font-weight:600}
+  .multi-row .nome{font-weight:600;overflow-wrap:anywhere}
+  .multi-row > div{min-width:0}
+  @media(max-width:680px){
+    .multi-row{grid-template-columns:minmax(0,1fr) auto}
+    .multi-row .valor{grid-column:1/-1;overflow-wrap:anywhere}
+  }
   .multi-row .cpf{font-family:'SF Mono',Menaco,monospace;font-size:0.85em;color:#666}
   .multi-row .meta{font-size:0.82em;color:#888}
   .multi-row .valor{font-weight:700;color:#8b4513;font-variant-numeric:tabular-nums;text-align:right}
@@ -195,9 +200,11 @@
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--ibama">
-<header class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a><a class="df-sitebar__nav" href="https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao">Fonte oficial</a></div></header>
+<header class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a><a class="df-sitebar__nav" href="https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao">Fonte oficial</a></div></header>
 <section class="hero"><div class="shell"><div class="eyebrow">Data Fixers / Ibama</div><h1>Consulta de autos de infração do Ibama</h1><p class="sub">Busque por auto, processo, nome, CPF/CNPJ, município ou descrição. Consulte resultados em lote, compare municípios e exporte os registros exibidos.</p></div></section>
 <main class="shell">
 <div class="coverage"><div class="coverage-icon" aria-hidden="true">!</div><div><b>Cobertura em revisão.</b> Esta cópia ainda não contém todos os autos do arquivo oficial. <span id="coverageDetail"></span>Um resultado vazio não confirma que o auto inexiste. <a href="https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao" target="_blank" rel="noopener">Confira na fonte oficial ↗</a></div></div>
@@ -226,7 +233,7 @@
 <!-- Aba 2: Busca múltipla -->
 <div class="panel" id="panel-multi">
   <div class="tip">
-    Cole até <b>50 CPFs ou CNPJs</b>, separados por espaço, vírgula ou quebra de linha. A tabela mostra a quantidade de autos e a soma dos valores registrados para cada identificador nesta cópia.
+    Cole até <b>50 CPFs ou CNPJs completos</b>, separados por espaço, vírgula ou quebra de linha. A tabela mostra a quantidade de autos e a soma dos valores registrados para cada identificador nesta cópia.
   </div>
 
   <textarea class="search-input" id="multiInput" placeholder="Cole aqui CPFs/CNPJs separados por espaço, vírgula ou quebra de linha…&#10;&#10;Ex:&#10;12345678000199&#10;98765432000150 11111111000111&#10;22.222.222/0001-22, 33333333000133"></textarea>
@@ -280,7 +287,19 @@ async function fetchJSON(url) {
   if (!response.ok) throw new Error('A base está temporariamente indisponível. Tente novamente mais tarde.');
   return response.json();
 }
-let _lastResults = [];
+let _lastResults = [], _lastBatch = [];
+let singleSeq = 0, batchSeq = 0;
+function clearSingle() {
+  singleSeq++;
+  _lastResults = [];
+  document.getElementById('busca-result').replaceChildren();
+}
+function clearBatch() {
+  batchSeq++;
+  _lastBatch = [];
+  document.getElementById('multi-result').replaceChildren();
+}
+document.getElementById('busca').addEventListener('input', clearSingle);
 let _lastModalResults = [];
 
 // === CSV download ===
@@ -312,7 +331,7 @@ Peço, se possível, a resposta em formato digital. Caso alguma parte contenha i
 
 function downloadMulti(data){
   if (!data || !data.length) return;
-  const cols = ['nome_infrator','cpf_cnpj','cpf_cnpj_norm','n','valor_milhoes','primeiro','ultimo'];
+  const cols = ['nome_infrator','cpf_cnpj','cpf_cnpj_norm','n','valor_total','valor_milhoes','primeiro','ultimo'];
   const head = cols.join(';');
   const rows = data.map(r => cols.map(c => {
     const v = r[c]; if (v == null) return '';
@@ -423,7 +442,7 @@ fetch('data/radar.json').then(r => { if (!r.ok) throw new Error('Comparação in
     runBusca(0);
   }));
 }).catch(() => {
-  document.getElementById('radarGrid').innerHTML = '<p class="empty">A comparação está temporariamente indisponível. A busca acima continua disponível.</p>';
+  document.getElementById('radarGrid').innerHTML = '<p class="empty">A comparação está temporariamente indisponível. Tente novamente mais tarde.</p>';
   document.getElementById('radarDate').textContent = 'Sem dados agora';
 });
 
@@ -432,23 +451,30 @@ fetchJSON(API + '/api/stats').then(r=>{
   const s = r.stats || {};
   const last = r.last_snapshot || {};
   const taken = last.taken_at ? new Date(last.taken_at).toLocaleString('pt-BR', { day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit' }) : '—';
-  const anoMin = (s.ano_min || '').replace(/^0/, '');
+  const validYear = y => Number.isInteger(Number(y)) && y >= 1900 && y <= new Date().getFullYear();
+  const range = validYear(s.ano_min) && validYear(s.ano_max) && Number(s.ano_min) <= Number(s.ano_max)
+    ? Number(s.ano_min) + ' – ' + Number(s.ano_max) : 'período em revisão';
   document.getElementById('metaBox').innerHTML = `
-    <span><b>${fmt(s.total)}</b> autos de infração</span>
-    <span>Anos: <b>${anoMin || s.ano_min} – ${s.ano_max}</b></span>
+    <span><b>${fmt(s.total)}</b> autos com valor informado</span>
+    <span>Anos: <b>${range}</b></span>
     <span><b>${s.estados}/27</b> estados</span>
     <span><b>${fmtNumHuman(s.infratores_unicos)}</b> autuados únicos</span>
     <span>Valor autuado nesta cópia: <b>${fmtFromMi(s.valor_total_milhoes)}</b></span>
     <span>Última atualização: <b>${taken}</b></span>
   `;
 }).catch(()=>{
+  window.dfAviso?.('Totais indisponíveis. O radar usa uma cópia separada.');
   document.getElementById('metaBox').innerHTML = '<span style="color:#a00">Base temporariamente indisponível. Os totais não puderam ser verificados agora; isso não significa que haja zero autos.</span>';
 });
 fetchJSON(API + '/api/coverage').then(r=>{
   if (r.official_valid && Number.isFinite(r.loaded_official)) {
     document.getElementById('coverageDetail').textContent = `${fmt(r.loaded_official)} de ${fmt(r.official_valid)} autos oficiais carregados na última conferência. `;
+  } else {
+    document.getElementById('coverageDetail').textContent = 'Conferência de cobertura pendente. ';
   }
-}).catch(()=>{});
+}).catch(()=>{
+  document.getElementById('coverageDetail').textContent = 'Não foi possível verificar a cobertura agora. ';
+});
 
 // Tabs
 document.querySelectorAll('.tab').forEach(t=>{
@@ -463,6 +489,8 @@ document.querySelectorAll('.tab').forEach(t=>{
 // === BUSCA SIMPLES ===
 let buscaScope = 'all', buscaOffset = 0;
 async function runBusca(offset = 0){
+  clearSingle();
+  const seq = singleSeq;
   const q = document.getElementById('busca').value.trim();
   if (q.length < 3) { document.getElementById('busca-result').innerHTML = '<p class="empty">Digite pelo menos três caracteres.</p>'; return; }
   buscaOffset = offset;
@@ -471,6 +499,7 @@ async function runBusca(offset = 0){
     if (buscaScope !== 'all') params.set('scope', buscaScope);
     try {
       const data = await fetchJSON(API + '/api/busca?' + params);
+      if (seq !== singleSeq) return;
       if (!Array.isArray(data)) throw new Error('Resposta inesperada da base.');
       if (data.length === 0) {
         document.getElementById('busca-result').innerHTML = '<p class="empty">Nenhum resultado nesta cópia para esta busca. Confira também a fonte oficial.</p>';
@@ -514,6 +543,7 @@ async function runBusca(offset = 0){
       if (offset) document.getElementById('buscaPrev').addEventListener('click', () => runBusca(Math.max(0, offset - 50)));
       if (hasMore) document.getElementById('buscaNext').addEventListener('click', () => runBusca(offset + 50));
     } catch(e) {
+      if (seq !== singleSeq) return;
       document.getElementById('busca-result').innerHTML = '<p class="empty" style="color:#a00">Erro: ' + escapeHtml(e.message) + '</p>';
     }
 }
@@ -523,6 +553,7 @@ document.querySelectorAll('#scopeAll,#scopeDesc,#scopeAuto').forEach(b=>{
   b.addEventListener('click', ()=>{
     document.querySelectorAll('#scopeAll,#scopeDesc,#scopeAuto').forEach(x=>x.classList.remove('active'));
     b.classList.add('active');
+    clearSingle();
     buscaScope = b.dataset.scope;
     document.getElementById('busca').placeholder = buscaScope === 'descricao' ? 'Ex: desmatamento, madeira, fauna…' : buscaScope === 'auto' ? 'Número do auto ou do processo…' : 'Nome, CPF/CNPJ ou município…';
     document.getElementById('busca-result').innerHTML = '';
@@ -530,21 +561,29 @@ document.querySelectorAll('#scopeAll,#scopeDesc,#scopeAuto').forEach(b=>{
 });
 // === BUSCA MÚLTIPLA ===
 function parseCpfs(text){
-  return (text||'').split(/[\s,;\n]+/).map(s => s.replace(/\D/g,'')).filter(s => s.length >= 3);
+  return [...new Set((text||'').split(/[\s,;\n]+/).map(s => s.replace(/\D/g,'')).filter(Boolean))];
 }
 document.getElementById('multiInput').addEventListener('input', ()=>{
+  clearBatch();
   const c = parseCpfs(document.getElementById('multiInput').value).length;
   document.getElementById('multiCount').textContent = c ? `${c} identificador(es) detectado(s)` : '';
 });
 document.getElementById('multiClear').addEventListener('click', ()=>{
+  clearBatch();
   document.getElementById('multiInput').value = '';
   document.getElementById('multi-result').innerHTML = '';
   document.getElementById('multiCount').textContent = '';
 });
 document.getElementById('multiBtn').addEventListener('click', async ()=>{
+  clearBatch();
+  const seq = batchSeq;
   const cpfs = parseCpfs(document.getElementById('multiInput').value);
   if (!cpfs.length) {
     document.getElementById('multi-result').innerHTML = '<p class="empty">Cole pelo menos 1 CPF ou CNPJ.</p>';
+    return;
+  }
+  if (cpfs.some(c => c.length !== 11 && c.length !== 14)) {
+    document.getElementById('multi-result').textContent = 'Use CPF com 11 dígitos ou CNPJ com 14. Para números parciais, use a busca individual.';
     return;
   }
   if (cpfs.length > 50) {
@@ -553,23 +592,31 @@ document.getElementById('multiBtn').addEventListener('click', async ()=>{
   }
   document.getElementById('multi-result').innerHTML = '<div class="loading">Buscando ' + cpfs.length + ' identificador(es)…</div>';
   try {
-    const data = await fetchJSON(API + '/api/busca-multi?cpfs=' + encodeURIComponent(cpfs.join(',')));
-    if (!Array.isArray(data) || data.length === 0) {
+    const rows = await fetchJSON(API + '/api/busca-multi?exact=1&cpfs=' + encodeURIComponent(cpfs.join(',')));
+    if (seq !== batchSeq) return;
+    if (!Array.isArray(rows)) throw new Error('Não foi possível verificar os dados.');
+    const data = rows.filter(r => cpfs.includes(r.cpf_cnpj_norm));
+    if (data.length === 0) {
       document.getElementById('multi-result').innerHTML = `
         <p class="empty">Nenhum auto encontrado nesta cópia para os ${cpfs.length} identificadores.</p>
         <p class="empty" style="font-size:0.85em">Identificadores buscados: ${cpfs.slice(0,20).map(c=>`<code>${escapeHtml(c)}</code>`).join(' ')}${cpfs.length > 20 ? ` (+${cpfs.length-20})` : ''}</p>`;
       return;
     }
-    const totalValor = data.reduce((s,r) => s + (Number(r.valor_milhoes) || 0) * 1e6, 0);
+    // A API anterior fornece apenas milhões arredondados. Não reconstituir reais.
+    const exactValue = row => typeof row.valor_total === 'number' && Number.isFinite(row.valor_total);
+    const unavailable = 'valor exato indisponível';
+    const totalLabel = data.every(exactValue)
+      ? 'total ' + fmtBRL(data.reduce((sum,row) => sum + Math.round(row.valor_total * 100), 0) / 100)
+      : unavailable;
     const totalN = data.reduce((s,r) => s + (Number(r.n) || 0), 0);
-    const naoEncontrados = cpfs.filter(c => !data.some(r => (r.cpf_cnpj_norm||'').startsWith(c)));
+    const naoEncontrados = cpfs.filter(c => !data.some(r => r.cpf_cnpj_norm === c));
 
-    _lastResults = data;
+    _lastBatch = data;
     document.getElementById('multi-result').innerHTML = `
       <div class="result-header">
-        <span><strong>${data.length} de ${cpfs.length}</strong> identificadores com autos · ${fmt(totalN)} autos · total ${fmtBRLcompact(totalValor)}</span>
+        <span><strong>${data.length} de ${cpfs.length}</strong> identificadores com autos · ${fmt(totalN)} autos · ${totalLabel}</span>
         <div class="result-actions">
-          <button class="btn-action" onclick="downloadMulti(_lastResults)">Exportar CSV</button>
+          <button class="btn-action" onclick="downloadMulti(_lastBatch)">Exportar CSV</button>
         </div>
       </div>
       ${data.map(r=>{
@@ -580,12 +627,13 @@ document.getElementById('multiBtn').addEventListener('click', async ()=>{
             <div class="meta">${(r.primeiro||'').slice(0,7)} → ${(r.ultimo||'').slice(0,7)}</div>
           </div>
           <div class="n">${fmt(r.n)} autos</div>
-          <div class="valor">${fmt(r.valor_milhoes)} mi</div>
+          <div class="valor">${exactValue(r) ? fmtBRL(r.valor_total) : unavailable}</div>
         </div>`;
       }).join('')}
       ${naoEncontrados.length ? `<div class="result-header" style="margin-top:18px"><strong>${naoEncontrados.length}</strong> sem registro nesta cópia:</div>
         <div style="font-family:monospace;font-size:0.82em;color:#888;background:#f5f5f3;padding:10px 12px;border-radius:6px">${naoEncontrados.map(c=>escapeHtml(c)).join(' · ')}</div>` : ''}`;
   } catch(e) {
+    if (seq !== batchSeq) return;
     document.getElementById('multi-result').innerHTML = '<p class="empty" style="color:#a00">Erro: ' + escapeHtml(e.message) + '</p>';
   }
 });
