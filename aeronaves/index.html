@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#eef4fb">
-  <title>Busca de aeronaves e proprietarios</title>
+  <title>Busca de aeronaves e proprietários</title>
   <meta
     name="description"
-    content="Pesquise registros de aeronaves por prefixo, nome, CPF ou CNPJ em uma base estatica publicada a partir do CSV original da ANAC."
+    content="Pesquise registros de aeronaves por prefixo, nome, CPF ou CNPJ em uma base estática publicada a partir do CSV original da ANAC."
   >
-  <meta property="og:title" content="Busca de aeronaves e proprietarios">
+  <meta property="og:title" content="Busca de aeronaves e proprietários">
   <meta
     property="og:description"
-    content="Painel para consultar prefixo, operador, proprietarios e documentos de aeronaves com busca flexivel."
+    content="Painel para consultar prefixo, operador, proprietários e documentos de aeronaves com busca flexível."
   >
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://luizftoledo.github.io/aeronaves-dashboard/">
+  <meta property="og:url" content="https://dashboards.datafixers.org/aeronaves/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -860,9 +860,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--aeronaves">
-<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
+<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
   <main class="page">
     <nav class="quick-nav" aria-label="Navegacao rapida">
       <a href="/">Voltar ao site</a>
@@ -875,16 +877,16 @@
       <div class="hero-inner">
         <div class="hero-grid">
           <div>
-            <p class="eyebrow">Painel jornalistico</p>
-            <h1>Busca de aeronaves e proprietarios</h1>
+            <p class="eyebrow">Painel jornalístico</p>
+            <h1>Busca de aeronaves e proprietários</h1>
             <p class="lede">
-              Pesquise por prefixo da aeronave, nome do operador ou proprietario, CPF ou CNPJ. A busca ignora
-              maiusculas, minusculas e acentos; para prefixos, CPF e CNPJ, tanto faz usar ou nao pontos, barras e
-              tracos.
+              Pesquise por prefixo da aeronave, nome do operador ou proprietário, CPF ou CNPJ. A busca ignora
+              maiúsculas, minúsculas e acentos; para prefixos, CPF e CNPJ, tanto faz usar ou não pontos, barras e
+              traços.
             </p>
             <div class="badge-row">
-              <span class="badge" id="updated-badge">Atualizacao da base: carregando...</span>
-              <span class="badge soft" id="generated-badge">Snapshot local em preparo</span>
+              <span class="badge" id="updated-badge">Atualização da base: carregando...</span>
+              <span class="badge soft" id="generated-badge">Cópia local em preparo</span>
             </div>
           </div>
 
@@ -892,9 +894,9 @@
             <h2>Como funciona</h2>
             <ul>
               <li><strong>Prefixo:</strong> aceita formatos como <code>PR-AUD</code> ou <code>PRAUD</code>.</li>
-              <li><strong>Nome:</strong> aceita variacoes com e sem acento, como <code>Queiroz</code> e <code>Queiróz</code>.</li>
-              <li><strong>CPF/CNPJ:</strong> compara com ou sem pontuacao, como <code>09296295000160</code> ou <code>09.296.295/0001-60</code>.</li>
-              <li><strong>Fonte:</strong> a pagina usa um snapshot estatico do CSV original, sem depender do site da ANAC em tempo real.</li>
+              <li><strong>Nome:</strong> aceita variações com e sem acento, como <code>Queiroz</code> e <code>Queiróz</code>.</li>
+              <li><strong>CPF/CNPJ:</strong> compara com ou sem pontuação, como <code>09296295000160</code> ou <code>09.296.295/0001-60</code>.</li>
+              <li><strong>Fonte:</strong> a página usa um arquivo estático do CSV original, sem depender do site da ANAC em tempo real.</li>
             </ul>
           </aside>
         </div>
@@ -902,7 +904,7 @@
         <section class="search-shell" aria-labelledby="search-title">
           <form class="search-form" id="search-form">
             <label class="field">
-              <span class="field-label" id="search-title">Busca unica</span>
+              <span class="field-label" id="search-title">Busca única</span>
               <input
                 id="query"
                 name="query"
@@ -937,7 +939,7 @@
       <div class="results-head">
         <div class="results-title">
           <h2 id="results-title">Resultados</h2>
-          <p id="status-line">Carregando a base estatica para pesquisa...</p>
+          <p id="status-line">Carregando a base estática para pesquisa...</p>
           <div class="status-strip" aria-live="polite">
             <span id="results-summary">Digite um termo para consultar a base.</span>
           </div>
@@ -956,7 +958,7 @@
 
       <div class="empty-state" id="empty-state">
         Digite um prefixo, nome, CPF ou CNPJ para procurar registros. Os resultados aparecem abaixo com operador,
-        proprietarios, documento, modelo e situacao da matricula.
+        proprietários, documento, modelo e situação da matrícula.
       </div>
 
       <div class="pagination" id="pagination" hidden>
@@ -1017,7 +1019,7 @@
               <dd id="meta-source">-</dd>
             </div>
             <div class="meta-row">
-              <dt>Atualizacao</dt>
+              <dt>Atualização</dt>
               <dd id="meta-updated">-</dd>
             </div>
             <div class="meta-row">
@@ -1043,6 +1045,6 @@
   </main>
 
   <script src="../lai/vendor/pako.min.js"></script>
-  <script src="./app.js?v=20260309-6"></script>
+  <script src="./app.js?v=20261213-r1"></script>
 </body>
 </html>

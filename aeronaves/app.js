@@ -349,7 +349,7 @@
     metricCancelled.textContent = numberFmt.format(metadata.canceled_rows || 0);
     metricOperators.textContent = numberFmt.format(metadata.unique_operators || 0);
 
-    updatedBadge.textContent = `Atualizacao da base: ${formatDate(metadata.source_updated_at)}`;
+    updatedBadge.textContent = `Atualização da base: ${formatDate(metadata.source_updated_at)}`;
     generatedBadge.textContent = `Publicada em ${formatDateTime(metadata.generated_at)}`;
 
     renderExamples(metadata.sample_queries || []);
@@ -411,7 +411,7 @@
     })().catch((error) => {
       setLoadState("Falha ao carregar a base", "erro", 0);
       statusLine.textContent = `Erro ao preparar a base: ${error.message || "falha desconhecida"}`;
-      setSearchFeedback("Erro ao carregar", "Nao foi possivel preparar a base para busca.", "empty");
+      setSearchFeedback("Erro ao carregar", "Não foi possível preparar a base para busca.", "empty");
       throw error;
     }).finally(() => {
       loadPromise = null;
@@ -530,7 +530,7 @@
       currentQuery = query;
       currentPage = 1;
       statusLine.textContent = `Nenhum registro encontrado para "${query}".`;
-      resultsSummary.innerHTML = "Tente um prefixo sem espacos, um nome parcial ou um CPF/CNPJ sem pontuacao.";
+      resultsSummary.innerHTML = "Tente um prefixo sem espacos, um nome parcial ou um CPF/CNPJ sem pontuação.";
       setSearchFeedback("0 resultados", `Nada encontrado para "${query}".`, "empty");
       renderIdleState(`Nenhum resultado para "${query}". Tente combinar menos termos ou usar apenas parte do nome/documento.`);
       return;
@@ -550,7 +550,7 @@
   }
 
   function renderRecordCard(record) {
-    const ownersPrimary = record.owners[0]?.name || record.operator || "Operador nao informado";
+    const ownersPrimary = record.owners[0]?.name || record.operator || "Operador não informado";
     const summaryParts = [
       record.model && record.manufacturer ? `${record.model} · ${record.manufacturer}` : record.model || record.manufacturer,
       record.year ? `Ano ${record.year}` : "",
@@ -678,9 +678,9 @@
 
       renderResults(rawQuery, matches, safePage);
     } catch (error) {
-      statusLine.textContent = `Erro ao pesquisar: ${error.message || "falha desconhecida"}`;
-      setSearchFeedback("Erro na busca", "Nao foi possivel concluir essa pesquisa agora.", "empty");
-      renderIdleState("Nao foi possivel carregar a base estatica desta dashboard.");
+      statusLine.textContent = "Busca indisponível.";
+      setSearchFeedback("Erro na busca", "Não foi possível concluir essa pesquisa agora.", "empty");
+      renderIdleState("Não foi possível carregar a base estática deste painel.");
     } finally {
       btnSearch.disabled = false;
     }
@@ -691,9 +691,11 @@
       metadata = await fetchJson(META_URL);
       renderMetadata();
     } catch (error) {
-      statusLine.textContent = `Erro ao ler metadados: ${error.message || "falha desconhecida"}`;
-      setSearchFeedback("Erro ao iniciar", "Os metadados da dashboard nao puderam ser carregados.", "empty");
-      renderIdleState("Os metadados da dashboard nao puderam ser carregados.");
+      window.dfAviso?.();
+      btnSearch.disabled = true;
+      statusLine.textContent = "Metadados indisponíveis.";
+      setSearchFeedback("Erro ao iniciar", "Os metadados da dashboard não puderam ser carregados.", "empty");
+      renderIdleState("Os metadados da dashboard não puderam ser carregados.");
       return;
     }
 
@@ -711,8 +713,9 @@
         renderIdleState("Digite um prefixo, nome, CPF ou CNPJ para procurar registros.");
       }
     } catch (_error) {
-      setSearchFeedback("Erro ao iniciar", "Os registros nao puderam ser preparados para pesquisa.", "empty");
-      renderIdleState("Os registros nao puderam ser preparados para pesquisa.");
+      window.dfAviso?.();
+      setSearchFeedback("Erro ao iniciar", "Os registros não puderam ser preparados para pesquisa.", "empty");
+      renderIdleState("Os registros não puderam ser preparados para pesquisa.");
     }
   }
 

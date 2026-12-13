@@ -229,6 +229,7 @@
       ? payload.updated_at
       : updated.toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" });
     const latestLabel = `${monthNames[monthIndex(payload.latest_month) - 1]} de ${yearOf(payload.latest_month)}`;
+    refs.updatedAt.textContent += " · Despesas até " + latestLabel;
     refs.valueModeLabel.textContent = state.real ? `corrigidos para ${latestLabel}` : "nominais";
     refs.ipcaPill.textContent = state.real ? `valores de ${latestLabel}` : "valores nominais";
   }
@@ -622,7 +623,8 @@
     } catch (err) {
       console.error("[cartao] falha ao carregar dados:", err);
       refs.summaryTitle.textContent = "Falha ao carregar dados.";
-      refs.summaryNote.textContent = err && err.message ? err.message : String(err);
+      window.dfAviso?.();
+      refs.summaryNote.textContent = "Não foi possível verificar as despesas.";
     }
   }
 

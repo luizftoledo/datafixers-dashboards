@@ -255,7 +255,7 @@
 
   function render() {
     const ag = payload.agregados || {};
-    refs.snapshotDate.textContent = payload.snapshot_date || "não informado";
+    refs.snapshotDate.textContent = fmtDate(payload.snapshot_date);
     refs.updatedAt.textContent = fmtDateTime(payload.updated_at);
     refs.summaryTitle.textContent = `${fmtInt(ag.total)} registros no CEIS/CNEP`;
     refs.activeCount.textContent = fmtInt(ag.total_ativas);
@@ -288,8 +288,10 @@
     } catch (error) {
       refs.summaryTitle.textContent = "Não foi possível carregar os dados";
       refs.activeCount.textContent = "!";
-      refs.summaryNote.textContent = "Verifique se o arquivo sancoes/data/sancoes.json foi gerado.";
-      refs.status.textContent = `Erro ao carregar dados: ${error.message}`;
+      refs.summaryNote.textContent = "A consulta às sanções está temporariamente indisponível.";
+      window.dfAviso?.();
+      refs.status.textContent = "Não foi possível verificar a base.";
+      document.getElementById("search-input").disabled = true;
     }
   }
 

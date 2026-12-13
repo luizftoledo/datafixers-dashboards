@@ -108,9 +108,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--lulometro">
-<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
+<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
 
 <header class="df-hero"><div class="df-container"><div class="df-eyebrow">Data Fixers / Lulômetro</div><h1>Lulômetro</h1>
 <p class="sub">Busca textual nos registros disponíveis de Lula (2023 em diante) e Bolsonaro (2019–2022). O acervo inclui discursos, entrevistas e posts do Bluesky.</p></div></header>
@@ -119,20 +121,21 @@
 <div class="stats" id="stats"><div class="loading">Carregando…</div></div>
 <p class="hint" id="source-status">Carregando datas por fonte…</p>
 
-<div class="search">
+<form class="search" id="lul-search">
   <div class="search-wrap">
-    <input type="text" id="q" inputmode="search" autocapitalize="none" autocorrect="off" placeholder="Buscar: bolsa família, amazônia, eleição…" autofocus>
+    <input type="text" id="q" inputmode="search" autocapitalize="none" autocorrect="off" placeholder="Buscar: bolsa família, amazônia, eleição…" aria-label="Buscar palavra ou expressão">
     <div class="filters">
       <select id="president" aria-label="Filtrar por presidente">
-        <option value="">Todos presidentes</option>
+        <option value="">Todos os presidentes</option>
       </select>
       <select id="source" aria-label="Filtrar por fonte">
         <option value="">Todas as fontes</option>
       </select>
     </div>
   </div>
+  <button id="lul-submit" type="submit">Buscar</button>
   <div class="hint">Busque palavras ou expressões. A busca ignora acentos, maiúsculas e pontuação entre palavras.</div>
-</div>
+</form>
 
 <section class="trends" id="trends" aria-live="polite" hidden></section>
 <div class="results" id="results"><div class="hint">Digite acima para buscar.</div></div>
@@ -214,13 +217,15 @@ async function loadStats() {
     `).join('') + '</div><p class="hint">Quantidades de registros disponíveis por período; os mandatos têm durações diferentes.</p>';
   if (!$('q').value.trim()) $('results').innerHTML = overviewHtml;
   } catch (error) {
+    window.dfAviso?.('Totais e datas indisponíveis. Você ainda pode tentar uma consulta.');
+    $('president').disabled = $('source').disabled = true;
     $('stats').innerHTML = '<div class="empty">Não foi possível carregar os totais agora.</div>';
     $('source-status').textContent = 'Datas por fonte indisponíveis.';
     if (!$('q').value.trim()) $('results').innerHTML = '<div class="empty">A API está temporariamente indisponível.</div>';
   }
 }
 
-let timer, searchSeq = 0;
+let searchSeq = 0, lastTrend = null;
 const number = value => Number(value || 0).toLocaleString('pt-BR');
 const dayKey = date => date.toISOString().slice(0,10);
 const utcDay = value => new Date(value + 'T00:00:00Z');
@@ -284,16 +289,30 @@ async function search(offset = 0) {
   try {
     const trendParams = new URLSearchParams(params);
     trendParams.delete('limit'); trendParams.delete('offset');
-    const [response, trendResponse] = await Promise.all([
-      fetch(API + '/api/lul/busca?' + params),
-      fetch(API + '/api/lul/tendencia?' + trendParams),
-    ]);
-    if (!response.ok || !trendResponse.ok) throw new Error('A busca está temporariamente indisponível.');
-    const [r, trend] = await Promise.all([response.json(), trendResponse.json()]);
+    const response = await fetch(API + '/api/lul/busca?' + params);
+    if (!response.ok) throw new Error();
+    const r = await response.json();
     if (seq !== searchSeq) return;
-    renderTrends(trend);
-    if (r.erro) { $('results').innerHTML = `<div class="empty">Erro: ${esc(r.erro)}</div>`; return; }
-    if (!Array.isArray(r) || r.length === 0) {
+    if (!Array.isArray(r)) throw new Error();
+    // A tendência é independente. Reutilize-a durante a paginação.
+    const key = trendParams.toString();
+    if (r.length) {
+      if (lastTrend?.key !== key) {
+        lastTrend = {key, task: fetch(API + '/api/lul/tendencia?' + key).then(res => {
+          if (!res.ok) throw new Error();
+          return res.json();
+        })};
+      }
+      lastTrend.task.then(trend => {
+        if (seq === searchSeq) renderTrends(trend);
+      }).catch(() => {
+        if (seq !== searchSeq) return;
+        // Não repita uma consulta indisponível ao mudar de página.
+        $('trends').hidden = false;
+        $('trends').textContent = 'Tendência indisponível. Veja os registros abaixo.';
+      });
+    }
+    if (r.length === 0) {
       $('results').innerHTML = '<div class="empty">Nenhum resultado pra esses filtros.</div>';
       return;
     }
@@ -319,13 +338,21 @@ async function search(offset = 0) {
     if (offset) $('previous').addEventListener('click', () => search(Math.max(0,offset-20)));
     if (hasMore) $('next').addEventListener('click', () => search(offset+20));
   } catch (e) {
-    if (seq === searchSeq) $('results').innerHTML = `<div class="empty">${esc(e.message)}</div>`;
+    if (seq === searchSeq) $('results').innerHTML = `<div class="empty">Busca indisponível. Tente novamente mais tarde.</div>`;
   }
 }
 
-$('q').addEventListener('input', () => { searchSeq++; clearTimeout(timer); timer = setTimeout(() => search(0), 350); });
-$('president').addEventListener('change', () => search(0));
-$('source').addEventListener('change', () => search(0));
+$('lul-search').addEventListener('submit', event => {
+  event.preventDefault();
+  lastTrend = null;
+  search(0);
+});
+$('lul-search').addEventListener('input', () => {
+  searchSeq++;
+  $('trends').hidden = true;
+  $('results').innerHTML = $('q').value.trim()
+    ? '<div class="hint">Pressione Enter ou selecione Buscar para consultar.</div>' : overviewHtml;
+});
 
 loadStats();
 </script>

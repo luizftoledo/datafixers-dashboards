@@ -38,12 +38,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--relatorios">
-<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
+<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
 
 <header class="df-hero"><div class="df-container"><div class="df-eyebrow">Data Fixers / Fiscalização</div><h1>Relatórios de Trabalho Escravo</h1>
-<p class="sub">409 operações de fiscalização do MTE/SIT contra trabalho análogo à escravidão, organizadas por ano (1995-2025). Fonte: <a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/copy_of_combate-ao-trabalho-escravo-e-analogo-ao-de-escravo" target="_blank">gov.br/trabalho-e-emprego</a>.</p></div></header>
+<p class="sub">Parte dos relatórios de fiscalização do MTE/SIT sobre trabalho análogo à escravidão. A coleção não abrange todas as operações. Fonte: <a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/copy_of_combate-ao-trabalho-escravo-e-analogo-ao-de-escravo" target="_blank">gov.br/trabalho-e-emprego</a>.</p></div></header>
 <main class="df-container df-content">
 
 <div class="ai-warn">
@@ -53,48 +55,75 @@
 <div class="meta" id="meta">Carregando…</div>
 
 <div class="filters">
-  <input type="text" id="q" placeholder="Buscar por empresa, fazenda, município…">
-  <button id="fts-btn" style="padding:11px 18px;background:#1e7e6d;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;font-family:inherit;font-size:0.9em" title="Busca DENTRO do texto dos relatórios">🔍 Buscar dentro dos PDFs</button>
-  <select id="ano"><option value="">Todos os anos</option></select>
-  <select id="uf"><option value="">Todas UFs</option></select>
+  <input type="text" id="q" aria-label="Empresa, fazenda ou município" placeholder="Buscar por empresa, fazenda, município…">
+  <button id="fts-btn" aria-pressed="false" disabled style="padding:11px 18px;background:#1e7e6d;color:#fff;border:none;border-radius:6px;font-weight:600;cursor:pointer;font-family:inherit;font-size:0.9em" title="Busca DENTRO do texto dos relatórios">Incluir texto dos PDFs</button>
+  <select id="ano" aria-label="Ano"><option value="">Todos os anos</option></select>
+  <select id="uf" aria-label="Estado"><option value="">Todas UFs</option></select>
 </div>
 
+<p role="status" id="count"></p>
 <div id="anos"><div class="loading">Carregando relatórios…</div></div>
 
 <div class="footer">
-<p>Snapshot atualizado mensalmente. —</p>
+<p>A data acima indica o processamento desta cópia, não a última fiscalização.</p>
 <p><a href="https://dashboards.datafixers.org">← Voltar pra dashboards</a></p>
 </div>
 
 </main>
 <script>
 let DATA = null;
+const ocrBtn = document.getElementById('fts-btn');
+const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+function escapeHtml(value) {
+  const el = document.createElement('span');
+  el.textContent = String(value ?? '');
+  return el.innerHTML.replaceAll('"', '&quot;');
+}
+function pdfLink(url) {
+  if (!/^https?:\/\/([a-z0-9-]+\.)*gov\.br\//i.test(url)) return '';
+  return '<a class="open" href="' + escapeHtml(url) + '" target="_blank" rel="noopener">Ver PDF →</a>';
+}
+
 
 // Tenta primeiro o JSON com OCR/IA. Se não existir, cai pro básico.
 fetch('./data/relatorios_ocr.json').then(r=>r.ok?r.json():null).catch(_=>null).then(ocr=>{
-  return ocr || fetch('./data/relatorios.json').then(r=>r.json());
+  return ocr?.relatorios?.length ? ocr : fetch('./data/relatorios.json').then(r=>r.json());
 }).then(d=>{
+  if (!Array.isArray(d?.relatorios) || !d.relatorios.length) throw new Error();
   DATA = d;
+  const withText = d.relatorios.filter(r => r.text_ocr?.trim()).length;
+  ocrBtn.disabled = !withText;
+  for (const r of d.relatorios) {
+    r.index = normalize([r.titulo, r.dados?.empresa, r.dados?.municipio].join(' '));
+    r.ocr = normalize(r.text_ocr);
+  }
   const somaResgatados = d.relatorios.reduce((s,r)=>s+(r.dados?.trabalhadores_resgatados||0), 0);
   const comResgate = d.relatorios.filter(r=>(r.dados?.trabalhadores_resgatados||0) > 0).length;
   const anosVal = d.relatorios.filter(r=>r.ano).map(r=>r.ano);
   const updateDate = d.extracted_at || d.processed_at;
   document.getElementById('meta').innerHTML = `
-    <span><strong>Total:</strong> ${d.total} relatórios</span>
+    <span><strong>Total:</strong> ${d.relatorios.length} relatórios</span>
     <span><strong>Período:</strong> ${Math.min(...anosVal)}–${Math.max(...anosVal)}</span>
-    <span><strong>Trabalhadores resgatados:</strong> ${somaResgatados.toLocaleString('pt-BR')} (em ${comResgate} operações)</span>
-    ${updateDate ? `<span><strong>Atualizado:</strong> ${new Date(updateDate).toLocaleDateString('pt-BR')}</span>` : ''}
+    <span>Texto pesquisável em ${withText} de ${d.relatorios.length} relatórios. A extração pode ser parcial.</span>
+    ${comResgate ? `<span>Resgates identificados pela IA: ${somaResgatados.toLocaleString('pt-BR')} em ${comResgate} relatórios. Não é o total oficial.</span>` : ''}
+    ${updateDate ? `<span><strong>Processamento:</strong> ${new Date(updateDate).toLocaleDateString('pt-BR')}</span>` : ''}
   `;
   const anos = [...new Set(d.relatorios.map(r=>r.ano).filter(Boolean))].sort((a,b)=>b-a);
   const ufs = [...new Set(d.relatorios.flatMap(r=>r.ufs||[]))].sort();
-  anos.forEach(a => document.getElementById('ano').insertAdjacentHTML('beforeend', `<option value="${a}">${a}</option>`));
-  ufs.forEach(u => document.getElementById('uf').insertAdjacentHTML('beforeend', `<option value="${u}">${u}</option>`));
+  anos.forEach(a => document.getElementById('ano').insertAdjacentHTML('beforeend', `<option value="${escapeHtml(a)}">${escapeHtml(a)}</option>`));
+  ufs.forEach(u => document.getElementById('uf').insertAdjacentHTML('beforeend', `<option value="${escapeHtml(u)}">${escapeHtml(u)}</option>`));
   render();
+}).catch(() => {
+  DATA = null;
+  window.dfAviso?.();
+  document.getElementById('meta').textContent = 'Dados indisponíveis.';
+  document.getElementById('anos').replaceChildren();
+  document.querySelectorAll('.filters input,.filters button,.filters select').forEach(el => el.disabled = true);
 });
 
 function resgatadosPill(d) {
   const n = d.trabalhadores_resgatados || 0;
-  if (n > 0) return `<span class="pill resgate-pill">${n} resgatado(s)</span>`;
+  if (n > 0) return `<span class="pill resgate-pill">${escapeHtml(n)} resgatado(s)</span>`;
   if (d.resgate_status === 'sem_resgate') return `<span class="pill sem-resgate-pill">sem resgate</span>`;
   return `<span class="pill nao-detectado-pill">— resgatados não detectados</span>`;
 }
@@ -112,51 +141,54 @@ function tipoPessoa(cnpjCpf) {
 // - chave ausente (não reprocessado ainda) -> nada
 function punicaoBlock(d) {
   if (!('punicao' in d)) return '';
-  if (d.punicao) return `<div class="punicao"><strong>Punição:</strong> ${d.punicao}</div>`;
-  return `<div class="punicao" style="background:#f6f6f6;border-left-color:#bbb;color:#888"><strong>Punição:</strong> não mencionada no relatório</div>`;
+  if (d.punicao) return `<div class="punicao"><strong>Punição:</strong> ${escapeHtml(d.punicao)}</div>`;
+  return `<div class="punicao" style="background:#f6f6f6;border-left-color:#bbb;color:#888"><strong>Punição:</strong> não detectada na extração</div>`;
 }
 
 function render() {
   if (!DATA) return;
-  const q = document.getElementById('q').value.trim().toLowerCase();
+  const q = normalize(document.getElementById('q').value.trim());
+  const includeOCR = ocrBtn.getAttribute('aria-pressed') === 'true';
   const ano = document.getElementById('ano').value;
   const uf = document.getElementById('uf').value;
 
   const filtered = DATA.relatorios.filter(r => {
-    if (q && !r.titulo.toLowerCase().includes(q)) return false;
+    if (q && !r.index.includes(q) && !(includeOCR && r.ocr.includes(q))) return false;
     if (ano && String(r.ano) !== ano) return false;
     if (uf && !(r.ufs||[]).includes(uf)) return false;
     return true;
   });
 
+  document.getElementById('count').textContent = filtered.length + ' de ' + DATA.relatorios.length + ' relatórios neste recorte.';
   // Agrupa por ano
   const byYear = {};
   filtered.forEach(r => { const a = r.ano || 'sem ano'; (byYear[a] = byYear[a] || []).push(r); });
   const anos = Object.keys(byYear).sort((a,b) => String(b).localeCompare(String(a)));
 
   if (filtered.length === 0) {
-    document.getElementById('anos').innerHTML = '<div class="empty">Nenhum resultado.</div>';
+    document.getElementById('anos').innerHTML = '<div class="empty">Nenhum resultado nesta cópia. Há documentos sem texto pesquisável.</div>';
     return;
   }
 
   document.getElementById('anos').innerHTML = anos.map(ano => `
     <div class="year-block">
-      <h3>${ano} <span style="font-size:0.6em;color:#888;font-weight:400;">${byYear[ano].length} operações</span></h3>
+      <h3>${escapeHtml(ano)} <span style="font-size:0.6em;color:#888;font-weight:400;">${byYear[ano].length} operações</span></h3>
       <div class="grid">${byYear[ano].map(r => {
         const d = r.dados || {};
         return `
         <div class="card">
           <div class="card-meta">
-            ${r.op_num ? `<span class="pill">Op. ${String(r.op_num).padStart(2,'0')}</span>` : ''}
-            ${(r.ufs||[]).map(u=>`<span class="uf-tag">${u}</span>`).join('')}
+            ${r.op_num ? `<span class="pill">Op. ${escapeHtml(String(r.op_num).padStart(2,'0'))}</span>` : ''}
+            ${(r.ufs||[]).map(u=>`<span class="uf-tag">${escapeHtml(u)}</span>`).join('')}
             ${resgatadosPill(d)}
           </div>
-          <h4>${d.empresa || r.titulo.replace(/^Op[\.\s\-]+\d+[\s\-]+de[\s\-]+\d{4}[\s\-]*/, '').trim() || r.titulo}</h4>
-          ${d.cnpj_cpf ? `<div style="font-size:0.78em;color:#666"><code>${d.cnpj_cpf}</code> · ${tipoPessoa(d.cnpj_cpf)} · ${d.municipio || '?'}</div>` : ''}
-          ${d.tipo_trabalho ? `<div style="font-size:0.78em;color:#1e7e6d;font-weight:600">${d.tipo_trabalho}</div>` : ''}
-          ${r.resumo ? `<div style="font-size:0.83em;color:#444;line-height:1.45;margin-top:4px">${r.resumo}</div>` : ''}
+          <h4>${escapeHtml(d.empresa || r.titulo.replace(/^Op[\.\s\-]+\d+[\s\-]+de[\s\-]+\d{4}[\s\-]*/, '').trim() || r.titulo)}</h4>
+          ${d.cnpj_cpf ? `<div style="font-size:0.78em;color:#666"><code>${escapeHtml(d.cnpj_cpf)}</code> · ${tipoPessoa(d.cnpj_cpf)} · ${escapeHtml(d.municipio || '?')}</div>` : ''}
+          ${d.tipo_trabalho ? `<div style="font-size:0.78em;color:#1e7e6d;font-weight:600">${escapeHtml(d.tipo_trabalho)}</div>` : ''}
+          ${r.resumo ? `<div style="font-size:0.83em;color:#444;line-height:1.45;margin-top:4px">${escapeHtml(r.resumo)}</div>` : ''}
           ${punicaoBlock(d)}
-          <a class="open" href="${r.url}" target="_blank">Ver PDF →</a>
+          ${includeOCR && q && r.ocr.includes(q) ? `<p>…${escapeHtml(r.text_ocr.slice(Math.max(0,r.ocr.indexOf(q)-65),r.ocr.indexOf(q)+q.length+65))}…</p>` : ''}
+          ${pdfLink(r.url)}
         </div>`;
       }).join('')}
       </div>
@@ -166,41 +198,13 @@ function render() {
 
 ['q','ano','uf'].forEach(id => document.getElementById(id).addEventListener('input', render));
 
-// === Busca full-text via API (dentro do texto OCR dos PDFs) ===
-document.getElementById('fts-btn').addEventListener('click', async () => {
-  const q = document.getElementById('q').value.trim();
-  if (q.length < 3) { alert('Digite ao menos 3 caracteres'); return; }
-  const out = document.getElementById('anos');
-  out.innerHTML = '<div class="loading">Buscando dentro de '+ (DATA?.total||409) +' relatórios…</div>';
-  try {
-    const r = await fetch('https://ibama-worker.datafixers.org/api/te/busca?q=' + encodeURIComponent(q) + '&limit=30').then(r=>r.json());
-    if (r.erro) { out.innerHTML = '<div class="empty">Erro: ' + r.erro + '</div>'; return; }
-    if (!Array.isArray(r) || r.length === 0) {
-      out.innerHTML = '<div class="empty">Nenhum relatório cita "' + q + '". (Os textos foram extraídos por OCR — alguns PDFs podem ter qualidade ruim de scan)</div>';
-      return;
-    }
-    out.innerHTML = '<h3 style="margin-bottom:14px">'+ r.length +' relatórios citam "<mark>'+ q +'</mark>"</h3>' +
-      r.map(x => `
-        <div class="card" style="margin-bottom:12px">
-          <div class="card-meta">
-            <span class="pill">${x.ano || '?'}</span>
-            ${x.op_num ? `<span class="pill">Op. ${String(x.op_num).padStart(2,'0')}</span>` : ''}
-            ${(x.ufs||'').split(',').filter(Boolean).map(u=>`<span class="uf-tag">${u}</span>`).join('')}
-            ${resgatadosPill(x)}
-          </div>
-          <h4>${x.empresa || x.titulo}</h4>
-          ${x.cnpj_cpf ? `<div style="font-size:0.78em;color:#666"><code>${x.cnpj_cpf}</code> · ${tipoPessoa(x.cnpj_cpf)} · ${x.municipio || '?'}</div>` : ''}
-          <div style="font-size:0.85em;color:#444;background:#fef9e8;padding:10px 14px;border-left:3px solid #d96e30;margin:8px 0;border-radius:0 4px 4px 0;line-height:1.5">
-            ${x.trecho || '(sem trecho)'}
-          </div>
-          ${x.punicao ? `<div class="punicao"><strong>Punição:</strong> ${x.punicao}</div>` : ''}
-          <a class="open" href="${x.url}" target="_blank">Ver PDF →</a>
-        </div>`).join('');
-  } catch(e) {
-    out.innerHTML = '<div class="empty">Erro: ' + e.message + '</div>';
-  }
+// A busca local usa o OCR já baixado e respeita os mesmos filtros.
+ocrBtn.addEventListener('click', () => {
+  const active = ocrBtn.getAttribute('aria-pressed') !== 'true';
+  ocrBtn.setAttribute('aria-pressed', String(active));
+  ocrBtn.textContent = active ? '✓ Texto dos PDFs incluído' : 'Incluir texto dos PDFs';
+  render();
 });
-
 </script>
 </body>
 </html>

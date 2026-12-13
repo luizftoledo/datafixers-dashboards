@@ -1311,7 +1311,8 @@
       await loadSourceCatalogAndData();
       await applySource(activeSourceId);
     } catch (error) {
-      updatedLine.textContent = `Falha ao carregar os dados: ${error.message}`;
+      window.dfAviso?.();
+      updatedLine.textContent = "Dados indisponíveis no momento.";
       return;
     }
   }

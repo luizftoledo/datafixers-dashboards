@@ -3,7 +3,8 @@
 Scraper Relatórios Trabalho Escravo MTE — v2.
 Entra em cada página índice (operacoes-2025, etc) e extrai PDFs individuais.
 """
-import re, json, urllib.request, datetime
+import re, json, urllib.request, datetime, os, html
+from urllib.parse import urljoin, urlsplit, parse_qs
 from pathlib import Path
 
 ROOT_PAGE = "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/areas-de-atuacao/copy_of_combate-ao-trabalho-escravo-e-analogo-ao-de-escravo"
@@ -37,7 +38,33 @@ def parse_meta(text, url):
                 'tipo': 'consolidado_anual', 'ufs': ufs}
     return {'ano': None, 'op_num': None, 'tipo': 'outro', 'ufs': ufs}
 
+def index_pages(url, paginate=False):
+    """Percorra apenas páginas do mesmo índice, sem seguir links arbitrários."""
+    origin = urlsplit(url)
+    pending = {0: url}
+    visited = set()
+    while pending:
+        offset = min(pending)
+        current = pending.pop(offset)
+        if len(visited) >= 100:
+            raise ValueError("Índice excedeu o limite de conferência")
+        visited.add(offset)
+        page = fetch(current)
+        yield page
+        if not paginate:
+            break
+        for href in re.findall(r'<a[^>]+href="([^"]+)"', page, re.I):
+            dest = urlsplit(urljoin(current, html.unescape(href)))
+            if (dest.scheme, dest.netloc, dest.path) != (origin.scheme, origin.netloc, origin.path):
+                continue
+            raw = parse_qs(dest.query).get("b_start:int", [""])[0]
+            if raw.isdecimal() and int(raw) not in visited:
+                pending[int(raw)] = origin._replace(query="b_start:int=" + str(int(raw))).geturl()
+
+
 def main():
+    # O inventário ampliado fica isolado do fluxo de OCR até a conferência.
+    paginate = os.environ.get("DF_MTE_PAGINAR") == "1"
     main_html = fetch(ROOT_PAGE)
     # Pega links da página principal (que apontam pra páginas índice ou PDFs diretos)
     main_links = re.findall(r'<a[^>]+href="([^"]+)"[^>]*>(?:[^<]|<br/?>)*</a>', main_html)
@@ -79,8 +106,10 @@ def main():
     # PDFs dentro de cada índice
     for idx_url in indices:
         try:
-            idx_html = fetch(idx_url)
+            idx_html = "\n".join(index_pages(idx_url, paginate))
         except Exception as e:
+            if paginate:
+                raise
             print(f"  ❌ {idx_url}: {e}")
             continue
 
@@ -116,7 +145,8 @@ def main():
         'total': len(final),
         'relatorios': final,
     }
-    (OUT / 'relatorios.json').write_text(json.dumps(out, ensure_ascii=False, indent=2))
+    target = 'relatorios_paginados.json' if paginate else 'relatorios.json'
+    (OUT / target).write_text(json.dumps(out, ensure_ascii=False, indent=2))
     print(f"\nTotal PDFs únicos extraídos: {len(final)}")
     print()
     print("=== Por ano (top 10 mais recentes) ===")

@@ -853,7 +853,9 @@ async function bootstrap() {
     refresh();
   } catch (error) {
     console.error(error);
-    refs.kpiNote.textContent = `Erro ao carregar dados: ${error.message}`;
+    window.dfAviso?.();
+    refs.kpiNote.textContent = "Indicadores indisponíveis.";
+    if (refs.exportCurrent) refs.exportCurrent.disabled = true;
     refs.tableGovernments.innerHTML = '<tr><td colspan="6">Erro ao carregar dados.</td></tr>';
     refs.tablePartiesPro.innerHTML = '<tr><td colspan="5">Erro ao carregar dados.</td></tr>';
     refs.tablePartiesAnti.innerHTML = '<tr><td colspan="5">Erro ao carregar dados.</td></tr>';

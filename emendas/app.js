@@ -90,6 +90,8 @@ function renderHeader(report, meta) {
     : '—';
   setText('dateline-updated', upStr);
 
+  const aggregate = parseHttpDate(meta.source_last_modified);
+  setText('dateline-aggregate', aggregate ? aggregate.toLocaleDateString('pt-BR') : '—');
   const ptDate = parseHttpDate(meta.documents_last_modified);
   setText('dateline-source-pt', ptDate ? ptDate.toLocaleDateString('pt-BR') : '—');
 
@@ -596,7 +598,7 @@ async function fetchDashboardJson(filename) {
   } catch (err) {
     console.error('[dashboard] falha ao carregar dados:', err);
     setText('spotlight-title', 'Falha ao carregar dados');
-    setText('spotlight-body-1', `Erro: ${err && err.message ? err.message : err}`);
+    setText('spotlight-body-1', 'A consulta está indisponível. Os valores não puderam ser verificados.');
     const retry = document.createElement('button');
     retry.type = 'button';
     retry.textContent = 'Tentar novamente';

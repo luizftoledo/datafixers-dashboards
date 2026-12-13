@@ -9,12 +9,12 @@
   <meta property="og:title" content="Basômetro da Câmara - apoio ao governo">
   <meta property="og:description" content="Acompanhe alinhamento por governo, partido e deputado nas votações nominais da Câmara.">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://luizftoledo.github.io/basometro-dashboard/">
+  <meta property="og:url" content="https://dashboards.datafixers.org/basometro/">
   <link rel="icon" type="image/png" href="/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <script src="/lai/vendor/chart.umd.min.js"></script>
   <script src="/styles/chart-editorial.js?v=20261120"></script>
   <style>
     :root {
@@ -440,12 +440,14 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--basometro">
-<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
+<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
   <main class="page">
     <div class="quick-nav">
-      <a class="nav-btn" href="https://luizftoledo.github.io/" target="_blank" rel="noopener noreferrer">Voltar para home</a>
+      <a class="nav-btn" href="/" target="_blank" rel="noopener noreferrer">Voltar para home</a>
       <a class="nav-btn" href="https://datafixers.org/" target="_blank" rel="noopener noreferrer">Ir para datafixers.org</a>
     </div>
 
@@ -456,7 +458,7 @@
         <span class="pill" id="status-updated">Atualizado: --</span>
         <span class="pill" id="status-range">Período: --</span>
         <span class="pill" id="status-source">Fonte: Câmara dos Deputados</span>
-        <a class="scraper-health-btn is-loading" id="scraper-health-btn" href="https://github.com/luizftoledo/luizftoledo.github.io/actions" target="_blank" rel="noopener noreferrer">Testando raspador...</a>
+        <a class="scraper-health-btn is-loading" id="scraper-health-btn" href="https://github.com/luizftoledo/datafixers-dashboards/actions/workflows/basometro.yml" target="_blank" rel="noopener noreferrer">Testando raspador...</a>
       </div>
       <p class="update-schedule-note" id="update-schedule-note" aria-live="polite">Frequência de atualização: carregando...</p>
       <div class="filters">
@@ -629,6 +631,6 @@
   </main>
 
   <script src="../scripts/dashboard-update-schedule.js"></script>
-  <script src="./app.js"></script>
+  <script src="./app.js?v=20261213-r1"></script>
 </body>
 </html>

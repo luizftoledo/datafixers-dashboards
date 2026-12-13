@@ -144,8 +144,8 @@ function getRecentStats(items) {
 
 function renderHero(items) {
   refs.heroMeta.innerHTML = `
-    <span>Atualizado: ${formatDateTime(state.metadata?.generated_at)}</span>
-    <span>Base organizada por tipo de menção</span>
+    <span>Coleta: ${formatDateTime(state.metadata?.generated_at)}</span>
+    <span>A data de coleta não é a de publicação.</span>
   `;
 
   refs.toolbarCopy.textContent = items.length
@@ -281,7 +281,8 @@ async function init() {
     render();
   } catch (error) {
     refs.toolbarCopy.textContent = "Não foi possível carregar a base agora.";
-    refs.recentList.innerHTML = `<div class="empty-state">${error.message}</div>`;
+    window.dfAviso?.();
+    refs.recentList.textContent = "Não foi possível consultar as menções recentes.";
     refs.categoryStack.innerHTML = '<div class="empty-state">Sem dados para exibir.</div>';
   }
 }

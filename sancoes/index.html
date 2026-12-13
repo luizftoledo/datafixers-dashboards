@@ -16,14 +16,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,400;6..72,600;6..72,700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <link rel="preload" href="./data/sancoes.json" as="fetch" type="application/json" crossorigin="anonymous">
-  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.2/dist/chart.umd.min.js"></script>
+  <script src="/lai/vendor/chart.umd.min.js"></script>
   <script src="/styles/chart-editorial.js?v=20261120"></script>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles/platform.css?v=20261120-editorial">
   <script defer src="/assets/course-banner.js?v=20261028-course3" data-df-course-loader></script>
+<link rel="stylesheet" href="/styles/painel.css?v=20261213">
+<script src="/assets/df-painel.js?v=20261213"></script>
 </head>
 <body class="df-ui df-ui--sancoes">
-<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="/"><img class="df-sitebar__logo" src="/assets/datafixers-logo.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
+<div class="df-sitebar"><div class="df-sitebar__inner"><a class="df-sitebar__brand" href="https://datafixers.org/"><img class="df-sitebar__logo" src="/assets/df-marca.svg" alt="Data Fixers" width="147" height="32"></a><a class="df-sitebar__nav" href="/">Todos os painéis</a></div></div>
   <div class="wrap">
     <nav class="topbar" aria-label="Navegação">
       <a href="/">Dashboards</a>
@@ -62,7 +64,7 @@
         </div>
         <form class="search-form" id="search-form">
           <label class="sr-only" for="search-input">CNPJ, CPF ou nome</label>
-          <input id="search-input" type="search" autocomplete="off" placeholder="Ex.: 00.000.000/0001-00 ou nome da empresa">
+          <input aria-label="Pesquisar nome ou documento" id="search-input" type="search" autocomplete="off" placeholder="Ex.: 00.000.000/0001-00 ou nome da empresa">
           <button type="submit">Buscar</button>
         </form>
         <div class="search-status" id="search-status" aria-live="polite"></div>
@@ -121,6 +123,6 @@
       </section>
     </main>
   </div>
-  <script src="./app.js"></script>
+  <script src="./app.js?v=20261213-r1"></script>
 </body>
 </html>
