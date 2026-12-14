@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T05:09:51.474178+00:00",
-  "snapshot_date": "2026-12-13",
+  "generated_at": "2026-12-14T04:20:08.221548+00:00",
+  "snapshot_date": "2026-12-14",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 30943716240.24,
     "total_pago": 40385215916.11
   },
-  "run_date": "2026-12-13",
+  "run_date": "2026-12-14",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -4283,7 +4283,7 @@
       "source": {
         "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/apoiamento-emendas-parlamentares-documentos/2026",
         "download_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares-apoiamento/2026_ApoiamentoEmendasParlamentares.zip",
-        "last_modified": "Mon, 07 Dec 2026 10:45:33 GMT",
+        "last_modified": "Fri, 11 Dec 2026 16:56:47 GMT",
         "etag": "\"3bb0d782befa6b2367427aa3f827d77c\""
       }
     },
@@ -6759,6 +6759,17 @@
       "autores_com_aumento": 0,
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-12-12",
+      "interval_days": 1,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-14",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 344648056293.2,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-13",
       "interval_days": 1,
       "source_changed": false
     }
@@ -9363,7 +9374,17 @@
       "empenhado": 43589216023.0,
       "liquidado": 31999462686.0,
       "pago": 31435563341.0
+    },
+    {
+      "date": "2026-12-14",
+      "last_update": "",
+      "base_siafi_date": "10/12/2026",
+      "dotacao_inicial_emenda": 49644939278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 43589216023.0,
+      "liquidado": 31999462686.0,
+      "pago": 31435563341.0
     }
   ],
-  "updated_at": "2026-12-13T05:09:51.474178+00:00"
+  "updated_at": "2026-12-14T04:20:08.221548+00:00"
 }
