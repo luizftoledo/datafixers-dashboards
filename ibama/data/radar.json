@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-07T20:53:16.133246+00:00",
+  "generated_at": "2026-12-15T03:49:48.853583+00:00",
   "year": 2026,
-  "through": "2026-12-06",
+  "through": "2026-12-13",
   "previous_year": 2025,
-  "total_current": 15338,
-  "total_previous": 15269,
+  "total_current": 15674,
+  "total_previous": 15645,
   "places": [
     {
       "city": "RIO DE JANEIRO",
       "uf": "RJ",
-      "current": 306,
+      "current": 310,
       "previous": 84,
-      "delta": 222
+      "delta": 226
     },
     {
       "city": "FLORIANOPOLIS",
@@ -28,13 +28,6 @@
       "delta": 118
     },
     {
-      "city": "GOIANIA",
-      "uf": "GO",
-      "current": 209,
-      "previous": 93,
-      "delta": 116
-    },
-    {
       "city": "SENA MADUREIRA",
       "uf": "AC",
       "current": 143,
@@ -42,11 +35,18 @@
       "delta": 112
     },
     {
+      "city": "GOIANIA",
+      "uf": "GO",
+      "current": 209,
+      "previous": 109,
+      "delta": 100
+    },
+    {
       "city": "ALENQUER",
       "uf": "PA",
-      "current": 98,
+      "current": 100,
       "previous": 0,
-      "delta": 98
+      "delta": 100
     },
     {
       "city": "CARUARU",
@@ -56,18 +56,18 @@
       "delta": 92
     },
     {
-      "city": "NOVO PROGRESSO",
-      "uf": "PA",
-      "current": 167,
-      "previous": 82,
-      "delta": 85
-    },
-    {
       "city": "CUJUBIM",
       "uf": "RO",
       "current": 112,
       "previous": 32,
       "delta": 80
+    },
+    {
+      "city": "FEIRA DE SANTANA",
+      "uf": "BA",
+      "current": 79,
+      "previous": 8,
+      "delta": 71
     }
   ],
   "method": "Autos por municipio e UF com data do auto entre 1 jan e a data de corte em cada ano. Normalizacao de caixa e acentos. Selecionados apenas locais com >=30 autos no ano atual, >=20 a mais que no anterior e pelo menos 1,8 vez o volume anterior."
