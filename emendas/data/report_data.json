@@ -1,298 +1,298 @@
 {
-  "generated_at": "2026-12-16T21:39:39.910995+00:00",
-  "snapshot_date": "2026-12-16",
+  "generated_at": "2026-12-17T18:19:47.081898+00:00",
+  "snapshot_date": "2026-12-17",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
     "download_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares/EmendasParlamentares.zip",
     "senado_reference_url": "https://www9.senado.gov.br/QvAJAXZfc/opendoc.htm?document=senado%2Fsigabrasilpainelcidadao.qvw&host=QVS%40www9&anonymous=true&Sheet=shOrcamentoVisaoGeral",
-    "etag": "\"dbb853702855235ef28d3ae57f6d0796-6\"",
-    "last_modified": "Mon, 14 Dec 2026 18:13:02 GMT",
-    "zip_bytes": 47624251
+    "etag": "\"2590d2e8c15a08a37ed05a99193a9660-6\"",
+    "last_modified": "Thu, 17 Dec 2026 11:08:33 GMT",
+    "zip_bytes": 47778954
   },
   "metrics": {
-    "total_empenhado_atual": 345997114563.42,
-    "total_empenhado_snapshot_anterior": 344648056293.2,
-    "delta_liquido_desde_snapshot_anterior": 0.0,
-    "delta_positivo_desde_snapshot_anterior": 0.0,
-    "delta_negativo_desde_snapshot_anterior": 0.0,
-    "autores_com_aumento": 0,
-    "destinos_com_aumento": 0,
-    "pares_autor_destino_com_aumento": 0,
+    "total_empenhado_atual": 346402050672.74,
+    "total_empenhado_snapshot_anterior": 345997114563.42,
+    "delta_liquido_desde_snapshot_anterior": 404936109.32,
+    "delta_positivo_desde_snapshot_anterior": 408439537.97,
+    "delta_negativo_desde_snapshot_anterior": -3503428.65,
+    "autores_com_aumento": 236,
+    "destinos_com_aumento": 43,
+    "pares_autor_destino_com_aumento": 289,
     "total_autores_mapeados": 1614,
     "total_destinos_mapeados": 5459,
-    "total_linhas_csv": 95157,
+    "total_linhas_csv": 95219,
     "baseline_initialized": false,
     "current_year": 2026,
-    "current_year_total_empenhado": 45164899131.35,
-    "current_year_total_liquidado": 31947679012.41,
-    "current_year_total_pago": 41610051352.07,
-    "current_year_total_empenhado_por_ano_emenda": 45164899131.35,
-    "current_year_total_pago_por_ano_emenda": 41610051352.07,
+    "current_year_total_empenhado": 45618398469.07,
+    "current_year_total_liquidado": 32671408209.11,
+    "current_year_total_pago": 43336578361.1,
+    "current_year_total_empenhado_por_ano_emenda": 43929122088.51,
+    "current_year_total_pago_por_ano_emenda": 31994021599.41,
     "_pago_e_empenhado_source": "por_data_documento"
   },
   "top_authors_today": [
     {
       "author": "COM. ASSUNTOS SOCIAIS",
       "party": "Comissao",
-      "delta_empenhado": 160313724.0,
-      "share_in_day": 0.11831840895687729,
-      "current_empenhado": 5095032839.3
-    },
-    {
-      "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-      "party": "Comissao",
-      "delta_empenhado": 76121604.84,
-      "share_in_day": 0.0561810115016287,
-      "current_empenhado": 2792475422.25
-    },
-    {
-      "author": "COM. DESENV REGIONAL E TURISMO",
-      "party": "Comissao",
-      "delta_empenhado": 47269485.11,
-      "share_in_day": 0.03488690881153757,
-      "current_empenhado": 9816001094.61
-    },
-    {
-      "author": "COM. DA SAUDE",
-      "party": "Comissao",
-      "delta_empenhado": 43171775.0,
-      "share_in_day": 0.03186262287715486,
-      "current_empenhado": 13591768647.05
-    },
-    {
-      "author": "COM. AGRICULTURA E REFORMA AGRARIA",
-      "party": "Comissao",
-      "delta_empenhado": 30673514.91,
-      "share_in_day": 0.02263837050698325,
-      "current_empenhado": 1071768315.13
-    },
-    {
-      "author": "IRAJA",
-      "party": "PSD",
-      "delta_empenhado": 28314270.0,
-      "share_in_day": 0.02089714650490835,
-      "current_empenhado": 306222529.58
-    },
-    {
-      "author": "COM. DESENV. URBANO",
-      "party": "Comissao",
-      "delta_empenhado": 22237048.98,
-      "share_in_day": 0.01641189655858628,
-      "current_empenhado": 2010734901.57
+      "delta_empenhado": 82840784.0,
+      "share_in_day": 0.20282263664220646,
+      "current_empenhado": 5177873623.3
     },
     {
       "author": "COM. TURISMO",
       "party": "Comissao",
-      "delta_empenhado": 19246301.4,
-      "share_in_day": 0.014204596482036183,
-      "current_empenhado": 1998380511.23
+      "delta_empenhado": 49604698.68,
+      "share_in_day": 0.12144930661351272,
+      "current_empenhado": 2047985209.91
     },
     {
-      "author": "SAULLO VIANNA",
-      "party": "MDB",
-      "delta_empenhado": 19030372.99,
-      "share_in_day": 0.014045232047835976,
-      "current_empenhado": 115296979.92
+      "author": "BANCADA DO DISTRITO FEDERAL",
+      "party": "Bancada",
+      "delta_empenhado": 42584504.0,
+      "share_in_day": 0.10426146354892764,
+      "current_empenhado": 2331958438.1
     },
     {
-      "author": "FABIO MACEDO",
-      "party": "PODE",
-      "delta_empenhado": 17019472.04,
-      "share_in_day": 0.01256110083912004,
-      "current_empenhado": 115251386.19
+      "author": "COM. DESENV REGIONAL E TURISMO",
+      "party": "Comissao",
+      "delta_empenhado": 16274917.63,
+      "share_in_day": 0.03984657731934707,
+      "current_empenhado": 9832276012.24
     },
     {
-      "author": "VANDERLAN CARDOSO",
-      "party": "PSD",
-      "delta_empenhado": 13788869.0,
-      "share_in_day": 0.010176777138523758,
-      "current_empenhado": 314485258.55
-    },
-    {
-      "author": "LUCAS BARRETO",
-      "party": "PSD",
-      "delta_empenhado": 12972357.0,
-      "share_in_day": 0.00957415623793138,
-      "current_empenhado": 310978596.61
-    },
-    {
-      "author": "EFRAIM FILHO",
-      "party": "PL",
-      "delta_empenhado": 10772566.8,
-      "share_in_day": 0.007950616655612584,
-      "current_empenhado": 350582412.93
-    },
-    {
-      "author": "SERGIO PETECAO",
-      "party": "PSD",
-      "delta_empenhado": 10718326.03,
-      "share_in_day": 0.007910584639345556,
-      "current_empenhado": 375458334.69
-    },
-    {
-      "author": "JAIME BAGATTOLI",
-      "party": "PL",
-      "delta_empenhado": 10032428.0,
-      "share_in_day": 0.007404362454548348,
-      "current_empenhado": 210579890.06
-    },
-    {
-      "author": "MAGDA MOFATTO",
-      "party": "PL",
-      "delta_empenhado": 10009240.0,
-      "share_in_day": 0.007387248715322304,
-      "current_empenhado": 254405610.15
-    },
-    {
-      "author": "VINICIUS GURGEL",
-      "party": "PL",
-      "delta_empenhado": 9894643.0,
-      "share_in_day": 0.007302671210833472,
-      "current_empenhado": 224247389.84
-    },
-    {
-      "author": "MARCOS TAVARES",
-      "party": "PDT",
-      "delta_empenhado": 9560161.99,
-      "share_in_day": 0.007055809869570578,
-      "current_empenhado": 114688126.71
-    },
-    {
-      "author": "DR. HIRAN",
+      "author": "TEREZA CRISTINA",
       "party": "PP",
-      "delta_empenhado": 9511127.95,
-      "share_in_day": 0.007019620643515747,
-      "current_empenhado": 208383316.93
+      "delta_empenhado": 15965878.0,
+      "share_in_day": 0.03908994236785347,
+      "current_empenhado": 275960639.09
     },
     {
-      "author": "VANDER LOUBET",
-      "party": "PT",
-      "delta_empenhado": 9151199.7,
-      "share_in_day": 0.006753978146940512,
-      "current_empenhado": 252673905.1
+      "author": "MARCELO QUEIROZ",
+      "party": "PSDB",
+      "delta_empenhado": 14273431.0,
+      "share_in_day": 0.03494625194940943,
+      "current_empenhado": 114367947.35
+    },
+    {
+      "author": "COM. DA SAUDE",
+      "party": "Comissao",
+      "delta_empenhado": 9149847.0,
+      "share_in_day": 0.022401961978206084,
+      "current_empenhado": 13600918494.05
+    },
+    {
+      "author": "BANCADA DE TOCANTINS",
+      "party": "Bancada",
+      "delta_empenhado": 8734191.2,
+      "share_in_day": 0.021384294095057783,
+      "current_empenhado": 2314789237.27
+    },
+    {
+      "author": "BANCADA DE SAO PAULO",
+      "party": "Bancada",
+      "delta_empenhado": 7269027.7,
+      "share_in_day": 0.01779707159627115,
+      "current_empenhado": 2493904196.51
+    },
+    {
+      "author": "BANCADA DE ALAGOAS",
+      "party": "Bancada",
+      "delta_empenhado": 7035648.0,
+      "share_in_day": 0.017225678089266595,
+      "current_empenhado": 2481450670.75
+    },
+    {
+      "author": "BANCADA DO ACRE",
+      "party": "Bancada",
+      "delta_empenhado": 6020574.35,
+      "share_in_day": 0.014740429831849955,
+      "current_empenhado": 2358398938.44
+    },
+    {
+      "author": "SARGENTO PORTUGAL",
+      "party": "PODE",
+      "delta_empenhado": 5500000.0,
+      "share_in_day": 0.013465885372742676,
+      "current_empenhado": 111891233.24
+    },
+    {
+      "author": "CARLOS FAVARO",
+      "party": "PSD",
+      "delta_empenhado": 4553025.63,
+      "share_in_day": 0.011147367496861729,
+      "current_empenhado": 305439072.51
+    },
+    {
+      "author": "FELIPE FRANCISCHINI",
+      "party": "PODE",
+      "delta_empenhado": 4300000.0,
+      "share_in_day": 0.010527874018689728,
+      "current_empenhado": 190500754.0
+    },
+    {
+      "author": "FERNANDO COELHO FILHO",
+      "party": "UNIÃO",
+      "delta_empenhado": 3919988.41,
+      "share_in_day": 0.009597475380279968,
+      "current_empenhado": 251240368.89
+    },
+    {
+      "author": "CARLOS VIANA",
+      "party": "PSD",
+      "delta_empenhado": 3315180.35,
+      "share_in_day": 0.008116697924194354,
+      "current_empenhado": 319412866.01
+    },
+    {
+      "author": "BANCADA DA BAHIA",
+      "party": "Bancada",
+      "delta_empenhado": 3301288.06,
+      "share_in_day": 0.00808268483606619,
+      "current_empenhado": 2306088446.64
+    },
+    {
+      "author": "BANCADA DE GOIAS",
+      "party": "Bancada",
+      "delta_empenhado": 3287470.87,
+      "share_in_day": 0.008048855618481935,
+      "current_empenhado": 2395200993.19
+    },
+    {
+      "author": "EDUARDO VELLOSO",
+      "party": "SOLIDARIEDADE",
+      "delta_empenhado": 2990454.0,
+      "share_in_day": 0.007321656504810878,
+      "current_empenhado": 101552361.47
+    },
+    {
+      "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
+      "party": "Comissao",
+      "delta_empenhado": 2649019.0,
+      "share_in_day": 0.006485706582584988,
+      "current_empenhado": 213784581.0
     }
   ],
   "top_destinations_today": [
     {
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 1155835950.52,
-      "share_in_day": 0.8381342969253819,
-      "current_empenhado": 226468661260.43
+      "delta_empenhado": 288134957.84,
+      "share_in_day": 0.7079316841871576,
+      "current_empenhado": 226756796218.27
     },
     {
       "destination": "Nacional",
-      "delta_empenhado": 22049545.79,
-      "share_in_day": 0.015988843875215566,
-      "current_empenhado": 15885819008.36
+      "delta_empenhado": 19894854.84,
+      "share_in_day": 0.04888055999564313,
+      "current_empenhado": 15905713863.2
     },
     {
-      "destination": "TOCANTINS (UF)",
-      "delta_empenhado": 18780959.55,
-      "share_in_day": 0.013618685524482579,
-      "current_empenhado": 1254099112.87
-    },
-    {
-      "destination": "BAHIA (UF)",
-      "delta_empenhado": 15227551.97,
-      "share_in_day": 0.011041993942590925,
-      "current_empenhado": 4202941666.05
-    },
-    {
-      "destination": "RIO GRANDE DO SUL (UF)",
-      "delta_empenhado": 13989988.22,
-      "share_in_day": 0.010144596156131745,
-      "current_empenhado": 2582087492.89
+      "destination": "SÃO PAULO (UF)",
+      "delta_empenhado": 13022574.27,
+      "share_in_day": 0.03199574603694135,
+      "current_empenhado": 5701999806.53
     },
     {
       "destination": "RIO DE JANEIRO (UF)",
-      "delta_empenhado": 10181471.59,
-      "share_in_day": 0.007382916692382931,
-      "current_empenhado": 4198956871.41
-    },
-    {
-      "destination": "TEFÉ - AM",
-      "delta_empenhado": 9950000.0,
-      "share_in_day": 0.007215069102718006,
-      "current_empenhado": 35910729.1
-    },
-    {
-      "destination": "PERNAMBUCO (UF)",
-      "delta_empenhado": 9802651.01,
-      "share_in_day": 0.007108221550450096,
-      "current_empenhado": 2101289760.05
-    },
-    {
-      "destination": "MAGÉ - RJ",
-      "delta_empenhado": 9560161.99,
-      "share_in_day": 0.006932384863419908,
-      "current_empenhado": 72906127.89
-    },
-    {
-      "destination": "PARINTINS - AM",
-      "delta_empenhado": 9080372.99,
-      "share_in_day": 0.0065844742312868455,
-      "current_empenhado": 68147440.79
+      "delta_empenhado": 12660009.01,
+      "share_in_day": 0.031104943209461867,
+      "current_empenhado": 4211616880.42
     },
     {
       "destination": "MINAS GERAIS (UF)",
-      "delta_empenhado": 6810573.77,
-      "share_in_day": 0.004938568882382782,
-      "current_empenhado": 3608632027.45
-    },
-    {
-      "destination": "RIO GRANDE DO NORTE (UF)",
-      "delta_empenhado": 6493131.23,
-      "share_in_day": 0.004708380956529283,
-      "current_empenhado": 1535249045.56
+      "delta_empenhado": 12132379.11,
+      "share_in_day": 0.029808585674317108,
+      "current_empenhado": 3620764406.56
     },
     {
       "destination": "ACRE (UF)",
-      "delta_empenhado": 6337605.55,
-      "share_in_day": 0.004595604220001925,
-      "current_empenhado": 2392365508.73
+      "delta_empenhado": 9767300.35,
+      "share_in_day": 0.02399771773120618,
+      "current_empenhado": 2402132809.08
     },
     {
-      "destination": "NATAL - RN",
-      "delta_empenhado": 4998000.0,
-      "share_in_day": 0.003624212600541165,
-      "current_empenhado": 172052315.86
+      "destination": "TOCANTINS (UF)",
+      "delta_empenhado": 8689049.2,
+      "share_in_day": 0.021348514183262817,
+      "current_empenhado": 1262788162.07
     },
     {
-      "destination": "SÃO JOSÉ - SC",
-      "delta_empenhado": 4950840.17,
-      "share_in_day": 0.003590015471664539,
-      "current_empenhado": 48426134.43
+      "destination": "PERNAMBUCO (UF)",
+      "delta_empenhado": 5846018.19,
+      "share_in_day": 0.014363343948475679,
+      "current_empenhado": 2107135778.24
     },
     {
-      "destination": "PALMEIRAS DE GOIÁS - GO",
-      "delta_empenhado": 4655000.0,
-      "share_in_day": 0.0033754921279550067,
-      "current_empenhado": 7688088.0
-    },
-    {
-      "destination": "BUJARU - PA",
-      "delta_empenhado": 4019800.0,
-      "share_in_day": 0.002914887917498074,
-      "current_empenhado": 7401492.0
-    },
-    {
-      "destination": "SERGIPE (UF)",
-      "delta_empenhado": 3872482.27,
-      "share_in_day": 0.0028080630328744006,
-      "current_empenhado": 1638634231.9
-    },
-    {
-      "destination": "SANTA CATARINA (UF)",
-      "delta_empenhado": 3635750.0,
-      "share_in_day": 0.002636400752784622,
-      "current_empenhado": 1770717408.36
+      "destination": "BAHIA (UF)",
+      "delta_empenhado": 5526274.68,
+      "share_in_day": 0.013577751796662194,
+      "current_empenhado": 4208467940.73
     },
     {
       "destination": "DISTRITO FEDERAL (UF)",
-      "delta_empenhado": 3616147.28,
-      "share_in_day": 0.0026221861819905284,
-      "current_empenhado": 4176638882.75
+      "delta_empenhado": 5222043.6,
+      "share_in_day": 0.01283027282895542,
+      "current_empenhado": 4181860926.35
+    },
+    {
+      "destination": "MATO GROSSO DO SUL (UF)",
+      "delta_empenhado": 4976562.45,
+      "share_in_day": 0.012227139195818821,
+      "current_empenhado": 2387675638.86
+    },
+    {
+      "destination": "PARANÁ (UF)",
+      "delta_empenhado": 3125869.68,
+      "share_in_day": 0.007680089232146505,
+      "current_empenhado": 2809715346.27
+    },
+    {
+      "destination": "GOIÁS (UF)",
+      "delta_empenhado": 2967023.74,
+      "share_in_day": 0.007289813527062028,
+      "current_empenhado": 1723892315.5
+    },
+    {
+      "destination": "PARAÍBA (UF)",
+      "delta_empenhado": 2140093.87,
+      "share_in_day": 0.005258092489245983,
+      "current_empenhado": 1138751676.91
+    },
+    {
+      "destination": "ALAGOAS (UF)",
+      "delta_empenhado": 1817275.32,
+      "share_in_day": 0.004464945133917929,
+      "current_empenhado": 1410550999.21
+    },
+    {
+      "destination": "ESPÍRITO SANTO (UF)",
+      "delta_empenhado": 1661895.68,
+      "share_in_day": 0.004083185936567514,
+      "current_empenhado": 2317616865.7
+    },
+    {
+      "destination": "JOÃO PESSOA - PB",
+      "delta_empenhado": 1500000.0,
+      "share_in_day": 0.0036854171886717166,
+      "current_empenhado": 204870254.97
+    },
+    {
+      "destination": "RIO GRANDE DO SUL (UF)",
+      "delta_empenhado": 1189922.17,
+      "share_in_day": 0.0029235730789996988,
+      "current_empenhado": 2583277415.06
+    },
+    {
+      "destination": "SÃO BENTO - PB",
+      "delta_empenhado": 999000.0,
+      "share_in_day": 0.0024544878476553634,
+      "current_empenhado": 15490540.0
+    },
+    {
+      "destination": "AMAZONAS (UF)",
+      "delta_empenhado": 852925.0,
+      "share_in_day": 0.0020955896370985494,
+      "current_empenhado": 986294060.89
     }
   ],
   "top_author_destination_today": [
@@ -300,351 +300,351 @@
       "author": "COM. ASSUNTOS SOCIAIS",
       "party": "Comissao",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 160313724.0,
-      "current_empenhado": 5079644632.0
-    },
-    {
-      "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 76121604.84,
-      "current_empenhado": 2792475422.25
-    },
-    {
-      "author": "COM. DESENV REGIONAL E TURISMO",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 47269485.11,
-      "current_empenhado": 9815433908.61
-    },
-    {
-      "author": "COM. DA SAUDE",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 43171775.0,
-      "current_empenhado": 13591768647.05
-    },
-    {
-      "author": "COM. AGRICULTURA E REFORMA AGRARIA",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 30673514.91,
-      "current_empenhado": 1063668866.11
-    },
-    {
-      "author": "IRAJA",
-      "party": "PSD",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 28314270.0,
-      "current_empenhado": 296234402.0
-    },
-    {
-      "author": "COM. DESENV. URBANO",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 22237048.98,
-      "current_empenhado": 2008734901.57
+      "delta_empenhado": 82840784.0,
+      "current_empenhado": 5162485416.0
     },
     {
       "author": "COM. TURISMO",
       "party": "Comissao",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 19246301.4,
-      "current_empenhado": 1995880511.23
+      "delta_empenhado": 49604698.68,
+      "current_empenhado": 2045485209.91
     },
     {
-      "author": "FABIO MACEDO",
-      "party": "PODE",
+      "author": "BANCADA DO DISTRITO FEDERAL",
+      "party": "Bancada",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 19009472.04,
-      "current_empenhado": 115251386.19
+      "delta_empenhado": 41093704.0,
+      "current_empenhado": 41093704.0
+    },
+    {
+      "author": "COM. DESENV REGIONAL E TURISMO",
+      "party": "Comissao",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 16274917.63,
+      "current_empenhado": 9831708826.24
+    },
+    {
+      "author": "TEREZA CRISTINA",
+      "party": "PP",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 14465878.0,
+      "current_empenhado": 214392434.79
+    },
+    {
+      "author": "MARCELO QUEIROZ",
+      "party": "PSDB",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 14273431.0,
+      "current_empenhado": 48972231.0
+    },
+    {
+      "author": "COM. DA SAUDE",
+      "party": "Comissao",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 9149847.0,
+      "current_empenhado": 13600918494.05
     },
     {
       "author": "BANCADA DE TOCANTINS",
       "party": "Bancada",
       "destination": "TOCANTINS (UF)",
-      "delta_empenhado": 18510935.0,
-      "current_empenhado": 934109524.81
+      "delta_empenhado": 8659285.2,
+      "current_empenhado": 942768810.01
     },
     {
-      "author": "VANDERLAN CARDOSO",
-      "party": "PSD",
+      "author": "BANCADA DE ALAGOAS",
+      "party": "Bancada",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 13788869.0,
-      "current_empenhado": 253718272.47
-    },
-    {
-      "author": "LUCAS BARRETO",
-      "party": "PSD",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 12972357.0,
-      "current_empenhado": 248690555.43
-    },
-    {
-      "author": "EFRAIM FILHO",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 10476597.0,
-      "current_empenhado": 299405833.42
-    },
-    {
-      "author": "SERGIO PETECAO",
-      "party": "PSD",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 10456892.0,
-      "current_empenhado": 301496212.47
-    },
-    {
-      "author": "JAIME BAGATTOLI",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 10032428.0,
-      "current_empenhado": 205730622.06
-    },
-    {
-      "author": "MAGDA MOFATTO",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 10009240.0,
-      "current_empenhado": 228408859.2
-    },
-    {
-      "author": "SAULLO VIANNA",
-      "party": "MDB",
-      "destination": "TEFÉ - AM",
-      "delta_empenhado": 9950000.0,
-      "current_empenhado": 19950000.0
-    },
-    {
-      "author": "VINICIUS GURGEL",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 9894643.0,
-      "current_empenhado": 123820254.0
-    },
-    {
-      "author": "VANDER LOUBET",
-      "party": "PT",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 9738550.99,
-      "current_empenhado": 129750330.72
+      "delta_empenhado": 7200000.0,
+      "current_empenhado": 1160085148.25
     },
     {
       "author": "BANCADA DE SAO PAULO",
       "party": "Bancada",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 9614051.0,
-      "current_empenhado": 642143006.0
+      "destination": "SÃO PAULO (UF)",
+      "delta_empenhado": 6822994.7,
+      "current_empenhado": 1739362119.53
     },
     {
-      "author": "MARCOS TAVARES",
-      "party": "PDT",
-      "destination": "MAGÉ - RJ",
-      "delta_empenhado": 9560161.99,
-      "current_empenhado": 9560161.99
+      "author": "BANCADA DO ACRE",
+      "party": "Bancada",
+      "destination": "ACRE (UF)",
+      "delta_empenhado": 6020574.35,
+      "current_empenhado": 1516311273.26
     },
     {
-      "author": "DR. HIRAN",
-      "party": "PP",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 9545176.0,
-      "current_empenhado": 90103417.47
-    },
-    {
-      "author": "SAULLO VIANNA",
-      "party": "MDB",
-      "destination": "PARINTINS - AM",
-      "delta_empenhado": 9080372.99,
-      "current_empenhado": 38892054.99
-    },
-    {
-      "author": "COM. AGRICULTURA PEC ABAST D. RURAL",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 8656416.04,
-      "current_empenhado": 323999507.19
-    },
-    {
-      "author": "COM. CULTURA",
-      "party": "Comissao",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 8499997.68,
-      "current_empenhado": 80438565.64
-    },
-    {
-      "author": "CLODOALDO MAGALHAES",
-      "party": "PV",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 8359265.97,
-      "current_empenhado": 114057391.12
-    },
-    {
-      "author": "JILMAR TATTO",
-      "party": "PT",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 7365000.0,
-      "current_empenhado": 100044576.98
-    },
-    {
-      "author": "MARCIO BITTAR",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 7313250.0,
-      "current_empenhado": 116169860.95
-    },
-    {
-      "author": "OTTO ALENCAR FILHO",
-      "party": "Nao identificado",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 7307926.0,
-      "current_empenhado": 179750098.0
-    },
-    {
-      "author": "ANA PIMENTEL",
-      "party": "PT",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 7182000.0,
-      "current_empenhado": 84906063.52
-    },
-    {
-      "author": "FERNANDO DUEIRE",
-      "party": "PSD",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 7064500.0,
-      "current_empenhado": 175832099.0
-    },
-    {
-      "author": "ALEXANDRE LINDENMEYER",
-      "party": "PT",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6900205.0,
-      "current_empenhado": 83820581.23
-    },
-    {
-      "author": "MAURICIO CARVALHO",
-      "party": "UNIÃO",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6785226.0,
-      "current_empenhado": 107140098.83
-    },
-    {
-      "author": "ESPERIDIAO AMIN",
-      "party": "PP",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6756989.0,
-      "current_empenhado": 300669971.58
-    },
-    {
-      "author": "PLINIO VALERIO",
-      "party": "PSDB",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6634058.0,
-      "current_empenhado": 267720679.85
-    },
-    {
-      "author": "MOSES RODRIGUES",
-      "party": "UNIÃO",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6467500.0,
-      "current_empenhado": 122464941.33
-    },
-    {
-      "author": "MARCELO MORAES",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 6301887.0,
-      "current_empenhado": 192736782.23
+      "author": "SARGENTO PORTUGAL",
+      "party": "PODE",
+      "destination": "RIO DE JANEIRO (UF)",
+      "delta_empenhado": 5500000.0,
+      "current_empenhado": 43568991.24
     },
     {
       "author": "CARLOS FAVARO",
       "party": "PSD",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 6020757.63,
-      "current_empenhado": 265592065.88
+      "delta_empenhado": 4553025.63,
+      "current_empenhado": 270145091.51
     },
     {
-      "author": "ENFERMEIRA REJANE",
-      "party": "PCdoB",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5995872.99,
-      "current_empenhado": 26121875.99
-    },
-    {
-      "author": "GERVASIO MAIA",
-      "party": "PCdoB",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5977730.0,
-      "current_empenhado": 185662014.07
-    },
-    {
-      "author": "ZENAIDE MAIA",
-      "party": "PSD",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5910688.0,
-      "current_empenhado": 325256400.71
-    },
-    {
-      "author": "DAMIAO FELICIANO",
-      "party": "UNIÃO",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5870500.0,
-      "current_empenhado": 229764269.42
-    },
-    {
-      "author": "DELEGADO PALUMBO",
+      "author": "FELIPE FRANCISCHINI",
       "party": "PODE",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 5822740.0,
-      "current_empenhado": 100824314.0
-    },
-    {
-      "author": "DANIEL FREITAS",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5671500.0,
-      "current_empenhado": 173745722.15
-    },
-    {
-      "author": "BANCADA DA BAHIA",
-      "party": "Bancada",
-      "destination": "BAHIA (UF)",
-      "delta_empenhado": 5584156.67,
-      "current_empenhado": 1561913128.51
-    },
-    {
-      "author": "PAULO FREIRE COSTA",
-      "party": "PL",
-      "destination": "MÚLTIPLO",
-      "delta_empenhado": 5574000.0,
-      "current_empenhado": 147710413.65
+      "delta_empenhado": 4300000.0,
+      "current_empenhado": 182289816.0
     },
     {
       "author": "FERNANDO COELHO FILHO",
       "party": "UNIÃO",
       "destination": "PERNAMBUCO (UF)",
-      "delta_empenhado": 5282291.87,
-      "current_empenhado": 70101456.31
+      "delta_empenhado": 3919988.41,
+      "current_empenhado": 74021444.72
     },
     {
-      "author": "CARLOS PORTINHO",
+      "author": "CARLOS VIANA",
+      "party": "PSD",
+      "destination": "MINAS GERAIS (UF)",
+      "delta_empenhado": 3315180.35,
+      "current_empenhado": 13639097.05
+    },
+    {
+      "author": "BANCADA DA BAHIA",
+      "party": "Bancada",
+      "destination": "BAHIA (UF)",
+      "delta_empenhado": 3301288.06,
+      "current_empenhado": 1565214416.57
+    },
+    {
+      "author": "EDUARDO VELLOSO",
+      "party": "SOLIDARIEDADE",
+      "destination": "ACRE (UF)",
+      "delta_empenhado": 2790454.0,
+      "current_empenhado": 13703617.47
+    },
+    {
+      "author": "BANCADA DE GOIAS",
+      "party": "Bancada",
+      "destination": "GOIÁS (UF)",
+      "delta_empenhado": 2652740.87,
+      "current_empenhado": 937387040.33
+    },
+    {
+      "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
+      "party": "Comissao",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 2649019.0,
+      "current_empenhado": 213784581.0
+    },
+    {
+      "author": "PASTOR HENRIQUE VIEIRA",
+      "party": "PSOL",
+      "destination": "Nacional",
+      "delta_empenhado": 2250000.0,
+      "current_empenhado": 85035439.35
+    },
+    {
+      "author": "BANCADA DO AMAPA",
+      "party": "Bancada",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 2215657.0,
+      "current_empenhado": 826283248.57
+    },
+    {
+      "author": "REGINALDO LOPES",
+      "party": "PT",
+      "destination": "MINAS GERAIS (UF)",
+      "delta_empenhado": 2168027.38,
+      "current_empenhado": 66069302.1
+    },
+    {
+      "author": "MAURICIO CARVALHO",
+      "party": "UNIÃO",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 2154000.0,
+      "current_empenhado": 109294098.83
+    },
+    {
+      "author": "MARCELO CRIVELLA",
+      "party": "REPUBLICANOS",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 2150000.0,
+      "current_empenhado": 81045856.59
+    },
+    {
+      "author": "ALENCAR SANTANA",
+      "party": "PT",
+      "destination": "Nacional",
+      "delta_empenhado": 2095489.38,
+      "current_empenhado": 11257476.2
+    },
+    {
+      "author": "JANDIRA FEGHALI",
+      "party": "PCdoB",
+      "destination": "RIO DE JANEIRO (UF)",
+      "delta_empenhado": 2055398.48,
+      "current_empenhado": 77120329.23
+    },
+    {
+      "author": "ALFREDO GASPAR",
+      "party": "PL",
+      "destination": "ALAGOAS (UF)",
+      "delta_empenhado": 2030000.0,
+      "current_empenhado": 11626538.56
+    },
+    {
+      "author": "TARCISIO MOTTA",
+      "party": "PSOL",
+      "destination": "Nacional",
+      "delta_empenhado": 2000001.26,
+      "current_empenhado": 41915632.36
+    },
+    {
+      "author": "JULIO CESAR RIBEIRO",
+      "party": "REPUBLICANOS",
+      "destination": "DISTRITO FEDERAL (UF)",
+      "delta_empenhado": 2000000.0,
+      "current_empenhado": 52869567.7
+    },
+    {
+      "author": "JULIANA CARDOSO",
+      "party": "PT",
+      "destination": "SÃO PAULO (UF)",
+      "delta_empenhado": 2000000.0,
+      "current_empenhado": 58404515.25
+    },
+    {
+      "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
+      "party": "Comissao",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1960511.36,
+      "current_empenhado": 2794435933.61
+    },
+    {
+      "author": "MARCIO MARINHO",
+      "party": "REPUBLICANOS",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1900000.0,
+      "current_empenhado": 199286906.32
+    },
+    {
+      "author": "DANIELLA RIBEIRO",
+      "party": "PP",
+      "destination": "PARAÍBA (UF)",
+      "delta_empenhado": 1846477.95,
+      "current_empenhado": 42106410.2
+    },
+    {
+      "author": "NELSINHO TRAD",
+      "party": "PSD",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1812730.0,
+      "current_empenhado": 279409099.69
+    },
+    {
+      "author": "PROFESSORA LUCIENE CAVALCANTE",
+      "party": "PSOL",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1802524.0,
+      "current_empenhado": 71200549.8
+    },
+    {
+      "author": "MARCEL VAN HATTEM",
+      "party": "NOVO",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1759872.0,
+      "current_empenhado": 170091066.94
+    },
+    {
+      "author": "HUMBERTO COSTA",
+      "party": "PT",
+      "destination": "Nacional",
+      "delta_empenhado": 1623006.78,
+      "current_empenhado": 14651362.31
+    },
+    {
+      "author": "VANDERLAN CARDOSO",
+      "party": "PSD",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1611760.0,
+      "current_empenhado": 255330032.47
+    },
+    {
+      "author": "BANCADA DA PARAIBA",
+      "party": "Bancada",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1600000.0,
+      "current_empenhado": 1584291767.73
+    },
+    {
+      "author": "CHICO ALENCAR",
+      "party": "PSOL",
+      "destination": "RIO DE JANEIRO (UF)",
+      "delta_empenhado": 1599983.8,
+      "current_empenhado": 88172800.8
+    },
+    {
+      "author": "WILDER MORAIS",
       "party": "PL",
       "destination": "MÚLTIPLO",
-      "delta_empenhado": 5256132.0,
-      "current_empenhado": 192236230.12
+      "delta_empenhado": 1549525.72,
+      "current_empenhado": 238902678.77
     },
     {
-      "author": "DAIANA SANTOS",
-      "party": "PCdoB",
-      "destination": "RIO GRANDE DO SUL (UF)",
-      "delta_empenhado": 5000000.0,
-      "current_empenhado": 39756301.88
-    },
-    {
-      "author": "BANCADA DO RIO GRANDE DO NORTE",
+      "author": "BANCADA DO RIO GRANDE DO SUL",
       "party": "Bancada",
-      "destination": "NATAL - RN",
-      "delta_empenhado": 4998000.0,
-      "current_empenhado": 136927564.0
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1545376.0,
+      "current_empenhado": 984304073.65
+    },
+    {
+      "author": "LUCAS BARRETO",
+      "party": "PSD",
+      "destination": "MÚLTIPLO",
+      "delta_empenhado": 1513658.0,
+      "current_empenhado": 250204213.43
+    },
+    {
+      "author": "TEREZA CRISTINA",
+      "party": "PP",
+      "destination": "MATO GROSSO DO SUL (UF)",
+      "delta_empenhado": 1500000.0,
+      "current_empenhado": 47296025.93
+    },
+    {
+      "author": "BETO PEREIRA",
+      "party": "REPUBLICANOS",
+      "destination": "MATO GROSSO DO SUL (UF)",
+      "delta_empenhado": 1500000.0,
+      "current_empenhado": 29311113.92
+    },
+    {
+      "author": "TALIRIA PETRONE",
+      "party": "PSOL",
+      "destination": "Nacional",
+      "delta_empenhado": 1500000.0,
+      "current_empenhado": 23413320.12
+    },
+    {
+      "author": "BANCADA DO DISTRITO FEDERAL",
+      "party": "Bancada",
+      "destination": "DISTRITO FEDERAL (UF)",
+      "delta_empenhado": 1400000.0,
+      "current_empenhado": 2105284603.24
+    },
+    {
+      "author": "LEILA BARROS",
+      "party": "Nao identificado",
+      "destination": "DISTRITO FEDERAL (UF)",
+      "delta_empenhado": 1372000.0,
+      "current_empenhado": 241853117.45
+    },
+    {
+      "author": "LUIZ PHILIPPE DE ORLEANS E BRAGANCA",
+      "party": "PL",
+      "destination": "Nacional",
+      "delta_empenhado": 1255901.86,
+      "current_empenhado": 47463298.34
     }
   ],
   "top_authors_total": [
@@ -661,22 +661,22 @@
     {
       "author": "COM. DA SAUDE",
       "party": "Comissao",
-      "total_empenhado": 13591768647.05
+      "total_empenhado": 13600918494.05
     },
     {
       "author": "COM. DESENV REGIONAL E TURISMO",
       "party": "Comissao",
-      "total_empenhado": 9816001094.61
+      "total_empenhado": 9832276012.24
     },
     {
       "author": "COM. ASSUNTOS SOCIAIS",
       "party": "Comissao",
-      "total_empenhado": 5095032839.3
+      "total_empenhado": 5177873623.3
     },
     {
       "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
       "party": "Comissao",
-      "total_empenhado": 2792475422.25
+      "total_empenhado": 2794435933.61
     },
     {
       "author": "BANCADA DO AMAZONAS",
@@ -691,7 +691,7 @@
     {
       "author": "BANCADA DO PARA",
       "party": "Bancada",
-      "total_empenhado": 2524531625.73
+      "total_empenhado": 2524401172.68
     },
     {
       "author": "BANCADA DO MARANHAO",
@@ -701,17 +701,17 @@
     {
       "author": "BANCADA DE SAO PAULO",
       "party": "Bancada",
-      "total_empenhado": 2486635168.81
+      "total_empenhado": 2493904196.51
+    },
+    {
+      "author": "BANCADA DE ALAGOAS",
+      "party": "Bancada",
+      "total_empenhado": 2481450670.75
     },
     {
       "author": "BANCADA DO PIAUI",
       "party": "Bancada",
       "total_empenhado": 2480739803.7
-    },
-    {
-      "author": "BANCADA DE ALAGOAS",
-      "party": "Bancada",
-      "total_empenhado": 2474415022.75
     },
     {
       "author": "BANCADA DE MINAS GERAIS",
@@ -721,7 +721,7 @@
     {
       "author": "BANCADA DO RIO GRANDE DO SUL",
       "party": "Bancada",
-      "total_empenhado": 2446360479.54
+      "total_empenhado": 2448677060.38
     },
     {
       "author": "BANCADA DE RORAIMA",
@@ -734,14 +734,14 @@
       "total_empenhado": 2418860713.22
     },
     {
-      "author": "BANCADA DE SERGIPE",
-      "party": "Bancada",
-      "total_empenhado": 2411791698.98
-    },
-    {
       "author": "BANCADA DO AMAPA",
       "party": "Bancada",
-      "total_empenhado": 2411277881.38
+      "total_empenhado": 2413493538.38
+    },
+    {
+      "author": "BANCADA DE SERGIPE",
+      "party": "Bancada",
+      "total_empenhado": 2412764248.98
     },
     {
       "author": "BANCADA DE SANTA CATARINA",
@@ -752,55 +752,55 @@
   "top_destinations_total": [
     {
       "destination": "MÚLTIPLO",
-      "total_empenhado": 226468661260.43
+      "total_empenhado": 226756796218.27
     },
     {
       "destination": "Nacional",
-      "total_empenhado": 15885819008.36
+      "total_empenhado": 15905713863.2
     },
     {
       "destination": "SÃO PAULO (UF)",
-      "total_empenhado": 5688977232.26
+      "total_empenhado": 5701999806.53
     },
     {
       "destination": "Nordeste",
       "total_empenhado": 5159938603.89
     },
     {
-      "destination": "BAHIA (UF)",
-      "total_empenhado": 4202941666.05
+      "destination": "RIO DE JANEIRO (UF)",
+      "total_empenhado": 4211616880.42
     },
     {
-      "destination": "RIO DE JANEIRO (UF)",
-      "total_empenhado": 4198956871.41
+      "destination": "BAHIA (UF)",
+      "total_empenhado": 4208467940.73
     },
     {
       "destination": "DISTRITO FEDERAL (UF)",
-      "total_empenhado": 4176638882.75
+      "total_empenhado": 4181860926.35
     },
     {
       "destination": "MINAS GERAIS (UF)",
-      "total_empenhado": 3608632027.45
+      "total_empenhado": 3620764406.56
     },
     {
       "destination": "PARANÁ (UF)",
-      "total_empenhado": 2806589476.59
+      "total_empenhado": 2809715346.27
     },
     {
       "destination": "RIO GRANDE DO SUL (UF)",
-      "total_empenhado": 2582087492.89
+      "total_empenhado": 2583277415.06
     },
     {
       "destination": "ACRE (UF)",
-      "total_empenhado": 2392365508.73
+      "total_empenhado": 2402132809.08
     },
     {
       "destination": "MATO GROSSO DO SUL (UF)",
-      "total_empenhado": 2382699076.41
+      "total_empenhado": 2387675638.86
     },
     {
       "destination": "ESPÍRITO SANTO (UF)",
-      "total_empenhado": 2315954970.02
+      "total_empenhado": 2317616865.7
     },
     {
       "destination": "Sudeste",
@@ -808,49 +808,49 @@
     },
     {
       "destination": "PERNAMBUCO (UF)",
-      "total_empenhado": 2101289760.05
+      "total_empenhado": 2107135778.24
     },
     {
       "destination": "AMAPÁ (UF)",
-      "total_empenhado": 2089707161.93
+      "total_empenhado": 2089888720.78
     },
     {
       "destination": "RONDÔNIA (UF)",
-      "total_empenhado": 1894442551.06
+      "total_empenhado": 1894160065.0
     },
     {
       "destination": "RORAIMA (UF)",
-      "total_empenhado": 1836566068.79
+      "total_empenhado": 1836579140.21
     },
     {
       "destination": "MATO GROSSO (UF)",
-      "total_empenhado": 1834787547.53
+      "total_empenhado": 1834815260.53
     },
     {
       "destination": "SANTA CATARINA (UF)",
-      "total_empenhado": 1770717408.36
+      "total_empenhado": 1771219750.36
     }
   ],
   "top_authors_year": [
     {
       "author": "COM. DA SAUDE",
       "party": "Comissao",
-      "total_empenhado": 4026587760.49
+      "total_empenhado": 4035737607.49
     },
     {
       "author": "COM. ASSUNTOS SOCIAIS",
       "party": "Comissao",
-      "total_empenhado": 1903776864.0
+      "total_empenhado": 1986617648.0
     },
     {
       "author": "COM. DESENV REGIONAL E TURISMO",
       "party": "Comissao",
-      "total_empenhado": 1167570476.62
+      "total_empenhado": 1183845394.25
     },
     {
       "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
       "party": "Comissao",
-      "total_empenhado": 1059387506.81
+      "total_empenhado": 1061348018.17
     },
     {
       "author": "COM. DESENV. URBANO",
@@ -860,12 +860,12 @@
     {
       "author": "COM. ESPORTE",
       "party": "Comissao",
-      "total_empenhado": 584194120.35
+      "total_empenhado": 583124940.35
     },
     {
       "author": "COM. TURISMO",
       "party": "Comissao",
-      "total_empenhado": 443926929.92
+      "total_empenhado": 493531628.6
     },
     {
       "author": "BANCADA DO AMAZONAS",
@@ -875,7 +875,7 @@
     {
       "author": "BANCADA DO PARA",
       "party": "Bancada",
-      "total_empenhado": 396128410.0
+      "total_empenhado": 395997956.95
     },
     {
       "author": "BANCADA DO CEARA",
@@ -885,7 +885,7 @@
     {
       "author": "BANCADA DE ALAGOAS",
       "party": "Bancada",
-      "total_empenhado": 375076919.33
+      "total_empenhado": 382112567.33
     },
     {
       "author": "BANCADA DO MARANHAO",
@@ -895,12 +895,17 @@
     {
       "author": "COM. AGRICULTURA E REFORMA AGRARIA",
       "party": "Comissao",
-      "total_empenhado": 359790085.0
+      "total_empenhado": 359599085.0
+    },
+    {
+      "author": "BANCADA DE SAO PAULO",
+      "party": "Bancada",
+      "total_empenhado": 348513129.27
     },
     {
       "author": "BANCADA DE PERNAMBUCO",
       "party": "Bancada",
-      "total_empenhado": 346287565.44
+      "total_empenhado": 346787565.4
     },
     {
       "author": "BANCADA DO PIAUI",
@@ -908,14 +913,9 @@
       "total_empenhado": 343394641.96
     },
     {
-      "author": "BANCADA DE SAO PAULO",
-      "party": "Bancada",
-      "total_empenhado": 341244101.57
-    },
-    {
       "author": "BANCADA DO AMAPA",
       "party": "Bancada",
-      "total_empenhado": 318907769.93
+      "total_empenhado": 321123426.93
     },
     {
       "author": "BANCADA DE MINAS GERAIS",
@@ -930,98 +930,98 @@
     {
       "author": "BANCADA DO MATO GROSSO",
       "party": "Bancada",
-      "total_empenhado": 309632792.78
+      "total_empenhado": 309660505.78
     }
   ],
   "top_destinations_year": [
     {
       "destination": "MÚLTIPLO",
-      "total_empenhado": 37089997036.7
+      "total_empenhado": 37378131994.54
     },
     {
       "destination": "Nacional",
-      "total_empenhado": 668724813.91
+      "total_empenhado": 688619668.75
     },
     {
       "destination": "SÃO PAULO (UF)",
-      "total_empenhado": 463550088.79
+      "total_empenhado": 476572663.06
     },
     {
       "destination": "RIO DE JANEIRO (UF)",
-      "total_empenhado": 437751917.9
+      "total_empenhado": 450411926.91
     },
     {
       "destination": "BAHIA (UF)",
-      "total_empenhado": 301328112.79
+      "total_empenhado": 306854387.47
     },
     {
       "destination": "RORAIMA (UF)",
-      "total_empenhado": 295185334.38
+      "total_empenhado": 295198405.8
     },
     {
       "destination": "DISTRITO FEDERAL (UF)",
-      "total_empenhado": 268462337.67
-    },
-    {
-      "destination": "MATO GROSSO (UF)",
-      "total_empenhado": 259295079.02
+      "total_empenhado": 273684381.27
     },
     {
       "destination": "PARANÁ (UF)",
-      "total_empenhado": 258401420.69
+      "total_empenhado": 261527290.37
+    },
+    {
+      "destination": "MATO GROSSO (UF)",
+      "total_empenhado": 259322792.02
     },
     {
       "destination": "RIO GRANDE DO SUL (UF)",
-      "total_empenhado": 253294684.33
+      "total_empenhado": 254484606.5
     },
     {
       "destination": "ACRE (UF)",
-      "total_empenhado": 235849547.05
+      "total_empenhado": 245616847.4
     },
     {
       "destination": "MATO GROSSO DO SUL (UF)",
-      "total_empenhado": 224530638.99
+      "total_empenhado": 229507201.44
     },
     {
       "destination": "MINAS GERAIS (UF)",
-      "total_empenhado": 169597758.5
+      "total_empenhado": 181730137.61
     },
     {
       "destination": "PERNAMBUCO (UF)",
-      "total_empenhado": 139515958.74
+      "total_empenhado": 145361976.93
     },
     {
       "destination": "ESPÍRITO SANTO (UF)",
-      "total_empenhado": 121616375.71
+      "total_empenhado": 123278271.39
     },
     {
       "destination": "CEARÁ (UF)",
-      "total_empenhado": 120934968.28
+      "total_empenhado": 121134968.28
     },
     {
       "destination": "ALAGOAS (UF)",
-      "total_empenhado": 107440416.46
+      "total_empenhado": 109257691.78
     },
     {
       "destination": "CAMPO GRANDE - MS",
-      "total_empenhado": 100999927.15
+      "total_empenhado": 100999701.73
+    },
+    {
+      "destination": "TOCANTINS (UF)",
+      "total_empenhado": 74109562.57
     },
     {
       "destination": "BOA VISTA - RR",
       "total_empenhado": 72576463.0
-    },
-    {
-      "destination": "RONDÔNIA (UF)",
-      "total_empenhado": 66579375.95
     }
   ],
   "unico_year_summary": {
     "year": 2026,
-    "total_empenhado": 45164899131.35,
-    "total_liquidado": 31947679012.41,
-    "total_pago": 41610051352.07
+    "total_empenhado": 45618398469.07,
+    "total_liquidado": 32671408209.11,
+    "total_pago": 43336578361.1
   },
-  "run_date": "2026-12-16",
+  "run_date": "2026-12-17",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1030,28 +1030,28 @@
       "stages": [
         {
           "stage": "Empenhado",
-          "value": 43524185979.19
+          "value": 43929122088.51
         },
         {
           "stage": "Liquidado",
-          "value": 31947679012.41
+          "value": 32671408209.11
         },
         {
           "stage": "Pago",
-          "value": 30747457057.49
+          "value": 31994021599.41
         }
       ],
       "stage_values": {
-        "empenhado": 43524185979.19,
-        "liquidado": 31947679012.41,
-        "pago": 30747457057.49
+        "empenhado": 43929122088.51,
+        "liquidado": 32671408209.11,
+        "pago": 31994021599.41
       }
     },
     "siop_snapshot": {
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "15/12/2026",
+      "base_siafi_date": "16/12/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49644939278.0,
         "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 43929745253.0,
-        "liquidado": 32673020246.0,
-        "pago": 31994376256.0
+        "empenhado": 44008693812.0,
+        "liquidado": 32931218326.0,
+        "pago": 32252842582.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 25280138670.0,
-            "liquidado": 21430775802.0,
-            "pago": 21119716363.0
+            "empenhado": 25308875210.0,
+            "liquidado": 21657667221.0,
+            "pago": 21327959198.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11098961619.0,
             "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7860081348.0,
-            "liquidado": 5369019070.0,
-            "pago": 5102936924.0
+            "empenhado": 7891540229.0,
+            "liquidado": 5376081249.0,
+            "pago": 5126598528.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11985052517.0,
             "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10789525235.0,
-            "liquidado": 5873225374.0,
-            "pago": 5771722969.0
+            "empenhado": 10808278373.0,
+            "liquidado": 5897469856.0,
+            "pago": 5798284856.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "15/12/2026",
+      "base_siafi_date": "16/12/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -1119,14 +1119,14 @@
       "source": {
         "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares-documentos/2026",
         "download_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares-documentos/2026_EmendasParlamentaresPorDocumento.zip",
-        "last_modified": "Mon, 14 Dec 2026 18:13:08 GMT",
-        "etag": "\"8b0eaf6bb1a16603fa343b9d59dc3a60-2\"",
+        "last_modified": "Thu, 17 Dec 2026 11:08:40 GMT",
+        "etag": "\"ef295f7411d938d4f1405336689d2e37-2\"",
         "csv_member": "2026_EmendasParlamentares_PorDocumento.csv"
       },
-      "rows_processed": 369944,
-      "rows_valid_year": 369944,
+      "rows_processed": 381123,
+      "rows_valid_year": 381123,
       "date_min": "2026-01-02",
-      "date_max": "2026-12-09",
+      "date_max": "2026-12-15",
       "daily_series": [
         {
           "date": "2026-01-01",
@@ -1522,2339 +1522,2403 @@
         },
         {
           "date": "2026-02-26",
-          "empenhado": 8319125.26,
+          "empenhado": 8106092.14,
           "pago": 114928250.37,
-          "acumulado_empenhado": 182570175.19,
+          "acumulado_empenhado": 182357142.07,
           "acumulado_pago": 3452996064.97
         },
         {
           "date": "2026-02-27",
           "empenhado": 6712737.22,
           "pago": 90302597.5,
-          "acumulado_empenhado": 189282912.41,
+          "acumulado_empenhado": 189069879.29,
           "acumulado_pago": 3543298662.47
         },
         {
           "date": "2026-02-28",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 189282912.41,
+          "acumulado_empenhado": 189069879.29,
           "acumulado_pago": 3543298662.47
         },
         {
           "date": "2026-03-01",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 189282912.41,
+          "acumulado_empenhado": 189069879.29,
           "acumulado_pago": 3543298662.47
         },
         {
           "date": "2026-03-02",
           "empenhado": 21107902.77,
           "pago": 29051184.12,
-          "acumulado_empenhado": 210390815.18,
+          "acumulado_empenhado": 210177782.06,
           "acumulado_pago": 3572349846.59
         },
         {
           "date": "2026-03-03",
-          "empenhado": 3109453.6,
+          "empenhado": 2609453.6,
           "pago": 230289.75,
-          "acumulado_empenhado": 213500268.78,
+          "acumulado_empenhado": 212787235.66,
           "acumulado_pago": 3572580136.34
         },
         {
           "date": "2026-03-04",
           "empenhado": 9374853.96,
           "pago": 97263651.87,
-          "acumulado_empenhado": 222875122.74,
+          "acumulado_empenhado": 222162089.62,
           "acumulado_pago": 3669843788.21
         },
         {
           "date": "2026-03-05",
           "empenhado": 31318583.94,
           "pago": 212404444.67,
-          "acumulado_empenhado": 254193706.68,
+          "acumulado_empenhado": 253480673.56,
           "acumulado_pago": 3882248232.88
         },
         {
           "date": "2026-03-06",
           "empenhado": 12027103.53,
           "pago": 32904975.64,
-          "acumulado_empenhado": 266220810.21,
+          "acumulado_empenhado": 265507777.09,
           "acumulado_pago": 3915153208.52
         },
         {
           "date": "2026-03-07",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 266220810.21,
+          "acumulado_empenhado": 265507777.09,
           "acumulado_pago": 3915153208.52
         },
         {
           "date": "2026-03-08",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 266220810.21,
+          "acumulado_empenhado": 265507777.09,
           "acumulado_pago": 3915153208.52
         },
         {
           "date": "2026-03-09",
           "empenhado": 35050408.93,
           "pago": 578455.88,
-          "acumulado_empenhado": 301271219.14,
+          "acumulado_empenhado": 300558186.02,
           "acumulado_pago": 3915731664.4
         },
         {
           "date": "2026-03-10",
           "empenhado": 14333110.61,
           "pago": 43032844.67,
-          "acumulado_empenhado": 315604329.75,
+          "acumulado_empenhado": 314891296.63,
           "acumulado_pago": 3958764509.07
         },
         {
           "date": "2026-03-11",
           "empenhado": 27911118.55,
           "pago": 92333421.27,
-          "acumulado_empenhado": 343515448.3,
+          "acumulado_empenhado": 342802415.18,
           "acumulado_pago": 4051097930.34
         },
         {
           "date": "2026-03-12",
-          "empenhado": 70838603.08,
+          "empenhado": 70828403.08,
           "pago": 56783560.23,
-          "acumulado_empenhado": 414354051.38,
+          "acumulado_empenhado": 413630818.26,
           "acumulado_pago": 4107881490.57
         },
         {
           "date": "2026-03-13",
           "empenhado": 75082834.2,
           "pago": 79744075.18,
-          "acumulado_empenhado": 489436885.58,
+          "acumulado_empenhado": 488713652.46,
           "acumulado_pago": 4187625565.75
         },
         {
           "date": "2026-03-14",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 489436885.58,
+          "acumulado_empenhado": 488713652.46,
           "acumulado_pago": 4187625565.75
         },
         {
           "date": "2026-03-15",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 489436885.58,
+          "acumulado_empenhado": 488713652.46,
           "acumulado_pago": 4187625565.75
         },
         {
           "date": "2026-03-16",
           "empenhado": 16210513.09,
           "pago": 624014.16,
-          "acumulado_empenhado": 505647398.67,
+          "acumulado_empenhado": 504924165.55,
           "acumulado_pago": 4188249579.91
         },
         {
           "date": "2026-03-17",
           "empenhado": 46668684.75,
           "pago": 66669065.93,
-          "acumulado_empenhado": 552316083.42,
+          "acumulado_empenhado": 551592850.3,
           "acumulado_pago": 4254918645.84
         },
         {
           "date": "2026-03-18",
           "empenhado": 73795529.24,
           "pago": 88830442.68,
-          "acumulado_empenhado": 626111612.66,
+          "acumulado_empenhado": 625388379.54,
           "acumulado_pago": 4343749088.52
         },
         {
           "date": "2026-03-19",
           "empenhado": 30615011.52,
           "pago": 662872.49,
-          "acumulado_empenhado": 656726624.18,
+          "acumulado_empenhado": 656003391.06,
           "acumulado_pago": 4344411961.01
         },
         {
           "date": "2026-03-20",
           "empenhado": 25766879.07,
           "pago": 114204147.84,
-          "acumulado_empenhado": 682493503.25,
+          "acumulado_empenhado": 681770270.13,
           "acumulado_pago": 4458616108.85
         },
         {
           "date": "2026-03-21",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 682493503.25,
+          "acumulado_empenhado": 681770270.13,
           "acumulado_pago": 4458616108.85
         },
         {
           "date": "2026-03-22",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 682493503.25,
+          "acumulado_empenhado": 681770270.13,
           "acumulado_pago": 4458616108.85
         },
         {
           "date": "2026-03-23",
           "empenhado": 154863975.75,
           "pago": 66002944.77,
-          "acumulado_empenhado": 837357479.0,
+          "acumulado_empenhado": 836634245.88,
           "acumulado_pago": 4524619053.62
         },
         {
           "date": "2026-03-24",
           "empenhado": 192479166.17,
           "pago": 76351629.4,
-          "acumulado_empenhado": 1029836645.17,
+          "acumulado_empenhado": 1029113412.05,
           "acumulado_pago": 4600970683.02
         },
         {
           "date": "2026-03-25",
           "empenhado": 125812789.63,
           "pago": 94300752.7,
-          "acumulado_empenhado": 1155649434.8,
+          "acumulado_empenhado": 1154926201.68,
           "acumulado_pago": 4695271435.72
         },
         {
           "date": "2026-03-26",
           "empenhado": 13173675.42,
           "pago": 47163259.28,
-          "acumulado_empenhado": 1168823110.22,
+          "acumulado_empenhado": 1168099877.1,
           "acumulado_pago": 4742434695.0
         },
         {
           "date": "2026-03-27",
           "empenhado": 46920751.8,
           "pago": 65950090.33,
-          "acumulado_empenhado": 1215743862.02,
+          "acumulado_empenhado": 1215020628.9,
           "acumulado_pago": 4808384785.33
         },
         {
           "date": "2026-03-28",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 1215743862.02,
+          "acumulado_empenhado": 1215020628.9,
           "acumulado_pago": 4808384785.33
         },
         {
           "date": "2026-03-29",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 1215743862.02,
+          "acumulado_empenhado": 1215020628.9,
           "acumulado_pago": 4808384785.33
         },
         {
           "date": "2026-03-30",
           "empenhado": 69694356.23,
           "pago": 263828626.55,
-          "acumulado_empenhado": 1285438218.25,
+          "acumulado_empenhado": 1284714985.13,
           "acumulado_pago": 5072213411.88
         },
         {
           "date": "2026-03-31",
           "empenhado": 38792915.8,
           "pago": 183197506.74,
-          "acumulado_empenhado": 1324231134.05,
+          "acumulado_empenhado": 1323507900.93,
           "acumulado_pago": 5255410918.62
         },
         {
           "date": "2026-04-01",
           "empenhado": 18281848.67,
           "pago": 54456918.89,
-          "acumulado_empenhado": 1342512982.72,
+          "acumulado_empenhado": 1341789749.6,
           "acumulado_pago": 5309867837.51
         },
         {
           "date": "2026-04-02",
           "empenhado": 78042746.04,
           "pago": 224826142.64,
-          "acumulado_empenhado": 1420555728.76,
+          "acumulado_empenhado": 1419832495.64,
           "acumulado_pago": 5534693980.15
         },
         {
           "date": "2026-04-03",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 1420555728.76,
+          "acumulado_empenhado": 1419832495.64,
           "acumulado_pago": 5534693980.15
         },
         {
           "date": "2026-04-04",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 1420555728.76,
+          "acumulado_empenhado": 1419832495.64,
           "acumulado_pago": 5534693980.15
         },
         {
           "date": "2026-04-05",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 1420555728.76,
+          "acumulado_empenhado": 1419832495.64,
           "acumulado_pago": 5534693980.15
         },
         {
           "date": "2026-04-06",
           "empenhado": 107173633.51,
           "pago": 45743511.73,
-          "acumulado_empenhado": 1527729362.27,
+          "acumulado_empenhado": 1527006129.15,
           "acumulado_pago": 5580437491.88
         },
         {
           "date": "2026-04-07",
-          "empenhado": 30769950.49,
+          "empenhado": 30766026.09,
           "pago": 41137733.07,
-          "acumulado_empenhado": 1558499312.76,
+          "acumulado_empenhado": 1557772155.24,
           "acumulado_pago": 5621575224.95
         },
         {
           "date": "2026-04-08",
           "empenhado": 1047895270.89,
           "pago": 41386628.6,
-          "acumulado_empenhado": 2606394583.65,
+          "acumulado_empenhado": 2605667426.13,
           "acumulado_pago": 5662961853.55
         },
         {
           "date": "2026-04-09",
           "empenhado": 347713284.08,
           "pago": 20167704.34,
-          "acumulado_empenhado": 2954107867.73,
+          "acumulado_empenhado": 2953380710.21,
           "acumulado_pago": 5683129557.89
         },
         {
           "date": "2026-04-10",
           "empenhado": 1526069694.0,
           "pago": 86005104.51,
-          "acumulado_empenhado": 4480177561.73,
+          "acumulado_empenhado": 4479450404.21,
           "acumulado_pago": 5769134662.4
         },
         {
           "date": "2026-04-11",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 4480177561.73,
+          "acumulado_empenhado": 4479450404.21,
           "acumulado_pago": 5769134662.4
         },
         {
           "date": "2026-04-12",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 4480177561.73,
+          "acumulado_empenhado": 4479450404.21,
           "acumulado_pago": 5769134662.4
         },
         {
           "date": "2026-04-13",
           "empenhado": 3752856953.08,
           "pago": 30512514.75,
-          "acumulado_empenhado": 8233034514.81,
+          "acumulado_empenhado": 8232307357.29,
           "acumulado_pago": 5799647177.15
         },
         {
           "date": "2026-04-14",
-          "empenhado": 843694963.8,
+          "empenhado": 843498963.8,
           "pago": 58066301.66,
-          "acumulado_empenhado": 9076729478.61,
+          "acumulado_empenhado": 9075806321.09,
           "acumulado_pago": 5857713478.81
         },
         {
           "date": "2026-04-15",
           "empenhado": 279735366.78,
           "pago": 97531114.93,
-          "acumulado_empenhado": 9356464845.39,
+          "acumulado_empenhado": 9355541687.87,
           "acumulado_pago": 5955244593.74
         },
         {
           "date": "2026-04-16",
           "empenhado": 1413028782.37,
           "pago": 97668436.73,
-          "acumulado_empenhado": 10769493627.76,
+          "acumulado_empenhado": 10768570470.24,
           "acumulado_pago": 6052913030.47
         },
         {
           "date": "2026-04-17",
           "empenhado": 1211336197.14,
           "pago": 59097376.74,
-          "acumulado_empenhado": 11980829824.9,
+          "acumulado_empenhado": 11979906667.38,
           "acumulado_pago": 6112010407.21
         },
         {
           "date": "2026-04-18",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 11980829824.9,
+          "acumulado_empenhado": 11979906667.38,
           "acumulado_pago": 6112010407.21
         },
         {
           "date": "2026-04-19",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 11980829824.9,
+          "acumulado_empenhado": 11979906667.38,
           "acumulado_pago": 6112010407.21
         },
         {
           "date": "2026-04-20",
           "empenhado": 1366691.99,
           "pago": 20858861.1,
-          "acumulado_empenhado": 11982196516.89,
+          "acumulado_empenhado": 11981273359.37,
           "acumulado_pago": 6132869268.31
         },
         {
           "date": "2026-04-21",
           "empenhado": 523198.0,
           "pago": 0.0,
-          "acumulado_empenhado": 11982719714.89,
+          "acumulado_empenhado": 11981796557.37,
           "acumulado_pago": 6132869268.31
         },
         {
           "date": "2026-04-22",
           "empenhado": 347000102.94,
           "pago": 12236736.7,
-          "acumulado_empenhado": 12329719817.83,
+          "acumulado_empenhado": 12328796660.31,
           "acumulado_pago": 6145106005.01
         },
         {
           "date": "2026-04-23",
           "empenhado": 384327914.47,
           "pago": 34895505.1,
-          "acumulado_empenhado": 12714047732.3,
+          "acumulado_empenhado": 12713124574.78,
           "acumulado_pago": 6180001510.11
         },
         {
           "date": "2026-04-24",
-          "empenhado": 55522424.51,
+          "empenhado": 55516914.01,
           "pago": 174483534.17,
-          "acumulado_empenhado": 12769570156.81,
+          "acumulado_empenhado": 12768641488.79,
           "acumulado_pago": 6354485044.28
         },
         {
           "date": "2026-04-25",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 12769570156.81,
+          "acumulado_empenhado": 12768641488.79,
           "acumulado_pago": 6354485044.28
         },
         {
           "date": "2026-04-26",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 12769570156.81,
+          "acumulado_empenhado": 12768641488.79,
           "acumulado_pago": 6354485044.28
         },
         {
           "date": "2026-04-27",
           "empenhado": 68123092.48,
           "pago": 55927951.86,
-          "acumulado_empenhado": 12837693249.29,
+          "acumulado_empenhado": 12836764581.27,
           "acumulado_pago": 6410412996.14
         },
         {
           "date": "2026-04-28",
           "empenhado": 265052857.73,
           "pago": 31743793.19,
-          "acumulado_empenhado": 13102746107.02,
+          "acumulado_empenhado": 13101817439.0,
           "acumulado_pago": 6442156789.33
         },
         {
           "date": "2026-04-29",
           "empenhado": 321770813.68,
           "pago": 104242674.41,
-          "acumulado_empenhado": 13424516920.7,
+          "acumulado_empenhado": 13423588252.68,
           "acumulado_pago": 6546399463.74
         },
         {
           "date": "2026-04-30",
-          "empenhado": 311137236.18,
+          "empenhado": 311117236.18,
           "pago": 108985933.83,
-          "acumulado_empenhado": 13735654156.88,
+          "acumulado_empenhado": 13734705488.86,
           "acumulado_pago": 6655385397.57
         },
         {
           "date": "2026-05-01",
           "empenhado": 300000.0,
           "pago": 0.0,
-          "acumulado_empenhado": 13735954156.88,
+          "acumulado_empenhado": 13735005488.86,
           "acumulado_pago": 6655385397.57
         },
         {
           "date": "2026-05-02",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 13735954156.88,
+          "acumulado_empenhado": 13735005488.86,
           "acumulado_pago": 6655385397.57
         },
         {
           "date": "2026-05-03",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 13735954156.88,
+          "acumulado_empenhado": 13735005488.86,
           "acumulado_pago": 6655385397.57
         },
         {
           "date": "2026-05-04",
           "empenhado": 364888917.1,
           "pago": 127634238.56,
-          "acumulado_empenhado": 14100843073.98,
+          "acumulado_empenhado": 14099894405.96,
           "acumulado_pago": 6783019636.13
         },
         {
           "date": "2026-05-05",
           "empenhado": 165502841.09,
           "pago": 37224722.91,
-          "acumulado_empenhado": 14266345915.07,
+          "acumulado_empenhado": 14265397247.05,
           "acumulado_pago": 6820244359.04
         },
         {
           "date": "2026-05-06",
           "empenhado": 122915302.85,
           "pago": 2461737343.6,
-          "acumulado_empenhado": 14389261217.92,
+          "acumulado_empenhado": 14388312549.9,
           "acumulado_pago": 9281981702.64
         },
         {
           "date": "2026-05-07",
-          "empenhado": 113218327.79,
+          "empenhado": 113022327.79,
           "pago": 101558775.73,
-          "acumulado_empenhado": 14502479545.71,
+          "acumulado_empenhado": 14501334877.69,
           "acumulado_pago": 9383540478.37
         },
         {
           "date": "2026-05-08",
           "empenhado": 5688164340.69,
           "pago": 1446886488.68,
-          "acumulado_empenhado": 20190643886.4,
+          "acumulado_empenhado": 20189499218.38,
           "acumulado_pago": 10830426967.05
         },
         {
           "date": "2026-05-09",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 20190643886.4,
+          "acumulado_empenhado": 20189499218.38,
           "acumulado_pago": 10830426967.05
         },
         {
           "date": "2026-05-10",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 20190643886.4,
+          "acumulado_empenhado": 20189499218.38,
           "acumulado_pago": 10830426967.05
         },
         {
           "date": "2026-05-11",
           "empenhado": 1789388047.61,
           "pago": 1180897669.94,
-          "acumulado_empenhado": 21980031934.01,
+          "acumulado_empenhado": 21978887265.99,
           "acumulado_pago": 12011324636.99
         },
         {
           "date": "2026-05-12",
           "empenhado": 318671802.05,
           "pago": 3497092420.99,
-          "acumulado_empenhado": 22298703736.06,
+          "acumulado_empenhado": 22297559068.04,
           "acumulado_pago": 15508417057.98
         },
         {
           "date": "2026-05-13",
           "empenhado": 419529289.62,
           "pago": 174256118.76,
-          "acumulado_empenhado": 22718233025.68,
+          "acumulado_empenhado": 22717088357.66,
           "acumulado_pago": 15682673176.74
         },
         {
           "date": "2026-05-14",
           "empenhado": 115605073.47,
           "pago": 858815791.64,
-          "acumulado_empenhado": 22833838099.15,
+          "acumulado_empenhado": 22832693431.13,
           "acumulado_pago": 16541488968.38
         },
         {
           "date": "2026-05-15",
-          "empenhado": 1717385678.14,
+          "empenhado": 1717301678.14,
           "pago": 1270421957.62,
-          "acumulado_empenhado": 24551223777.29,
+          "acumulado_empenhado": 24549995109.27,
           "acumulado_pago": 17811910926.0
         },
         {
           "date": "2026-05-16",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 24551223777.29,
+          "acumulado_empenhado": 24549995109.27,
           "acumulado_pago": 17811910926.0
         },
         {
           "date": "2026-05-17",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 24551223777.29,
+          "acumulado_empenhado": 24549995109.27,
           "acumulado_pago": 17811910926.0
         },
         {
           "date": "2026-05-18",
           "empenhado": 1085164730.37,
           "pago": 235186950.32,
-          "acumulado_empenhado": 25636388507.66,
+          "acumulado_empenhado": 25635159839.64,
           "acumulado_pago": 18047097876.32
         },
         {
           "date": "2026-05-19",
           "empenhado": 581754597.99,
           "pago": 69255808.46,
-          "acumulado_empenhado": 26218143105.65,
+          "acumulado_empenhado": 26216914437.63,
           "acumulado_pago": 18116353684.78
         },
         {
           "date": "2026-05-20",
-          "empenhado": 897691314.77,
+          "empenhado": 897652156.91,
           "pago": 70131056.34,
-          "acumulado_empenhado": 27115834420.42,
+          "acumulado_empenhado": 27114566594.54,
           "acumulado_pago": 18186484741.12
         },
         {
           "date": "2026-05-21",
-          "empenhado": 115931915.68,
+          "empenhado": 115731915.68,
           "pago": 702264596.97,
-          "acumulado_empenhado": 27231766336.1,
+          "acumulado_empenhado": 27230298510.22,
           "acumulado_pago": 18888749338.09
         },
         {
           "date": "2026-05-22",
-          "empenhado": 259666932.73,
+          "empenhado": 259246876.42,
           "pago": 150449099.02,
-          "acumulado_empenhado": 27491433268.83,
+          "acumulado_empenhado": 27489545386.64,
           "acumulado_pago": 19039198437.11
         },
         {
           "date": "2026-05-23",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 27491433268.83,
+          "acumulado_empenhado": 27489545386.64,
           "acumulado_pago": 19039198437.11
         },
         {
           "date": "2026-05-24",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 27491433268.83,
+          "acumulado_empenhado": 27489545386.64,
           "acumulado_pago": 19039198437.11
         },
         {
           "date": "2026-05-25",
           "empenhado": 73150225.17,
           "pago": 266543763.5,
-          "acumulado_empenhado": 27564583494.0,
+          "acumulado_empenhado": 27562695611.81,
           "acumulado_pago": 19305742200.61
         },
         {
           "date": "2026-05-26",
           "empenhado": 117427250.37,
           "pago": 2986280586.48,
-          "acumulado_empenhado": 27682010744.37,
+          "acumulado_empenhado": 27680122862.18,
           "acumulado_pago": 22292022787.09
         },
         {
           "date": "2026-05-27",
-          "empenhado": 298309818.11,
+          "empenhado": 297709818.11,
           "pago": 62282800.15,
-          "acumulado_empenhado": 27980320562.48,
+          "acumulado_empenhado": 27977832680.29,
           "acumulado_pago": 22354305587.24
         },
         {
           "date": "2026-05-28",
           "empenhado": 110175356.48,
           "pago": 431859650.13,
-          "acumulado_empenhado": 28090495918.96,
+          "acumulado_empenhado": 28088008036.77,
           "acumulado_pago": 22786165237.37
         },
         {
           "date": "2026-05-29",
           "empenhado": 201698844.47,
           "pago": 38467449.29,
-          "acumulado_empenhado": 28292194763.43,
+          "acumulado_empenhado": 28289706881.24,
           "acumulado_pago": 22824632686.66
         },
         {
           "date": "2026-05-30",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 28292194763.43,
+          "acumulado_empenhado": 28289706881.24,
           "acumulado_pago": 22824632686.66
         },
         {
           "date": "2026-05-31",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 28292194763.43,
+          "acumulado_empenhado": 28289706881.24,
           "acumulado_pago": 22824632686.66
         },
         {
           "date": "2026-06-01",
-          "empenhado": 1039326731.95,
+          "empenhado": 1039324031.95,
           "pago": 73048779.21,
-          "acumulado_empenhado": 29331521495.38,
+          "acumulado_empenhado": 29329030913.19,
           "acumulado_pago": 22897681465.87
         },
         {
           "date": "2026-06-02",
           "empenhado": 297525890.02,
           "pago": 218893737.89,
-          "acumulado_empenhado": 29629047385.4,
+          "acumulado_empenhado": 29626556803.21,
           "acumulado_pago": 23116575203.76
         },
         {
           "date": "2026-06-03",
-          "empenhado": 161023316.25,
+          "empenhado": 161023145.25,
           "pago": 106602015.86,
-          "acumulado_empenhado": 29790070701.65,
+          "acumulado_empenhado": 29787579948.46,
           "acumulado_pago": 23223177219.62
         },
         {
           "date": "2026-06-04",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 29790070701.65,
+          "acumulado_empenhado": 29787579948.46,
           "acumulado_pago": 23223177219.62
         },
         {
           "date": "2026-06-05",
           "empenhado": 762288.12,
           "pago": 134164517.83,
-          "acumulado_empenhado": 29790832989.77,
+          "acumulado_empenhado": 29788342236.58,
           "acumulado_pago": 23357341737.45
         },
         {
           "date": "2026-06-06",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 29790832989.77,
+          "acumulado_empenhado": 29788342236.58,
           "acumulado_pago": 23357341737.45
         },
         {
           "date": "2026-06-07",
           "empenhado": 100000.0,
           "pago": 0.0,
-          "acumulado_empenhado": 29790932989.77,
+          "acumulado_empenhado": 29788442236.58,
           "acumulado_pago": 23357341737.45
         },
         {
           "date": "2026-06-08",
-          "empenhado": 54835346.05,
+          "empenhado": 54813706.57,
           "pago": 103988754.72,
-          "acumulado_empenhado": 29845768335.82,
+          "acumulado_empenhado": 29843255943.15,
           "acumulado_pago": 23461330492.17
         },
         {
           "date": "2026-06-09",
           "empenhado": 107558037.4,
           "pago": 252812717.02,
-          "acumulado_empenhado": 29953326373.22,
+          "acumulado_empenhado": 29950813980.55,
           "acumulado_pago": 23714143209.19
         },
         {
           "date": "2026-06-10",
-          "empenhado": 80842599.08,
+          "empenhado": 80828279.61,
           "pago": 60565578.33,
-          "acumulado_empenhado": 30034168972.3,
+          "acumulado_empenhado": 30031642260.16,
           "acumulado_pago": 23774708787.52
         },
         {
           "date": "2026-06-11",
           "empenhado": 483809027.24,
           "pago": 535454285.99,
-          "acumulado_empenhado": 30517977999.54,
+          "acumulado_empenhado": 30515451287.4,
           "acumulado_pago": 24310163073.51
         },
         {
           "date": "2026-06-12",
-          "empenhado": 100128135.24,
+          "empenhado": 100126962.74,
           "pago": 357361266.62,
-          "acumulado_empenhado": 30618106134.78,
+          "acumulado_empenhado": 30615578250.14,
           "acumulado_pago": 24667524340.13
         },
         {
           "date": "2026-06-13",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 30618106134.78,
+          "acumulado_empenhado": 30615578250.14,
           "acumulado_pago": 24667524340.13
         },
         {
           "date": "2026-06-14",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 30618106134.78,
+          "acumulado_empenhado": 30615578250.14,
           "acumulado_pago": 24667524340.13
         },
         {
           "date": "2026-06-15",
-          "empenhado": 157998411.94,
+          "empenhado": 153223411.94,
           "pago": 14117364.09,
-          "acumulado_empenhado": 30776104546.72,
+          "acumulado_empenhado": 30768801662.08,
           "acumulado_pago": 24681641704.22
         },
         {
           "date": "2026-06-16",
           "empenhado": 540704162.81,
           "pago": 1273764750.49,
-          "acumulado_empenhado": 31316808709.53,
+          "acumulado_empenhado": 31309505824.89,
           "acumulado_pago": 25955406454.71
         },
         {
           "date": "2026-06-17",
-          "empenhado": 185093948.4,
+          "empenhado": 185091448.4,
           "pago": 166595859.16,
-          "acumulado_empenhado": 31501902657.93,
+          "acumulado_empenhado": 31494597273.29,
           "acumulado_pago": 26122002313.87
         },
         {
           "date": "2026-06-18",
-          "empenhado": 323002715.4,
+          "empenhado": 322972772.19,
           "pago": 65963292.32,
-          "acumulado_empenhado": 31824905373.33,
+          "acumulado_empenhado": 31817570045.48,
           "acumulado_pago": 26187965606.19
         },
         {
           "date": "2026-06-19",
           "empenhado": 3396842459.51,
           "pago": 401199467.59,
-          "acumulado_empenhado": 35221747832.84,
+          "acumulado_empenhado": 35214412504.99,
           "acumulado_pago": 26589165073.78
         },
         {
           "date": "2026-06-20",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 35221747832.84,
+          "acumulado_empenhado": 35214412504.99,
           "acumulado_pago": 26589165073.78
         },
         {
           "date": "2026-06-21",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 35221747832.84,
+          "acumulado_empenhado": 35214412504.99,
           "acumulado_pago": 26589165073.78
         },
         {
           "date": "2026-06-22",
           "empenhado": 328386015.41,
           "pago": 1690696034.78,
-          "acumulado_empenhado": 35550133848.25,
+          "acumulado_empenhado": 35542798520.4,
           "acumulado_pago": 28279861108.56
         },
         {
           "date": "2026-06-23",
-          "empenhado": 235705581.12,
+          "empenhado": 235705579.52,
           "pago": 309870749.79,
-          "acumulado_empenhado": 35785839429.37,
+          "acumulado_empenhado": 35778504099.92,
           "acumulado_pago": 28589731858.35
         },
         {
           "date": "2026-06-24",
-          "empenhado": 219973142.54,
+          "empenhado": 219773148.45,
           "pago": 63123180.66,
-          "acumulado_empenhado": 36005812571.91,
+          "acumulado_empenhado": 35998277248.37,
           "acumulado_pago": 28652855039.01
         },
         {
           "date": "2026-06-25",
           "empenhado": 219136621.26,
           "pago": 607611536.94,
-          "acumulado_empenhado": 36224949193.17,
+          "acumulado_empenhado": 36217413869.63,
           "acumulado_pago": 29260466575.95
         },
         {
           "date": "2026-06-26",
-          "empenhado": 296737338.7,
+          "empenhado": 296237338.7,
           "pago": 680705705.65,
-          "acumulado_empenhado": 36521686531.87,
+          "acumulado_empenhado": 36513651208.33,
           "acumulado_pago": 29941172281.6
         },
         {
           "date": "2026-06-27",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 36521686531.87,
+          "acumulado_empenhado": 36513651208.33,
           "acumulado_pago": 29941172281.6
         },
         {
           "date": "2026-06-28",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 36521686531.87,
+          "acumulado_empenhado": 36513651208.33,
           "acumulado_pago": 29941172281.6
         },
         {
           "date": "2026-06-29",
           "empenhado": 214151019.65,
           "pago": 1934499816.18,
-          "acumulado_empenhado": 36735837551.52,
+          "acumulado_empenhado": 36727802227.98,
           "acumulado_pago": 31875672097.78
         },
         {
           "date": "2026-06-30",
-          "empenhado": 352816588.2,
+          "empenhado": 352611588.2,
           "pago": 58193884.66,
-          "acumulado_empenhado": 37088654139.72,
+          "acumulado_empenhado": 37080413816.18,
           "acumulado_pago": 31933865982.44
         },
         {
           "date": "2026-07-01",
           "empenhado": 153524633.27,
           "pago": 67742240.73,
-          "acumulado_empenhado": 37242178772.99,
+          "acumulado_empenhado": 37233938449.45,
           "acumulado_pago": 32001608223.17
         },
         {
           "date": "2026-07-02",
           "empenhado": 149620202.57,
           "pago": 316947544.84,
-          "acumulado_empenhado": 37391798975.56,
+          "acumulado_empenhado": 37383558652.02,
           "acumulado_pago": 32318555768.01
         },
         {
           "date": "2026-07-03",
-          "empenhado": 89785061.5,
+          "empenhado": 88966787.22,
           "pago": 1273998108.73,
-          "acumulado_empenhado": 37481584037.06,
+          "acumulado_empenhado": 37472525439.24,
           "acumulado_pago": 33592553876.74
         },
         {
           "date": "2026-07-04",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 37481584037.06,
+          "acumulado_empenhado": 37472525439.24,
           "acumulado_pago": 33592553876.74
         },
         {
           "date": "2026-07-05",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 37481584037.06,
+          "acumulado_empenhado": 37472525439.24,
           "acumulado_pago": 33592553876.74
         },
         {
           "date": "2026-07-06",
           "empenhado": 15647916.23,
           "pago": 149865302.04,
-          "acumulado_empenhado": 37497231953.29,
+          "acumulado_empenhado": 37488173355.47,
           "acumulado_pago": 33742419178.78
         },
         {
           "date": "2026-07-07",
-          "empenhado": 30739537.16,
+          "empenhado": 30721537.16,
           "pago": 8976937.86,
-          "acumulado_empenhado": 37527971490.45,
+          "acumulado_empenhado": 37518894892.63,
           "acumulado_pago": 33751396116.64
         },
         {
           "date": "2026-07-08",
           "empenhado": 82407806.61,
           "pago": 17205144.12,
-          "acumulado_empenhado": 37610379297.06,
+          "acumulado_empenhado": 37601302699.24,
           "acumulado_pago": 33768601260.76
         },
         {
           "date": "2026-07-09",
-          "empenhado": 40668271.18,
+          "empenhado": 40649770.18,
           "pago": 1581487.22,
-          "acumulado_empenhado": 37651047568.24,
+          "acumulado_empenhado": 37641952469.42,
           "acumulado_pago": 33770182747.98
         },
         {
           "date": "2026-07-10",
-          "empenhado": 67691544.65,
+          "empenhado": 67687604.65,
           "pago": 24593780.3,
-          "acumulado_empenhado": 37718739112.89,
+          "acumulado_empenhado": 37709640074.07,
           "acumulado_pago": 33794776528.28
         },
         {
           "date": "2026-07-11",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 37718739112.89,
+          "acumulado_empenhado": 37709640074.07,
           "acumulado_pago": 33794776528.28
         },
         {
           "date": "2026-07-12",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 37718739112.89,
+          "acumulado_empenhado": 37709640074.07,
           "acumulado_pago": 33794776528.28
         },
         {
           "date": "2026-07-13",
           "empenhado": 173395875.58,
           "pago": 6856115.6,
-          "acumulado_empenhado": 37892134988.47,
+          "acumulado_empenhado": 37883035949.65,
           "acumulado_pago": 33801632643.88
         },
         {
           "date": "2026-07-14",
           "empenhado": 61513214.68,
           "pago": 6503577.81,
-          "acumulado_empenhado": 37953648203.15,
+          "acumulado_empenhado": 37944549164.33,
           "acumulado_pago": 33808136221.69
         },
         {
           "date": "2026-07-15",
           "empenhado": 117715562.46,
           "pago": 4164859.84,
-          "acumulado_empenhado": 38071363765.61,
+          "acumulado_empenhado": 38062264726.79,
           "acumulado_pago": 33812301081.53
         },
         {
           "date": "2026-07-16",
-          "empenhado": 64511873.33,
+          "empenhado": 64511729.93,
           "pago": 4706406.13,
-          "acumulado_empenhado": 38135875638.94,
+          "acumulado_empenhado": 38126776456.72,
           "acumulado_pago": 33817007487.66
         },
         {
           "date": "2026-07-17",
-          "empenhado": 78556795.07,
+          "empenhado": 78026795.07,
           "pago": 27848282.41,
-          "acumulado_empenhado": 38214432434.01,
+          "acumulado_empenhado": 38204803251.79,
           "acumulado_pago": 33844855770.07
         },
         {
           "date": "2026-07-18",
           "empenhado": 250000.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38214682434.01,
+          "acumulado_empenhado": 38205053251.79,
           "acumulado_pago": 33844855770.07
         },
         {
           "date": "2026-07-19",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38214682434.01,
+          "acumulado_empenhado": 38205053251.79,
           "acumulado_pago": 33844855770.07
         },
         {
           "date": "2026-07-20",
-          "empenhado": 71367180.21,
+          "empenhado": 71349284.21,
           "pago": 9528199.18,
-          "acumulado_empenhado": 38286049614.22,
+          "acumulado_empenhado": 38276402536.0,
           "acumulado_pago": 33854383969.25
         },
         {
           "date": "2026-07-21",
           "empenhado": 73956496.29,
           "pago": 50120282.72,
-          "acumulado_empenhado": 38360006110.51,
+          "acumulado_empenhado": 38350359032.29,
           "acumulado_pago": 33904504251.97
         },
         {
           "date": "2026-07-22",
-          "empenhado": 32360866.94,
+          "empenhado": 32354766.94,
           "pago": 49697800.84,
-          "acumulado_empenhado": 38392366977.45,
+          "acumulado_empenhado": 38382713799.23,
           "acumulado_pago": 33954202052.81
         },
         {
           "date": "2026-07-23",
-          "empenhado": 54645010.04,
+          "empenhado": 54635965.04,
           "pago": 19639359.36,
-          "acumulado_empenhado": 38447011987.49,
+          "acumulado_empenhado": 38437349764.27,
           "acumulado_pago": 33973841412.17
         },
         {
           "date": "2026-07-24",
           "empenhado": 50275278.29,
           "pago": 23788018.33,
-          "acumulado_empenhado": 38497287265.78,
+          "acumulado_empenhado": 38487625042.56,
           "acumulado_pago": 33997629430.5
         },
         {
           "date": "2026-07-25",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38497287265.78,
+          "acumulado_empenhado": 38487625042.56,
           "acumulado_pago": 33997629430.5
         },
         {
           "date": "2026-07-26",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38497287265.78,
+          "acumulado_empenhado": 38487625042.56,
           "acumulado_pago": 33997629430.5
         },
         {
           "date": "2026-07-27",
           "empenhado": 74800261.04,
           "pago": 18047121.54,
-          "acumulado_empenhado": 38572087526.82,
+          "acumulado_empenhado": 38562425303.6,
           "acumulado_pago": 34015676552.04
         },
         {
           "date": "2026-07-28",
           "empenhado": 58510237.38,
           "pago": 10586901.63,
-          "acumulado_empenhado": 38630597764.2,
+          "acumulado_empenhado": 38620935540.98,
           "acumulado_pago": 34026263453.67
         },
         {
           "date": "2026-07-29",
           "empenhado": 44039286.36,
           "pago": 51381375.72,
-          "acumulado_empenhado": 38674637050.56,
+          "acumulado_empenhado": 38664974827.34,
           "acumulado_pago": 34077644829.39
         },
         {
           "date": "2026-07-30",
-          "empenhado": 145512709.14,
+          "empenhado": 145398284.14,
           "pago": 27306011.5,
-          "acumulado_empenhado": 38820149759.7,
+          "acumulado_empenhado": 38810373111.48,
           "acumulado_pago": 34104950840.89
         },
         {
           "date": "2026-07-31",
           "empenhado": 63999287.35,
           "pago": 22647284.53,
-          "acumulado_empenhado": 38884149047.05,
+          "acumulado_empenhado": 38874372398.83,
           "acumulado_pago": 34127598125.42
         },
         {
           "date": "2026-08-01",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38884149047.05,
+          "acumulado_empenhado": 38874372398.83,
           "acumulado_pago": 34127598125.42
         },
         {
           "date": "2026-08-02",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 38884149047.05,
+          "acumulado_empenhado": 38874372398.83,
           "acumulado_pago": 34127598125.42
         },
         {
           "date": "2026-08-03",
           "empenhado": 77329951.9,
           "pago": 12592299.1,
-          "acumulado_empenhado": 38961478998.95,
+          "acumulado_empenhado": 38951702350.73,
           "acumulado_pago": 34140190424.52
         },
         {
           "date": "2026-08-04",
           "empenhado": 49207611.99,
           "pago": 7876802.86,
-          "acumulado_empenhado": 39010686610.94,
+          "acumulado_empenhado": 39000909962.72,
           "acumulado_pago": 34148067227.38
         },
         {
           "date": "2026-08-05",
           "empenhado": 155271847.27,
           "pago": 22102061.72,
-          "acumulado_empenhado": 39165958458.21,
+          "acumulado_empenhado": 39156181809.99,
           "acumulado_pago": 34170169289.1
         },
         {
           "date": "2026-08-06",
-          "empenhado": 21137915.25,
+          "empenhado": 21032915.25,
           "pago": 19277292.83,
-          "acumulado_empenhado": 39187096373.46,
+          "acumulado_empenhado": 39177214725.24,
           "acumulado_pago": 34189446581.93
         },
         {
           "date": "2026-08-07",
           "empenhado": 37581355.88,
           "pago": 12632618.9,
-          "acumulado_empenhado": 39224677729.34,
+          "acumulado_empenhado": 39214796081.12,
           "acumulado_pago": 34202079200.83
         },
         {
           "date": "2026-08-08",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 39224677729.34,
+          "acumulado_empenhado": 39214796081.12,
           "acumulado_pago": 34202079200.83
         },
         {
           "date": "2026-08-09",
           "empenhado": 2589.0,
           "pago": 0.0,
-          "acumulado_empenhado": 39224680318.34,
+          "acumulado_empenhado": 39214798670.12,
           "acumulado_pago": 34202079200.83
         },
         {
           "date": "2026-08-10",
           "empenhado": 124489480.88,
           "pago": 5730529.98,
-          "acumulado_empenhado": 39349169799.22,
+          "acumulado_empenhado": 39339288151.0,
           "acumulado_pago": 34207809730.81
         },
         {
           "date": "2026-08-11",
           "empenhado": 116935467.43,
           "pago": 9506758.54,
-          "acumulado_empenhado": 39466105266.65,
+          "acumulado_empenhado": 39456223618.43,
           "acumulado_pago": 34217316489.35
         },
         {
           "date": "2026-08-12",
           "empenhado": 94616808.04,
           "pago": 57393075.37,
-          "acumulado_empenhado": 39560722074.69,
+          "acumulado_empenhado": 39550840426.47,
           "acumulado_pago": 34274709564.72
         },
         {
           "date": "2026-08-13",
           "empenhado": 183156932.94,
           "pago": 190456931.23,
-          "acumulado_empenhado": 39743879007.63,
+          "acumulado_empenhado": 39733997359.41,
           "acumulado_pago": 34465166495.95
         },
         {
           "date": "2026-08-14",
           "empenhado": 193791215.99,
           "pago": 125595663.98,
-          "acumulado_empenhado": 39937670223.62,
+          "acumulado_empenhado": 39927788575.4,
           "acumulado_pago": 34590762159.93
         },
         {
           "date": "2026-08-15",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 39937670223.62,
+          "acumulado_empenhado": 39927788575.4,
           "acumulado_pago": 34590762159.93
         },
         {
           "date": "2026-08-16",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 39937670223.62,
+          "acumulado_empenhado": 39927788575.4,
           "acumulado_pago": 34590762159.93
         },
         {
           "date": "2026-08-17",
           "empenhado": 149792261.41,
           "pago": 19318935.85,
-          "acumulado_empenhado": 40087462485.03,
+          "acumulado_empenhado": 40077580836.81,
           "acumulado_pago": 34610081095.78
         },
         {
           "date": "2026-08-18",
           "empenhado": 91267054.71,
           "pago": 12333455.23,
-          "acumulado_empenhado": 40178729539.74,
+          "acumulado_empenhado": 40168847891.52,
           "acumulado_pago": 34622414551.01
         },
         {
           "date": "2026-08-19",
           "empenhado": 38987041.76,
           "pago": 10076298.37,
-          "acumulado_empenhado": 40217716581.5,
+          "acumulado_empenhado": 40207834933.28,
           "acumulado_pago": 34632490849.38
         },
         {
           "date": "2026-08-20",
-          "empenhado": 21716059.35,
+          "empenhado": 21694093.35,
           "pago": 6266137.64,
-          "acumulado_empenhado": 40239432640.85,
+          "acumulado_empenhado": 40229529026.63,
           "acumulado_pago": 34638756987.02
         },
         {
           "date": "2026-08-21",
           "empenhado": 28609576.88,
           "pago": 8642732.96,
-          "acumulado_empenhado": 40268042217.73,
+          "acumulado_empenhado": 40258138603.51,
           "acumulado_pago": 34647399719.98
         },
         {
           "date": "2026-08-22",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40268042217.73,
+          "acumulado_empenhado": 40258138603.51,
           "acumulado_pago": 34647399719.98
         },
         {
           "date": "2026-08-23",
           "empenhado": 26722.52,
           "pago": 0.0,
-          "acumulado_empenhado": 40268068940.25,
+          "acumulado_empenhado": 40258165326.03,
           "acumulado_pago": 34647399719.98
         },
         {
           "date": "2026-08-24",
-          "empenhado": 9834039.67,
+          "empenhado": 9788710.86,
           "pago": 23470846.94,
-          "acumulado_empenhado": 40277902979.92,
+          "acumulado_empenhado": 40267954036.89,
           "acumulado_pago": 34670870566.92
         },
         {
           "date": "2026-08-25",
-          "empenhado": 96238583.2,
+          "empenhado": 95995103.2,
           "pago": 4320031.05,
-          "acumulado_empenhado": 40374141563.12,
+          "acumulado_empenhado": 40363949140.09,
           "acumulado_pago": 34675190597.97
         },
         {
           "date": "2026-08-26",
-          "empenhado": 32090393.21,
+          "empenhado": 32085564.31,
           "pago": 2099811.89,
-          "acumulado_empenhado": 40406231956.33,
+          "acumulado_empenhado": 40396034704.4,
           "acumulado_pago": 34677290409.86
         },
         {
           "date": "2026-08-27",
-          "empenhado": 32507333.78,
+          "empenhado": 32432333.78,
           "pago": 25087033.34,
-          "acumulado_empenhado": 40438739290.11,
+          "acumulado_empenhado": 40428467038.18,
           "acumulado_pago": 34702377443.2
         },
         {
           "date": "2026-08-28",
-          "empenhado": 33634592.49,
+          "empenhado": 33559688.35,
           "pago": 22538175.52,
-          "acumulado_empenhado": 40472373882.6,
+          "acumulado_empenhado": 40462026726.53,
           "acumulado_pago": 34724915618.72
         },
         {
           "date": "2026-08-29",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40472373882.6,
+          "acumulado_empenhado": 40462026726.53,
           "acumulado_pago": 34724915618.72
         },
         {
           "date": "2026-08-30",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40472373882.6,
+          "acumulado_empenhado": 40462026726.53,
           "acumulado_pago": 34724915618.72
         },
         {
           "date": "2026-08-31",
           "empenhado": 27479528.83,
           "pago": 18352550.22,
-          "acumulado_empenhado": 40499853411.43,
+          "acumulado_empenhado": 40489506255.36,
           "acumulado_pago": 34743268168.94
         },
         {
           "date": "2026-09-01",
           "empenhado": 25144817.54,
           "pago": 8921635.36,
-          "acumulado_empenhado": 40524998228.97,
+          "acumulado_empenhado": 40514651072.9,
           "acumulado_pago": 34752189804.3
         },
         {
           "date": "2026-09-02",
           "empenhado": 35772907.3,
           "pago": 7681964.83,
-          "acumulado_empenhado": 40560771136.27,
+          "acumulado_empenhado": 40550423980.2,
           "acumulado_pago": 34759871769.13
         },
         {
           "date": "2026-09-03",
-          "empenhado": 8310171.03,
+          "empenhado": 8278330.86,
           "pago": 10466230.34,
-          "acumulado_empenhado": 40569081307.3,
+          "acumulado_empenhado": 40558702311.06,
           "acumulado_pago": 34770337999.47
         },
         {
           "date": "2026-09-04",
           "empenhado": 36560435.03,
           "pago": 50039113.9,
-          "acumulado_empenhado": 40605641742.33,
+          "acumulado_empenhado": 40595262746.09,
           "acumulado_pago": 34820377113.37
         },
         {
           "date": "2026-09-05",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40605641742.33,
+          "acumulado_empenhado": 40595262746.09,
           "acumulado_pago": 34820377113.37
         },
         {
           "date": "2026-09-06",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40605641742.33,
+          "acumulado_empenhado": 40595262746.09,
           "acumulado_pago": 34820377113.37
         },
         {
           "date": "2026-09-07",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40605641742.33,
+          "acumulado_empenhado": 40595262746.09,
           "acumulado_pago": 34820377113.37
         },
         {
           "date": "2026-09-08",
-          "empenhado": 33523723.07,
+          "empenhado": 33521723.07,
           "pago": 45461932.99,
-          "acumulado_empenhado": 40639165465.4,
+          "acumulado_empenhado": 40628784469.16,
           "acumulado_pago": 34865839046.36
         },
         {
           "date": "2026-09-09",
-          "empenhado": 44314442.91,
+          "empenhado": 43946978.91,
           "pago": 24982406.68,
-          "acumulado_empenhado": 40683479908.31,
+          "acumulado_empenhado": 40672731448.07,
           "acumulado_pago": 34890821453.04
         },
         {
           "date": "2026-09-10",
-          "empenhado": 76787992.8,
+          "empenhado": 76346353.74,
           "pago": 105665432.78,
-          "acumulado_empenhado": 40760267901.11,
+          "acumulado_empenhado": 40749077801.81,
           "acumulado_pago": 34996486885.82
         },
         {
           "date": "2026-09-11",
-          "empenhado": 36197515.35,
+          "empenhado": 36097515.35,
           "pago": 13492878.71,
-          "acumulado_empenhado": 40796465416.46,
+          "acumulado_empenhado": 40785175317.16,
           "acumulado_pago": 35009979764.53
         },
         {
           "date": "2026-09-12",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40796465416.46,
+          "acumulado_empenhado": 40785175317.16,
           "acumulado_pago": 35009979764.53
         },
         {
           "date": "2026-09-13",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40796465416.46,
+          "acumulado_empenhado": 40785175317.16,
           "acumulado_pago": 35009979764.53
         },
         {
           "date": "2026-09-14",
           "empenhado": 30693303.73,
           "pago": 56372781.62,
-          "acumulado_empenhado": 40827158720.19,
+          "acumulado_empenhado": 40815868620.89,
           "acumulado_pago": 35066352546.15
         },
         {
           "date": "2026-09-15",
-          "empenhado": 21546393.31,
+          "empenhado": 21282393.31,
           "pago": 7655711.31,
-          "acumulado_empenhado": 40848705113.5,
+          "acumulado_empenhado": 40837151014.2,
           "acumulado_pago": 35074008257.46
         },
         {
           "date": "2026-09-16",
           "empenhado": 15908485.97,
           "pago": 15725885.08,
-          "acumulado_empenhado": 40864613599.47,
+          "acumulado_empenhado": 40853059500.17,
           "acumulado_pago": 35089734142.54
         },
         {
           "date": "2026-09-17",
           "empenhado": 21701970.33,
           "pago": 3747927.92,
-          "acumulado_empenhado": 40886315569.8,
+          "acumulado_empenhado": 40874761470.5,
           "acumulado_pago": 35093482070.46
         },
         {
           "date": "2026-09-18",
-          "empenhado": 26893543.04,
+          "empenhado": 26889143.04,
           "pago": 1936215.35,
-          "acumulado_empenhado": 40913209112.84,
+          "acumulado_empenhado": 40901650613.54,
           "acumulado_pago": 35095418285.81
         },
         {
           "date": "2026-09-19",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40913209112.84,
+          "acumulado_empenhado": 40901650613.54,
           "acumulado_pago": 35095418285.81
         },
         {
           "date": "2026-09-20",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 40913209112.84,
+          "acumulado_empenhado": 40901650613.54,
           "acumulado_pago": 35095418285.81
         },
         {
           "date": "2026-09-21",
-          "empenhado": 45934425.9,
+          "empenhado": 45924425.9,
           "pago": 5179599.52,
-          "acumulado_empenhado": 40959143538.74,
+          "acumulado_empenhado": 40947575039.44,
           "acumulado_pago": 35100597885.33
         },
         {
           "date": "2026-09-22",
-          "empenhado": 33991504.22,
+          "empenhado": 33988504.22,
           "pago": 7598379.81,
-          "acumulado_empenhado": 40993135042.96,
+          "acumulado_empenhado": 40981563543.66,
           "acumulado_pago": 35108196265.14
         },
         {
           "date": "2026-09-23",
-          "empenhado": 39493359.97,
+          "empenhado": 39477372.47,
           "pago": 9289801.41,
-          "acumulado_empenhado": 41032628402.93,
+          "acumulado_empenhado": 41021040916.13,
           "acumulado_pago": 35117486066.55
         },
         {
           "date": "2026-09-24",
           "empenhado": 28812189.1,
           "pago": 11396394.89,
-          "acumulado_empenhado": 41061440592.03,
+          "acumulado_empenhado": 41049853105.23,
           "acumulado_pago": 35128882461.44
         },
         {
           "date": "2026-09-25",
-          "empenhado": 26464234.73,
+          "empenhado": 26455743.5,
           "pago": 18696167.8,
-          "acumulado_empenhado": 41087904826.76,
+          "acumulado_empenhado": 41076308848.73,
           "acumulado_pago": 35147578629.24
         },
         {
           "date": "2026-09-26",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41087904826.76,
+          "acumulado_empenhado": 41076308848.73,
           "acumulado_pago": 35147578629.24
         },
         {
           "date": "2026-09-27",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41087904826.76,
+          "acumulado_empenhado": 41076308848.73,
           "acumulado_pago": 35147578629.24
         },
         {
           "date": "2026-09-28",
           "empenhado": 19235439.52,
           "pago": 2209971.55,
-          "acumulado_empenhado": 41107140266.28,
+          "acumulado_empenhado": 41095544288.25,
           "acumulado_pago": 35149788600.79
         },
         {
           "date": "2026-09-29",
-          "empenhado": 26412638.69,
+          "empenhado": 24856647.89,
           "pago": 24513820.37,
-          "acumulado_empenhado": 41133552904.97,
+          "acumulado_empenhado": 41120400936.14,
           "acumulado_pago": 35174302421.16
         },
         {
           "date": "2026-09-30",
-          "empenhado": 17850832.49,
+          "empenhado": 17763173.07,
           "pago": 39394098.7,
-          "acumulado_empenhado": 41151403737.46,
+          "acumulado_empenhado": 41138164109.21,
           "acumulado_pago": 35213696519.86
         },
         {
           "date": "2026-10-01",
           "empenhado": 23054884.51,
           "pago": 18620005.87,
-          "acumulado_empenhado": 41174458621.97,
+          "acumulado_empenhado": 41161218993.72,
           "acumulado_pago": 35232316525.73
         },
         {
           "date": "2026-10-02",
           "empenhado": 23478726.36,
           "pago": 57179205.5,
-          "acumulado_empenhado": 41197937348.33,
+          "acumulado_empenhado": 41184697720.08,
           "acumulado_pago": 35289495731.23
         },
         {
           "date": "2026-10-03",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41197937348.33,
+          "acumulado_empenhado": 41184697720.08,
           "acumulado_pago": 35289495731.23
         },
         {
           "date": "2026-10-04",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41197937348.33,
+          "acumulado_empenhado": 41184697720.08,
           "acumulado_pago": 35289495731.23
         },
         {
           "date": "2026-10-05",
           "empenhado": 16231191.44,
           "pago": 38959225.9,
-          "acumulado_empenhado": 41214168539.77,
+          "acumulado_empenhado": 41200928911.52,
           "acumulado_pago": 35328454957.13
         },
         {
           "date": "2026-10-06",
-          "empenhado": 29922726.79,
+          "empenhado": 29821506.5,
           "pago": 26753969.86,
-          "acumulado_empenhado": 41244091266.56,
+          "acumulado_empenhado": 41230750418.02,
           "acumulado_pago": 35355208926.99
         },
         {
           "date": "2026-10-07",
-          "empenhado": 14618059.96,
+          "empenhado": 14583859.96,
           "pago": 11001228.38,
-          "acumulado_empenhado": 41258709326.52,
+          "acumulado_empenhado": 41245334277.98,
           "acumulado_pago": 35366210155.37
         },
         {
           "date": "2026-10-08",
-          "empenhado": 24817900.56,
+          "empenhado": 24017900.56,
           "pago": 12187004.87,
-          "acumulado_empenhado": 41283527227.08,
+          "acumulado_empenhado": 41269352178.54,
           "acumulado_pago": 35378397160.24
         },
         {
           "date": "2026-10-09",
           "empenhado": 41549071.1,
           "pago": 18441590.35,
-          "acumulado_empenhado": 41325076298.18,
+          "acumulado_empenhado": 41310901249.64,
           "acumulado_pago": 35396838750.59
         },
         {
           "date": "2026-10-10",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41325076298.18,
+          "acumulado_empenhado": 41310901249.64,
           "acumulado_pago": 35396838750.59
         },
         {
           "date": "2026-10-11",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41325076298.18,
+          "acumulado_empenhado": 41310901249.64,
           "acumulado_pago": 35396838750.59
         },
         {
           "date": "2026-10-12",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41325076298.18,
+          "acumulado_empenhado": 41310901249.64,
           "acumulado_pago": 35396838750.59
         },
         {
           "date": "2026-10-13",
-          "empenhado": 10140033.41,
+          "empenhado": 10133893.41,
           "pago": 17237718.27,
-          "acumulado_empenhado": 41335216331.59,
+          "acumulado_empenhado": 41321035143.05,
           "acumulado_pago": 35414076468.86
         },
         {
           "date": "2026-10-14",
           "empenhado": 43267406.23,
           "pago": 20710600.97,
-          "acumulado_empenhado": 41378483737.82,
+          "acumulado_empenhado": 41364302549.28,
           "acumulado_pago": 35434787069.83
         },
         {
           "date": "2026-10-15",
           "empenhado": 27092199.31,
           "pago": 54077409.48,
-          "acumulado_empenhado": 41405575937.13,
+          "acumulado_empenhado": 41391394748.59,
           "acumulado_pago": 35488864479.31
         },
         {
           "date": "2026-10-16",
           "empenhado": 15511737.2,
           "pago": 28383410.84,
-          "acumulado_empenhado": 41421087674.33,
+          "acumulado_empenhado": 41406906485.79,
           "acumulado_pago": 35517247890.15
         },
         {
           "date": "2026-10-17",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41421087674.33,
+          "acumulado_empenhado": 41406906485.79,
           "acumulado_pago": 35517247890.15
         },
         {
           "date": "2026-10-18",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41421087674.33,
+          "acumulado_empenhado": 41406906485.79,
           "acumulado_pago": 35517247890.15
         },
         {
           "date": "2026-10-19",
           "empenhado": 29484451.6,
           "pago": 14904595.91,
-          "acumulado_empenhado": 41450572125.93,
+          "acumulado_empenhado": 41436390937.39,
           "acumulado_pago": 35532152486.06
         },
         {
           "date": "2026-10-20",
           "empenhado": 35043134.01,
           "pago": 8023428.19,
-          "acumulado_empenhado": 41485615259.94,
+          "acumulado_empenhado": 41471434071.4,
           "acumulado_pago": 35540175914.25
         },
         {
           "date": "2026-10-21",
           "empenhado": 62244722.8,
           "pago": 721207.57,
-          "acumulado_empenhado": 41547859982.74,
+          "acumulado_empenhado": 41533678794.2,
           "acumulado_pago": 35540897121.82
         },
         {
           "date": "2026-10-22",
-          "empenhado": 15736175.8,
+          "empenhado": 15732213.1,
           "pago": 5738657.75,
-          "acumulado_empenhado": 41563596158.54,
+          "acumulado_empenhado": 41549411007.3,
           "acumulado_pago": 35546635779.57
         },
         {
           "date": "2026-10-23",
-          "empenhado": 34540786.54,
+          "empenhado": 33618093.05,
           "pago": 4284237.35,
-          "acumulado_empenhado": 41598136945.08,
+          "acumulado_empenhado": 41583029100.35,
           "acumulado_pago": 35550920016.92
         },
         {
           "date": "2026-10-24",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41598136945.08,
+          "acumulado_empenhado": 41583029100.35,
           "acumulado_pago": 35550920016.92
         },
         {
           "date": "2026-10-25",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41598136945.08,
+          "acumulado_empenhado": 41583029100.35,
           "acumulado_pago": 35550920016.92
         },
         {
           "date": "2026-10-26",
           "empenhado": 27254740.84,
           "pago": 3736235.07,
-          "acumulado_empenhado": 41625391685.92,
+          "acumulado_empenhado": 41610283841.19,
           "acumulado_pago": 35554656251.99
         },
         {
           "date": "2026-10-27",
-          "empenhado": 20636406.89,
+          "empenhado": 20420106.89,
           "pago": 680403.85,
-          "acumulado_empenhado": 41646028092.81,
+          "acumulado_empenhado": 41630703948.08,
           "acumulado_pago": 35555336655.84
         },
         {
           "date": "2026-10-28",
-          "empenhado": 41363890.85,
+          "empenhado": 39519710.85,
           "pago": 5126182.69,
-          "acumulado_empenhado": 41687391983.66,
+          "acumulado_empenhado": 41670223658.93,
           "acumulado_pago": 35560462838.53
         },
         {
           "date": "2026-10-29",
-          "empenhado": 41979000.46,
+          "empenhado": 39354741.53,
           "pago": 485890.86,
-          "acumulado_empenhado": 41729370984.12,
+          "acumulado_empenhado": 41709578400.46,
           "acumulado_pago": 35560948729.39
         },
         {
           "date": "2026-10-30",
           "empenhado": 2252675.36,
           "pago": 991759.19,
-          "acumulado_empenhado": 41731623659.48,
+          "acumulado_empenhado": 41711831075.82,
           "acumulado_pago": 35561940488.58
         },
         {
           "date": "2026-10-31",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41731623659.48,
+          "acumulado_empenhado": 41711831075.82,
           "acumulado_pago": 35561940488.58
         },
         {
           "date": "2026-11-01",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41731623659.48,
+          "acumulado_empenhado": 41711831075.82,
           "acumulado_pago": 35561940488.58
         },
         {
           "date": "2026-11-02",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 41731623659.48,
+          "acumulado_empenhado": 41711831075.82,
           "acumulado_pago": 35561940488.58
         },
         {
           "date": "2026-11-03",
-          "empenhado": 74019425.57,
+          "empenhado": 74017185.57,
           "pago": 3338829.61,
-          "acumulado_empenhado": 41805643085.05,
+          "acumulado_empenhado": 41785848261.39,
           "acumulado_pago": 35565279318.19
         },
         {
           "date": "2026-11-04",
-          "empenhado": 127600541.76,
+          "empenhado": 127593571.72,
           "pago": 1377182.2,
-          "acumulado_empenhado": 41933243626.81,
+          "acumulado_empenhado": 41913441833.11,
           "acumulado_pago": 35566656500.39
         },
         {
           "date": "2026-11-05",
           "empenhado": 53620009.87,
           "pago": 10577381.18,
-          "acumulado_empenhado": 41986863636.68,
+          "acumulado_empenhado": 41967061842.98,
           "acumulado_pago": 35577233881.57
         },
         {
           "date": "2026-11-06",
-          "empenhado": 27624119.03,
+          "empenhado": 27581093.9,
           "pago": 72990137.86,
-          "acumulado_empenhado": 42014487755.71,
+          "acumulado_empenhado": 41994642936.88,
           "acumulado_pago": 35650224019.43
         },
         {
           "date": "2026-11-07",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 42014487755.71,
+          "acumulado_empenhado": 41994642936.88,
           "acumulado_pago": 35650224019.43
         },
         {
           "date": "2026-11-08",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 42014487755.71,
+          "acumulado_empenhado": 41994642936.88,
           "acumulado_pago": 35650224019.43
         },
         {
           "date": "2026-11-09",
-          "empenhado": 202067983.25,
+          "empenhado": 201931387.46,
           "pago": 83416246.17,
-          "acumulado_empenhado": 42216555738.96,
+          "acumulado_empenhado": 42196574324.34,
           "acumulado_pago": 35733640265.6
         },
         {
           "date": "2026-11-10",
-          "empenhado": 655549804.71,
+          "empenhado": 655299586.39,
           "pago": 510304731.41,
-          "acumulado_empenhado": 42872105543.67,
+          "acumulado_empenhado": 42851873910.73,
           "acumulado_pago": 36243944997.01
         },
         {
           "date": "2026-11-11",
-          "empenhado": 116097735.04,
+          "empenhado": 116065457.59,
           "pago": 779669015.35,
-          "acumulado_empenhado": 42988203278.71,
+          "acumulado_empenhado": 42967939368.32,
           "acumulado_pago": 37023614012.36
         },
         {
           "date": "2026-11-12",
-          "empenhado": 27706305.3,
+          "empenhado": 27678865.38,
           "pago": 1205946054.09,
-          "acumulado_empenhado": 43015909584.01,
+          "acumulado_empenhado": 42995618233.7,
           "acumulado_pago": 38229560066.45
         },
         {
           "date": "2026-11-13",
-          "empenhado": 89001864.38,
+          "empenhado": 88929239.38,
           "pago": 112136374.93,
-          "acumulado_empenhado": 43104911448.39,
+          "acumulado_empenhado": 43084547473.08,
           "acumulado_pago": 38341696441.38
         },
         {
           "date": "2026-11-14",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43104911448.39,
+          "acumulado_empenhado": 43084547473.08,
           "acumulado_pago": 38341696441.38
         },
         {
           "date": "2026-11-15",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43104911448.39,
+          "acumulado_empenhado": 43084547473.08,
           "acumulado_pago": 38341696441.38
         },
         {
           "date": "2026-11-16",
-          "empenhado": 23006607.22,
+          "empenhado": 22702093.22,
           "pago": 123368913.91,
-          "acumulado_empenhado": 43127918055.61,
+          "acumulado_empenhado": 43107249566.3,
           "acumulado_pago": 38465065355.29
         },
         {
           "date": "2026-11-17",
-          "empenhado": 78459304.97,
+          "empenhado": 78417958.9,
           "pago": 27694039.12,
-          "acumulado_empenhado": 43206377360.58,
+          "acumulado_empenhado": 43185667525.2,
           "acumulado_pago": 38492759394.41
         },
         {
           "date": "2026-11-18",
-          "empenhado": 40131537.83,
+          "empenhado": 39377441.76,
           "pago": 22010886.47,
-          "acumulado_empenhado": 43246508898.41,
+          "acumulado_empenhado": 43225044966.96,
           "acumulado_pago": 38514770280.88
         },
         {
           "date": "2026-11-19",
-          "empenhado": 122559302.63,
+          "empenhado": 121941977.62,
           "pago": 31669233.87,
-          "acumulado_empenhado": 43369068201.04,
+          "acumulado_empenhado": 43346986944.58,
           "acumulado_pago": 38546439514.75
         },
         {
           "date": "2026-11-20",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43369068201.04,
+          "acumulado_empenhado": 43346986944.58,
           "acumulado_pago": 38546439514.75
         },
         {
           "date": "2026-11-21",
           "empenhado": 25000.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43369093201.04,
+          "acumulado_empenhado": 43347011944.58,
           "acumulado_pago": 38546439514.75
         },
         {
           "date": "2026-11-22",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43369093201.04,
+          "acumulado_empenhado": 43347011944.58,
           "acumulado_pago": 38546439514.75
         },
         {
           "date": "2026-11-23",
-          "empenhado": 68206327.95,
+          "empenhado": 68151687.93,
           "pago": 82492245.08,
-          "acumulado_empenhado": 43437299528.99,
+          "acumulado_empenhado": 43415163632.51,
           "acumulado_pago": 38628931759.83
         },
         {
           "date": "2026-11-24",
-          "empenhado": 48098606.41,
+          "empenhado": 47866168.62,
           "pago": 151357490.97,
-          "acumulado_empenhado": 43485398135.4,
+          "acumulado_empenhado": 43463029801.13,
           "acumulado_pago": 38780289250.8
         },
         {
           "date": "2026-11-25",
-          "empenhado": 37548394.63,
+          "empenhado": 37521844.63,
           "pago": 539948157.73,
-          "acumulado_empenhado": 43522946530.03,
+          "acumulado_empenhado": 43500551645.76,
           "acumulado_pago": 39320237408.53
         },
         {
           "date": "2026-11-26",
-          "empenhado": 38316858.78,
+          "empenhado": 37837846.22,
           "pago": 65283549.85,
-          "acumulado_empenhado": 43561263388.81,
+          "acumulado_empenhado": 43538389491.98,
           "acumulado_pago": 39385520958.38
         },
         {
           "date": "2026-11-27",
-          "empenhado": 64465642.04,
+          "empenhado": 64186476.04,
           "pago": 890764949.73,
-          "acumulado_empenhado": 43625729030.85,
+          "acumulado_empenhado": 43602575968.02,
           "acumulado_pago": 40276285908.11
         },
         {
           "date": "2026-11-28",
-          "empenhado": 955619.26,
+          "empenhado": 793233.26,
           "pago": 11680.24,
-          "acumulado_empenhado": 43626684650.11,
+          "acumulado_empenhado": 43603369201.28,
           "acumulado_pago": 40276297588.35
         },
         {
           "date": "2026-11-29",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 43626684650.11,
+          "acumulado_empenhado": 43603369201.28,
           "acumulado_pago": 40276297588.35
         },
         {
           "date": "2026-11-30",
-          "empenhado": 69349526.04,
+          "empenhado": 68447639.21,
           "pago": 108873206.92,
-          "acumulado_empenhado": 43696034176.15,
+          "acumulado_empenhado": 43671816840.49,
           "acumulado_pago": 40385170795.27
         },
         {
           "date": "2026-12-01",
-          "empenhado": 190296269.21,
+          "empenhado": 181791835.43,
           "pago": 825048869.1,
-          "acumulado_empenhado": 43886330445.36,
+          "acumulado_empenhado": 43853608675.92,
           "acumulado_pago": 41210219664.37
         },
         {
           "date": "2026-12-02",
-          "empenhado": 202012926.47,
+          "empenhado": 198559476.23,
           "pago": 85787555.43,
-          "acumulado_empenhado": 44088343371.83,
+          "acumulado_empenhado": 44052168152.15,
           "acumulado_pago": 41296007219.8
         },
         {
           "date": "2026-12-03",
           "empenhado": 45606560.75,
           "pago": 74667661.0,
-          "acumulado_empenhado": 44133949932.58,
+          "acumulado_empenhado": 44097774712.9,
           "acumulado_pago": 41370674880.8
         },
         {
           "date": "2026-12-04",
-          "empenhado": 117228558.3,
+          "empenhado": 116978023.72,
           "pago": 38040107.14,
-          "acumulado_empenhado": 44251178490.88,
+          "acumulado_empenhado": 44214752736.62,
           "acumulado_pago": 41408714987.94
         },
         {
           "date": "2026-12-05",
           "empenhado": 302680.0,
           "pago": 0.0,
-          "acumulado_empenhado": 44251481170.88,
+          "acumulado_empenhado": 44215055416.62,
           "acumulado_pago": 41408714987.94
         },
         {
           "date": "2026-12-06",
           "empenhado": 0.0,
           "pago": 0.0,
-          "acumulado_empenhado": 44251481170.88,
+          "acumulado_empenhado": 44215055416.62,
           "acumulado_pago": 41408714987.94
         },
         {
           "date": "2026-12-07",
-          "empenhado": 71752917.72,
+          "empenhado": 69919895.67,
           "pago": 21257952.46,
-          "acumulado_empenhado": 44323234088.6,
+          "acumulado_empenhado": 44284975312.29,
           "acumulado_pago": 41429972940.4
         },
         {
           "date": "2026-12-08",
-          "empenhado": 724115491.51,
+          "empenhado": 711650274.84,
           "pago": 52849530.31,
-          "acumulado_empenhado": 45047349580.11,
+          "acumulado_empenhado": 44996625587.13,
           "acumulado_pago": 41482822470.71
         },
         {
           "date": "2026-12-09",
-          "empenhado": 117549551.24,
+          "empenhado": 116244977.64,
           "pago": 127228881.36,
-          "acumulado_empenhado": 45164899131.35,
+          "acumulado_empenhado": 45112870564.77,
           "acumulado_pago": 41610051352.07
+        },
+        {
+          "date": "2026-12-10",
+          "empenhado": 91168193.56,
+          "pago": 785183810.75,
+          "acumulado_empenhado": 45204038758.33,
+          "acumulado_pago": 42395235162.82
+        },
+        {
+          "date": "2026-12-11",
+          "empenhado": 57826277.37,
+          "pago": 313015862.57,
+          "acumulado_empenhado": 45261865035.7,
+          "acumulado_pago": 42708251025.39
+        },
+        {
+          "date": "2026-12-12",
+          "empenhado": 9424011.72,
+          "pago": 924538.83,
+          "acumulado_empenhado": 45271289047.42,
+          "acumulado_pago": 42709175564.22
+        },
+        {
+          "date": "2026-12-13",
+          "empenhado": 0.0,
+          "pago": 0.0,
+          "acumulado_empenhado": 45271289047.42,
+          "acumulado_pago": 42709175564.22
+        },
+        {
+          "date": "2026-12-14",
+          "empenhado": 240050916.72,
+          "pago": 327652611.56,
+          "acumulado_empenhado": 45511339964.14,
+          "acumulado_pago": 43036828175.78
+        },
+        {
+          "date": "2026-12-15",
+          "empenhado": 107058504.93,
+          "pago": 299750185.32,
+          "acumulado_empenhado": 45618398469.07,
+          "acumulado_pago": 43336578361.1
         }
       ],
       "top_authors_year": [
         {
           "author": "COM. DA SAUDE",
           "party": "Comissao",
-          "empenhado": 4026673026.0,
-          "pago": 3859032977.1
+          "empenhado": 4035822873.0,
+          "pago": 3956148094.89
         },
         {
           "author": "COM. ASSUNTOS SOCIAIS",
           "party": "Comissao",
-          "empenhado": 1903776864.0,
-          "pago": 1811025471.52
+          "empenhado": 1986617648.0,
+          "pago": 1816524221.52
         },
         {
           "author": "COM. DESENV REGIONAL E TURISMO",
           "party": "Comissao",
-          "empenhado": 1252751676.49,
-          "pago": 1451991109.17
+          "empenhado": 1274779978.35,
+          "pago": 1513027233.89
         },
         {
           "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
           "party": "Comissao",
-          "empenhado": 1048038319.45,
-          "pago": 479389748.93
+          "empenhado": 1065256005.7,
+          "pago": 507341581.57
         },
         {
           "author": "COM. DESENV. URBANO",
           "party": "Comissao",
           "empenhado": 723736716.48,
-          "pago": 279411129.91
+          "pago": 301716335.24
         },
         {
           "author": "COM. ESPORTE",
           "party": "Comissao",
-          "empenhado": 593442985.97,
-          "pago": 432466607.57
+          "empenhado": 592373805.97,
+          "pago": 490461644.81
         },
         {
           "author": "COM. TURISMO",
           "party": "Comissao",
-          "empenhado": 466747402.07,
-          "pago": 378435597.86
+          "empenhado": 517096323.35,
+          "pago": 421522887.32
         },
         {
           "author": "BANCADA DO AMAZONAS",
           "party": "Bancada",
           "empenhado": 404508700.43,
-          "pago": 391338865.89
+          "pago": 405876685.89
         },
         {
           "author": "BANCADA DO PARA",
           "party": "Bancada",
           "empenhado": 396868359.95,
-          "pago": 326067981.63
+          "pago": 327579692.4
         },
         {
           "author": "BANCADA DE ALAGOAS",
           "party": "Bancada",
-          "empenhado": 389585793.32,
-          "pago": 355114526.55
+          "empenhado": 396624131.32,
+          "pago": 356451364.71
         },
         {
           "author": "BANCADA DO AMAPA",
           "party": "Bancada",
-          "empenhado": 389524191.66,
-          "pago": 346220738.68
+          "empenhado": 391870708.66,
+          "pago": 376571846.92
         },
         {
           "author": "BANCADA DO CEARA",
           "party": "Bancada",
           "empenhado": 386209819.35,
-          "pago": 365045664.63
+          "pago": 374724086.6
         },
         {
           "author": "COM. AGRICULTURA E REFORMA AGRARIA",
           "party": "Comissao",
-          "empenhado": 375538950.59,
-          "pago": 239144526.02
+          "empenhado": 377257950.59,
+          "pago": 257684104.33
         },
         {
           "author": "BANCADA DO MARANHAO",
           "party": "Bancada",
           "empenhado": 366605502.78,
-          "pago": 338055887.82
+          "pago": 346197171.46
         },
         {
           "author": "BANCADA DE PERNAMBUCO",
           "party": "Bancada",
-          "empenhado": 360577744.65,
-          "pago": 355048720.4
+          "empenhado": 361077744.61,
+          "pago": 364791079.97
+        },
+        {
+          "author": "BANCADA DE SAO PAULO",
+          "party": "Bancada",
+          "empenhado": 352189708.39,
+          "pago": 195423205.62
         },
         {
           "author": "BANCADA DO PIAUI",
           "party": "Bancada",
           "empenhado": 351870120.96,
-          "pago": 333192869.93
-        },
-        {
-          "author": "BANCADA DE SAO PAULO",
-          "party": "Bancada",
-          "empenhado": 344920680.69,
-          "pago": 191543403.19
+          "pago": 340835790.48
         },
         {
           "author": "BANCADA DO RIO DE JANEIRO",
           "party": "Bancada",
-          "empenhado": 337428467.88,
-          "pago": 344179571.06
+          "empenhado": 337453562.99,
+          "pago": 347387591.89
         },
         {
           "author": "BANCADA DE MINAS GERAIS",
           "party": "Bancada",
           "empenhado": 334476368.07,
-          "pago": 326914468.12
+          "pago": 327627385.92
         },
         {
           "author": "BANCADA DO MATO GROSSO",
           "party": "Bancada",
-          "empenhado": 320769365.72,
-          "pago": 430168176.48
+          "empenhado": 320797078.72,
+          "pago": 431543106.31
         }
       ],
       "top_authors_last_day": [
         {
-          "author": "COM. ASSUNTOS SOCIAIS",
+          "author": "COM. AGRICULTURA E REFORMA AGRARIA",
           "party": "Comissao",
-          "empenhado": 54860568.0
-        },
-        {
-          "author": "COM. DESENV REGIONAL E TURISMO",
-          "party": "Comissao",
-          "empenhado": 5314770.0
-        },
-        {
-          "author": "VANDER LOUBET",
-          "party": "PT",
-          "empenhado": 5117900.0
-        },
-        {
-          "author": "CHICO ALENCAR",
-          "party": "PSOL",
-          "empenhado": 2978447.5
-        },
-        {
-          "author": "COM. TURISMO",
-          "party": "Comissao",
-          "empenhado": 2288400.0
-        },
-        {
-          "author": "TEREZA CRISTINA",
-          "party": "PP",
-          "empenhado": 2230000.0
-        },
-        {
-          "author": "BANCADA DE ALAGOAS",
-          "party": "Bancada",
-          "empenhado": 2000001.04
-        },
-        {
-          "author": "GENERAL PAZUELLO",
-          "party": "PL",
-          "empenhado": 2000000.0
+          "empenhado": 12343716.67
         },
         {
           "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
           "party": "Comissao",
-          "empenhado": 1930415.0
+          "empenhado": 11997174.02
         },
         {
-          "author": "JAQUES WAGNER",
-          "party": "PT",
-          "empenhado": 1608289.07
-        },
-        {
-          "author": "BANCADA DE SERGIPE",
-          "party": "Bancada",
-          "empenhado": 1578020.0
-        },
-        {
-          "author": "COM. DA SAUDE",
+          "author": "COM. DESENV REGIONAL E TURISMO",
           "party": "Comissao",
-          "empenhado": 1494306.0
+          "empenhado": 9784968.67
         },
         {
-          "author": "NATALIA BONAVIDES",
-          "party": "PT",
-          "empenhado": 1386391.72
+          "author": "CARLOS FAVARO",
+          "party": "PSD",
+          "empenhado": 9553025.63
         },
         {
-          "author": "RENILCE NICODEMOS",
-          "party": "MDB",
-          "empenhado": 1201127.0
+          "author": "TEREZA CRISTINA",
+          "party": "PP",
+          "empenhado": 7261000.0
         },
         {
-          "author": "BANCADA DA PARAIBA",
+          "author": "BANCADA DO ACRE",
           "party": "Bancada",
-          "empenhado": 1046877.0
+          "empenhado": 6334343.61
         },
         {
-          "author": "SERGIO SOUZA",
-          "party": "MDB",
-          "empenhado": 1011848.0
-        },
-        {
-          "author": "CELIA XAKRIABA",
-          "party": "PSOL",
-          "empenhado": 965336.67
+          "author": "COM. TURISMO",
+          "party": "Comissao",
+          "empenhado": 6102851.0
         },
         {
           "author": "BANCADA DE TOCANTINS",
           "party": "Bancada",
-          "empenhado": 955000.0
+          "empenhado": 5538705.2
         },
         {
-          "author": "WELLINGTON FAGUNDES",
-          "party": "PL",
-          "empenhado": 896289.54
+          "author": "BANCADA DA BAHIA",
+          "party": "Bancada",
+          "empenhado": 4286655.55
         },
         {
-          "author": "ZUCCO",
+          "author": "FERNANDO COELHO FILHO",
+          "party": "UNIÃO",
+          "empenhado": 3903682.94
+        },
+        {
+          "author": "BANCADA DE RONDONIA",
+          "party": "Bancada",
+          "empenhado": 2145543.41
+        },
+        {
+          "author": "CARLOS VIANA",
+          "party": "PSD",
+          "empenhado": 1858161.0
+        },
+        {
+          "author": "LAERCIO OLIVEIRA",
+          "party": "PP",
+          "empenhado": 1742875.0
+        },
+        {
+          "author": "ZENAIDE MAIA",
+          "party": "PSD",
+          "empenhado": 1563601.2
+        },
+        {
+          "author": "BANCADA DO DISTRITO FEDERAL",
+          "party": "Bancada",
+          "empenhado": 1490800.0
+        },
+        {
+          "author": "REGINALDO LOPES",
+          "party": "PT",
+          "empenhado": 1428217.38
+        },
+        {
+          "author": "BANCADA DO ESPIRITO SANTO",
+          "party": "Bancada",
+          "empenhado": 1381951.99
+        },
+        {
+          "author": "RUY CARNEIRO",
+          "party": "PODE",
+          "empenhado": 1193931.77
+        },
+        {
+          "author": "TALIRIA PETRONE",
+          "party": "PSOL",
+          "empenhado": 1072455.69
+        },
+        {
+          "author": "ROBERTO MONTEIRO PAI",
           "party": "PL",
-          "empenhado": 751230.0
+          "empenhado": 1000000.0
         }
       ],
       "top_destinations_last_day": [
         {
           "destination": "Nacional",
-          "empenhado": 6614098.6
+          "empenhado": 35427105.26
         },
         {
-          "destination": "CAIEIRAS - SP",
-          "empenhado": 5500000.0
+          "destination": "MATO GROSSO (UF)",
+          "empenhado": 9616288.63
         },
         {
-          "destination": "BUÍQUE - PE",
-          "empenhado": 4998675.0
+          "destination": "MINAS GERAIS (UF)",
+          "empenhado": 6217205.72
         },
         {
-          "destination": "PARANAÍBA - MS",
-          "empenhado": 4800000.0
+          "destination": "ACRE (UF)",
+          "empenhado": 6125835.0
         },
         {
-          "destination": "ARRAIAS - TO",
-          "empenhado": 4775000.0
-        },
-        {
-          "destination": "MATÕES - MA",
-          "empenhado": 3564900.0
-        },
-        {
-          "destination": "RIO DE JANEIRO (UF)",
-          "empenhado": 3531673.13
-        },
-        {
-          "destination": "BRASNORTE - MT",
-          "empenhado": 3200000.0
-        },
-        {
-          "destination": "SERRA DO MEL - RN",
-          "empenhado": 2814900.0
-        },
-        {
-          "destination": "FORTALEZA - CE",
-          "empenhado": 2500100.0
-        },
-        {
-          "destination": "SÃO SEBASTIÃO - AL",
-          "empenhado": 2000000.0
-        },
-        {
-          "destination": "NHAMUNDÁ - AM",
-          "empenhado": 2000000.0
-        },
-        {
-          "destination": "CACIMBINHAS - AL",
-          "empenhado": 2000000.0
-        },
-        {
-          "destination": "PIRACURUCA - PI",
-          "empenhado": 2000000.0
-        },
-        {
-          "destination": "SANTA ISABEL DO RIO NEGRO - AM",
-          "empenhado": 2000000.0
+          "destination": "TOCANTINS (UF)",
+          "empenhado": 5538705.2
         },
         {
           "destination": "PERNAMBUCO (UF)",
-          "empenhado": 1908939.68
-        },
-        {
-          "destination": "ARAIOSES - MA",
-          "empenhado": 1900000.0
+          "empenhado": 5275319.35
         },
         {
           "destination": "BAHIA (UF)",
-          "empenhado": 1805232.98
+          "empenhado": 5197671.5
         },
         {
-          "destination": "SÃO PAULO (UF)",
-          "empenhado": 1801666.22
+          "destination": "SANTANA DO IPANEMA - AL",
+          "empenhado": 3961722.0
+        },
+        {
+          "destination": "RIO DE JANEIRO (UF)",
+          "empenhado": 2659521.42
+        },
+        {
+          "destination": "RIO GRANDE DO NORTE (UF)",
+          "empenhado": 2528786.93
+        },
+        {
+          "destination": "RONDÔNIA (UF)",
+          "empenhado": 2145543.41
         },
         {
           "destination": "SERGIPE (UF)",
-          "empenhado": 1480698.57
+          "empenhado": 1742875.0
+        },
+        {
+          "destination": "RIO GRANDE DO SUL (UF)",
+          "empenhado": 1565340.74
+        },
+        {
+          "destination": "DISTRITO FEDERAL (UF)",
+          "empenhado": 1510000.0
+        },
+        {
+          "destination": "PARANÁ (UF)",
+          "empenhado": 1425638.23
+        },
+        {
+          "destination": "SÃO PAULO (UF)",
+          "empenhado": 1385225.66
+        },
+        {
+          "destination": "ESPÍRITO SANTO (UF)",
+          "empenhado": 1381951.99
+        },
+        {
+          "destination": "SÃO BENTO - PB",
+          "empenhado": 999000.0
+        },
+        {
+          "destination": "JARDIM - MS",
+          "empenhado": 750000.0
+        },
+        {
+          "destination": "COLORADO DO OESTE - RO",
+          "empenhado": 716250.0
         }
       ],
       "totals": {
-        "total_empenhado_year": 45164899131.35,
-        "total_pago_year": 41610051352.07,
-        "total_empenhado_last_day": 117549551.24,
-        "total_pago_last_day": 127228881.36
+        "total_empenhado_year": 45618398469.07,
+        "total_pago_year": 43336578361.1,
+        "total_empenhado_last_day": 107058504.93,
+        "total_pago_last_day": 299750185.32
       }
     },
     "apoiamento": {
       "available": true,
       "year": 2026,
-      "rows_processed": 38180,
+      "rows_processed": 38737,
       "top_supporters": [
+        {
+          "supporter": "HUGO LEAL",
+          "group": "Parlamentar",
+          "empenhado": 280945225.36,
+          "pago": 149722746.01,
+          "authors_count": 7,
+          "share_empenhado": 0.011459441618262818,
+          "top_supported_authors": [
+            {
+              "author": "COM. DA SAUDE",
+              "empenhado": 137375837.0
+            },
+            {
+              "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
+              "empenhado": 123619487.77
+            },
+            {
+              "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
+              "empenhado": 8946800.0
+            }
+          ]
+        },
         {
           "supporter": "PEDRO LUCAS FERNANDES",
           "group": "Parlamentar",
           "empenhado": 271123066.29,
-          "pago": 198269630.12,
+          "pago": 213233639.12,
           "authors_count": 7,
-          "share_empenhado": 0.01115186605101053,
+          "share_empenhado": 0.01105880673192963,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3874,9 +3938,9 @@
           "supporter": "DOUTOR LUIZINHO",
           "group": "Parlamentar",
           "empenhado": 255553817.13,
-          "pago": 210967095.13,
+          "pago": 228520647.13,
           "authors_count": 4,
-          "share_empenhado": 0.010511469851885911,
+          "share_empenhado": 0.01042375446663276,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3895,10 +3959,10 @@
         {
           "supporter": "AUGUSTO COUTINHO",
           "group": "Parlamentar",
-          "empenhado": 242751497.67,
-          "pago": 174577628.27,
-          "authors_count": 7,
-          "share_empenhado": 0.009984883332657572,
+          "empenhado": 242754367.85,
+          "pago": 179866290.27,
+          "authors_count": 6,
+          "share_empenhado": 0.009901679241534598,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3915,34 +3979,12 @@
           ]
         },
         {
-          "supporter": "HUGO MOTTA",
-          "group": "Parlamentar",
-          "empenhado": 227979653.21,
-          "pago": 112105721.45,
-          "authors_count": 6,
-          "share_empenhado": 0.009377286078029009,
-          "top_supported_authors": [
-            {
-              "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-              "empenhado": 111685574.21
-            },
-            {
-              "author": "COM. DA SAUDE",
-              "empenhado": 105734379.0
-            },
-            {
-              "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
-              "empenhado": 8946800.0
-            }
-          ]
-        },
-        {
-          "supporter": "SÓSTENES CAVALCANTE",
+          "supporter": "SOSTENES CAVALCANTE",
           "group": "Parlamentar",
           "empenhado": 222228357.01,
-          "pago": 165842651.52,
+          "pago": 168274364.52,
           "authors_count": 5,
-          "share_empenhado": 0.009140723082044437,
+          "share_empenhado": 0.00906444620945368,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -3961,10 +4003,10 @@
         {
           "supporter": "MARCELO CASTRO",
           "group": "Parlamentar",
-          "empenhado": 196520593.09,
-          "pago": 114409920.26,
+          "empenhado": 196739353.1,
+          "pago": 119210787.52,
           "authors_count": 6,
-          "share_empenhado": 0.008083308293882551,
+          "share_empenhado": 0.008024778239157914,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -3972,7 +4014,7 @@
             },
             {
               "author": "COM. DESENV REGIONAL E TURISMO",
-              "empenhado": 51856888.77
+              "empenhado": 52075648.78
             },
             {
               "author": "COM. AGRICULTURA E REFORMA AGRARIA",
@@ -3981,12 +4023,12 @@
           ]
         },
         {
-          "supporter": "ISNALDO BULHÕES JR.",
+          "supporter": "ISNALDO BULH?ES JR.",
           "group": "Parlamentar",
           "empenhado": 186157740.52,
-          "pago": 156440449.21,
+          "pago": 159927046.21,
           "authors_count": 7,
-          "share_empenhado": 0.0076570622154931945,
+          "share_empenhado": 0.007593166093294944,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4006,9 +4048,9 @@
           "supporter": "EDUARDO BRAGA",
           "group": "Parlamentar",
           "empenhado": 167431627.98,
-          "pago": 98718846.07,
+          "pago": 98905866.9,
           "authors_count": 6,
-          "share_empenhado": 0.00688681753819651,
+          "share_empenhado": 0.006829348900409124,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4030,7 +4072,7 @@
           "empenhado": 158142440.99,
           "pago": 87918788.24,
           "authors_count": 6,
-          "share_empenhado": 0.006504733599515818,
+          "share_empenhado": 0.006450453349304352,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4047,12 +4089,34 @@
           ]
         },
         {
+          "supporter": "PEDRO UCZAI",
+          "group": "Parlamentar",
+          "empenhado": 145982819.87,
+          "pago": 75463032.42,
+          "authors_count": 9,
+          "share_empenhado": 0.005954475999462284,
+          "top_supported_authors": [
+            {
+              "author": "COM. DA SAUDE",
+              "empenhado": 64578703.0
+            },
+            {
+              "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
+              "empenhado": 46408350.0
+            },
+            {
+              "author": "COM. DESENV. URBANO",
+              "empenhado": 14049873.0
+            }
+          ]
+        },
+        {
           "supporter": "MAX LEMOS",
           "group": "Parlamentar",
           "empenhado": 144045763.61,
-          "pago": 119885927.61,
+          "pago": 120375927.61,
           "authors_count": 6,
-          "share_empenhado": 0.005924907397130217,
+          "share_empenhado": 0.005875465640434765,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4069,34 +4133,12 @@
           ]
         },
         {
-          "supporter": "PEDRO UCZAI",
-          "group": "Parlamentar",
-          "empenhado": 140279270.2,
-          "pago": 73942676.58,
-          "authors_count": 8,
-          "share_empenhado": 0.00576998354441233,
-          "top_supported_authors": [
-            {
-              "author": "COM. DA SAUDE",
-              "empenhado": 64578703.0
-            },
-            {
-              "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-              "empenhado": 46244550.0
-            },
-            {
-              "author": "COM. DESENV. URBANO",
-              "empenhado": 14049873.0
-            }
-          ]
-        },
-        {
           "supporter": "NEWTON CARDOSO JR",
           "group": "Parlamentar",
           "empenhado": 138210668.21,
           "pago": 105965102.49,
           "authors_count": 5,
-          "share_empenhado": 0.0056848975625333155,
+          "share_empenhado": 0.005637458623274707,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4116,9 +4158,9 @@
           "supporter": "MARCOS PEREIRA",
           "group": "Parlamentar",
           "empenhado": 132771170.43,
-          "pago": 81231846.13,
+          "pago": 89621686.13,
           "authors_count": 7,
-          "share_empenhado": 0.005461159496062626,
+          "share_empenhado": 0.005415587590717715,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4140,7 +4182,7 @@
           "empenhado": 132518820.52,
           "pago": 114696712.52,
           "authors_count": 4,
-          "share_empenhado": 0.005450779809698005,
+          "share_empenhado": 0.0054052945200406335,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4157,12 +4199,34 @@
           ]
         },
         {
-          "supporter": "PLÍNIO VALÉRIO",
+          "supporter": "CID GOMES",
           "group": "Parlamentar",
-          "empenhado": 122495477.18,
-          "pago": 62381674.64,
+          "empenhado": 125065414.43,
+          "pago": 73712768.01,
+          "authors_count": 6,
+          "share_empenhado": 0.005101278419264713,
+          "top_supported_authors": [
+            {
+              "author": "COM. ASSUNTOS SOCIAIS",
+              "empenhado": 54843497.0
+            },
+            {
+              "author": "COM. AGRICULTURA E REFORMA AGRARIA",
+              "empenhado": 36393140.76
+            },
+            {
+              "author": "COM. DESENV REGIONAL E TURISMO",
+              "empenhado": 29544004.67
+            }
+          ]
+        },
+        {
+          "supporter": "PLINIO VALERIO",
+          "group": "Parlamentar",
+          "empenhado": 122714237.19,
+          "pago": 62566542.9,
           "authors_count": 5,
-          "share_empenhado": 0.005038498465139121,
+          "share_empenhado": 0.005005376528490653,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4170,7 +4234,7 @@
             },
             {
               "author": "COM. DESENV REGIONAL E TURISMO",
-              "empenhado": 43990932.63
+              "empenhado": 44209692.64
             },
             {
               "author": "COM. AGRICULTURA E REFORMA AGRARIA",
@@ -4179,12 +4243,34 @@
           ]
         },
         {
+          "supporter": "MARA GABRILLI",
+          "group": "Parlamentar",
+          "empenhado": 122352645.28,
+          "pago": 58667686.96,
+          "authors_count": 6,
+          "share_empenhado": 0.004990627598776786,
+          "top_supported_authors": [
+            {
+              "author": "COM. ASSUNTOS SOCIAIS",
+              "empenhado": 43542903.0
+            },
+            {
+              "author": "COM. DESENV REGIONAL E TURISMO",
+              "empenhado": 42576703.9
+            },
+            {
+              "author": "COM. AGRICULTURA E REFORMA AGRARIA",
+              "empenhado": 31186064.38
+            }
+          ]
+        },
+        {
           "supporter": "JUSSARA LIMA",
           "group": "Parlamentar",
           "empenhado": 122211889.15,
-          "pago": 69946440.29,
+          "pago": 70426440.29,
           "authors_count": 6,
-          "share_empenhado": 0.005026833888725519,
+          "share_empenhado": 0.004984886313613172,
           "top_supported_authors": [
             {
               "author": "COM. ASSUNTOS SOCIAIS",
@@ -4204,9 +4290,9 @@
           "supporter": "RODRIGO GAMBALE",
           "group": "Parlamentar",
           "empenhado": 121580486.24,
-          "pago": 95143342.17,
+          "pago": 95523049.17,
           "authors_count": 6,
-          "share_empenhado": 0.00500086294950264,
+          "share_empenhado": 0.004959132094884327,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4228,7 +4314,7 @@
           "empenhado": 120483469.52,
           "pago": 120483469.52,
           "authors_count": 2,
-          "share_empenhado": 0.004955740327939805,
+          "share_empenhado": 0.0049143860094472466,
           "top_supported_authors": [
             {
               "author": "COM. DA SAUDE",
@@ -4237,50 +4323,6 @@
             {
               "author": "COM. ESPORTE",
               "empenhado": 4330772.52
-            }
-          ]
-        },
-        {
-          "supporter": "CID GOMES",
-          "group": "Parlamentar",
-          "empenhado": 119361864.76,
-          "pago": 73705545.48,
-          "authors_count": 5,
-          "share_empenhado": 0.00490960634820561,
-          "top_supported_authors": [
-            {
-              "author": "COM. ASSUNTOS SOCIAIS",
-              "empenhado": 54843497.0
-            },
-            {
-              "author": "COM. AGRICULTURA E REFORMA AGRARIA",
-              "empenhado": 36393140.76
-            },
-            {
-              "author": "COM. DESENV REGIONAL E TURISMO",
-              "empenhado": 24004255.0
-            }
-          ]
-        },
-        {
-          "supporter": "JUNINHO DO PNEU",
-          "group": "Parlamentar",
-          "empenhado": 118774214.52,
-          "pago": 96699261.52,
-          "authors_count": 5,
-          "share_empenhado": 0.004885435048983453,
-          "top_supported_authors": [
-            {
-              "author": "COM. DA SAUDE",
-              "empenhado": 92666863.0
-            },
-            {
-              "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-              "empenhado": 17136881.0
-            },
-            {
-              "author": "COM. ESPORTE",
-              "empenhado": 4918772.52
             }
           ]
         }
@@ -4292,11 +4334,11 @@
         },
         {
           "author": "COM. DE INTEGRACAO NACIONAL E DES. REGIONAL",
-          "empenhado": 3855142223.82
+          "empenhado": 3873493669.07
         },
         {
           "author": "COM. DESENV REGIONAL E TURISMO",
-          "empenhado": 2476088535.25
+          "empenhado": 2634221642.42
         },
         {
           "author": "COM. ASSUNTOS SOCIAIS",
@@ -4304,11 +4346,11 @@
         },
         {
           "author": "COM. AGRICULTURA E REFORMA AGRARIA",
-          "empenhado": 2113578403.61
+          "empenhado": 2113604953.61
         },
         {
           "author": "COM. DESENV. URBANO",
-          "empenhado": 1458076396.54
+          "empenhado": 1459799916.54
         },
         {
           "author": "COM. ESPORTE",
@@ -4316,7 +4358,7 @@
         },
         {
           "author": "COM. TURISMO",
-          "empenhado": 350361095.22
+          "empenhado": 378470345.22
         },
         {
           "author": "COM. DE PREVI., ASSIS. SOCI, INFAN., ADOL. E FAMIL",
@@ -4328,26 +4370,26 @@
         },
         {
           "author": "COM. CULTURA",
-          "empenhado": 82787722.28
+          "empenhado": 81027312.76
         }
       ],
       "top_supporter_groups": [
         {
           "group": "Parlamentar",
-          "empenhado": 24311901259.38
+          "empenhado": 24516484722.28
         }
       ],
       "totals": {
-        "total_empenhado": 24311901259.38,
-        "total_pago": 13698051422.78,
-        "top1_share": 0.01115186605101053,
-        "top5_share": 0.050166228395627455
+        "total_empenhado": 24516484722.28,
+        "total_pago": 14055298137.36,
+        "top1_share": 0.01145944161826282,
+        "top5_share": 0.0519081282678135
       },
       "source": {
         "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/apoiamento-emendas-parlamentares-documentos/2026",
         "download_url": "https://dadosabertos-download.cgu.gov.br/PortalDaTransparencia/saida/emendas-parlamentares-apoiamento/2026_ApoiamentoEmendasParlamentares.zip",
-        "last_modified": "Mon, 14 Dec 2026 18:13:13 GMT",
-        "etag": "\"5a6f44412fb5a90679183b916169942b\""
+        "last_modified": "Thu, 17 Dec 2026 11:08:45 GMT",
+        "etag": "\"1bf2d4e937b9f1b6f4936aeab28fe653\""
       }
     },
     "party_lookup": {
@@ -6857,6 +6899,17 @@
       "previous_snapshot_date": "2026-12-15",
       "interval_days": 1,
       "source_changed": false
+    },
+    {
+      "date": "2026-12-17",
+      "delta_positivo": 408439537.97,
+      "delta_liquido": 404936109.32,
+      "total_empenhado_atual": 346402050672.74,
+      "autores_com_aumento": 236,
+      "destinos_com_aumento": 43,
+      "previous_snapshot_date": "2026-12-16",
+      "interval_days": 1,
+      "source_changed": true
     }
   ],
   "siop_daily_history": [
@@ -9489,7 +9542,16 @@
       "empenhado": 43929745253.0,
       "liquidado": 32673020246.0,
       "pago": 31994376256.0
+    },
+    {
+      "date": "2026-12-17",
+      "last_update": "",
+      "base_siafi_date": "16/12/2026",
+      "dotacao_inicial_emenda": 49644939278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 44008693812.0,
+      "liquidado": 32931218326.0,
+      "pago": 32252842582.0
     }
-  ],
-  "updated_at": "2026-12-16T21:39:39.910995+00:00"
+  ]
 }
