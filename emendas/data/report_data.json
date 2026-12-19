@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T18:05:20.665223+00:00",
-  "snapshot_date": "2026-12-18",
+  "generated_at": "2026-12-19T17:32:39.640064+00:00",
+  "snapshot_date": "2026-12-19",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -13,12 +13,12 @@
   "metrics": {
     "total_empenhado_atual": 346481016924.39,
     "total_empenhado_snapshot_anterior": 346402050672.74,
-    "delta_liquido_desde_snapshot_anterior": 78966251.65,
-    "delta_positivo_desde_snapshot_anterior": 83545765.38,
-    "delta_negativo_desde_snapshot_anterior": -4579513.73,
-    "autores_com_aumento": 93,
-    "destinos_com_aumento": 32,
-    "pares_autor_destino_com_aumento": 100,
+    "delta_liquido_desde_snapshot_anterior": 0.0,
+    "delta_positivo_desde_snapshot_anterior": 0.0,
+    "delta_negativo_desde_snapshot_anterior": 0.0,
+    "autores_com_aumento": 0,
+    "destinos_com_aumento": 0,
+    "pares_autor_destino_com_aumento": 0,
     "total_autores_mapeados": 1614,
     "total_destinos_mapeados": 5459,
     "total_linhas_csv": 95239,
@@ -27,8 +27,8 @@
     "current_year_total_empenhado": 45701956588.44,
     "current_year_total_liquidado": 32929623305.2,
     "current_year_total_pago": 43680682446.43,
-    "current_year_total_empenhado_por_ano_emenda": 44008088340.16,
-    "current_year_total_pago_por_ano_emenda": 32252504480.54,
+    "current_year_total_empenhado_por_ano_emenda": 45701956588.44,
+    "current_year_total_pago_por_ano_emenda": 43680682446.43,
     "_pago_e_empenhado_source": "por_data_documento"
   },
   "top_authors_today": [
@@ -1021,7 +1021,7 @@
     "total_liquidado": 32929623305.2,
     "total_pago": 43680682446.43
   },
-  "run_date": "2026-12-18",
+  "run_date": "2026-12-19",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -3749,12 +3749,12 @@
         },
         {
           "author": "TEREZA CRISTINA",
-          "party": "Nao identificado",
+          "party": "PP",
           "empenhado": 2552308.77
         },
         {
           "author": "DANIELLA RIBEIRO",
-          "party": "Nao identificado",
+          "party": "PP",
           "empenhado": 2199000.0
         },
         {
@@ -3794,12 +3794,12 @@
         },
         {
           "author": "DAMARES ALVES",
-          "party": "Nao identificado",
+          "party": "REPUBLICANOS",
           "empenhado": 1337362.95
         },
         {
           "author": "EDUARDO GIRAO",
-          "party": "Nao identificado",
+          "party": "NOVO",
           "empenhado": 1250000.0
         }
       ],
@@ -4401,7 +4401,7 @@
     },
     "party_lookup": {
       "camara_mapeados": 513,
-      "senado_mapeados": 0
+      "senado_mapeados": 81
     }
   },
   "daily_history": [
@@ -6928,6 +6928,17 @@
       "previous_snapshot_date": "2026-12-17",
       "interval_days": 1,
       "source_changed": true
+    },
+    {
+      "date": "2026-12-19",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 346481016924.39,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-18",
+      "interval_days": 1,
+      "source_changed": false
     }
   ],
   "siop_daily_history": [
@@ -9580,6 +9591,17 @@
       "empenhado": 44160009032.0,
       "liquidado": 33347465264.0,
       "pago": 32659023147.0
+    },
+    {
+      "date": "2026-12-19",
+      "last_update": "",
+      "base_siafi_date": "17/12/2026",
+      "dotacao_inicial_emenda": 49644939278.0,
+      "dotacao_atual_emenda": 49901486762.0,
+      "empenhado": 44160009032.0,
+      "liquidado": 33347465264.0,
+      "pago": 32659023147.0
     }
-  ]
+  ],
+  "updated_at": "2026-12-19T17:32:39.640064+00:00"
 }
