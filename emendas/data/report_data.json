@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T17:41:49.971719+00:00",
-  "snapshot_date": "2026-12-20",
+  "generated_at": "2026-12-21T21:38:08.167319+00:00",
+  "snapshot_date": "2026-12-21",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 32929623305.2,
     "total_pago": 43680682446.43
   },
-  "run_date": "2026-12-20",
+  "run_date": "2026-12-21",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "17/12/2026",
+      "base_siafi_date": "20/12/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1061,11 +1061,11 @@
         ]
       },
       "totals": {
-        "dotacao_inicial_emenda": 49644939278.0,
-        "dotacao_atual_emenda": 49901486762.0,
-        "empenhado": 44160009032.0,
-        "liquidado": 33347465264.0,
-        "pago": 32659023147.0
+        "dotacao_inicial_emenda": 49689024395.0,
+        "dotacao_atual_emenda": 49836833087.0,
+        "empenhado": 44270017350.0,
+        "liquidado": 33430432925.0,
+        "pago": 32811686681.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 25381677640.0,
-            "liquidado": 22011464325.0,
-            "pago": 21716137454.0
+            "empenhado": 25429394009.0,
+            "liquidado": 22053279756.0,
+            "pago": 21803530701.0
           },
           "error": ""
         },
@@ -1084,11 +1084,11 @@
           "rp": "7 - Emendas de Bancada Estadual",
           "available": true,
           "totals": {
-            "dotacao_inicial_emenda": 11098961619.0,
-            "dotacao_atual_emenda": 11225311619.0,
-            "empenhado": 7931801228.0,
-            "liquidado": 5381117593.0,
-            "pago": 5126930879.0
+            "dotacao_inicial_emenda": 11096182586.0,
+            "dotacao_atual_emenda": 11183742551.0,
+            "empenhado": 7972988130.0,
+            "liquidado": 5385188343.0,
+            "pago": 5129990659.0
           },
           "error": ""
         },
@@ -1096,11 +1096,11 @@
           "rp": "8 - Emendas de Comissão",
           "available": true,
           "totals": {
-            "dotacao_inicial_emenda": 11985052517.0,
-            "dotacao_atual_emenda": 12115250001.0,
-            "empenhado": 10846530164.0,
-            "liquidado": 5954883346.0,
-            "pago": 5815954814.0
+            "dotacao_inicial_emenda": 12031916667.0,
+            "dotacao_atual_emenda": 12092165394.0,
+            "empenhado": 10867635211.0,
+            "liquidado": 5991964826.0,
+            "pago": 5878165321.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "17/12/2026",
+      "base_siafi_date": "20/12/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -4401,7 +4401,7 @@
     },
     "party_lookup": {
       "camara_mapeados": 513,
-      "senado_mapeados": 81
+      "senado_mapeados": 82
     }
   },
   "daily_history": [
@@ -6948,6 +6948,17 @@
       "autores_com_aumento": 0,
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-12-19",
+      "interval_days": 1,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-21",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 346481016924.39,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-20",
       "interval_days": 1,
       "source_changed": false
     }
@@ -9622,7 +9633,17 @@
       "empenhado": 44160009032.0,
       "liquidado": 33347465264.0,
       "pago": 32659023147.0
+    },
+    {
+      "date": "2026-12-21",
+      "last_update": "",
+      "base_siafi_date": "20/12/2026",
+      "dotacao_inicial_emenda": 49689024395.0,
+      "dotacao_atual_emenda": 49836833087.0,
+      "empenhado": 44270017350.0,
+      "liquidado": 33430432925.0,
+      "pago": 32811686681.0
     }
   ],
-  "updated_at": "2026-12-20T17:41:49.971719+00:00"
+  "updated_at": "2026-12-21T21:38:08.167319+00:00"
 }
