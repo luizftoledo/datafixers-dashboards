@@ -1,132 +1,114 @@
 #!/usr/bin/env python3
-"""
-Processa PDFs de relatórios TE: download → OCR → Llama → JSON.
-Roda em LOTES com checkpoint a cada 10. Cache via OUT_FILE.
-"""
-import json, urllib.request, subprocess, os, time, hashlib, shutil
+"""Extração incremental e gratuita (pdftotext/Tesseract). Sem chamadas a IA/D1."""
+import datetime
+import json
+import os
+import subprocess
+import tempfile
+import urllib.request
+from collections import Counter
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-RELS_FILE = ROOT / "relatorios-trabalho-escravo" / "data" / "relatorios.json"
-OUT_FILE = ROOT / "relatorios-trabalho-escravo" / "data" / "relatorios_ocr.json"
-WORKER = "https://ibama-worker.datafixers.org/api/te/resumir"
-UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15"
-TMPDIR = "/tmp/te_ocr"
+ROOT=Path(__file__).resolve().parents[1]
+RELS_FILE=ROOT/'relatorios-trabalho-escravo/data/relatorios.json'
+OUT_FILE=ROOT/'relatorios-trabalho-escravo/data/relatorios_ocr.json'
+UA='Mozilla/5.0 (compatible; DataFixers public report index)'
 
-def reset_tmp():
-    shutil.rmtree(TMPDIR, ignore_errors=True)
-    os.makedirs(TMPDIR)
+def now():
+    return datetime.datetime.now(datetime.timezone.utc)
 
 def download(url):
-    try:
-        req = urllib.request.Request(url, headers={'User-Agent': UA})
-        with urllib.request.urlopen(req, timeout=90) as r:
-            return r.read()
-    except Exception:
-        return None
+    req=urllib.request.Request(url,headers={'User-Agent':UA})
+    with urllib.request.urlopen(req,timeout=90) as r:
+        data=r.read(50*1024*1024+1)
+    if len(data)>50*1024*1024:
+        raise ValueError('PDF muito grande')
+    if not data.startswith(b'%PDF-'):
+        raise ValueError('Resposta não é PDF')
+    return data
 
-def ocr_pdf(pdf_bytes, max_pages=3):
-    reset_tmp()
-    pdf_path = f"{TMPDIR}/in.pdf"
-    with open(pdf_path,'wb') as f: f.write(pdf_bytes)
-    subprocess.run(['pdftoppm','-png','-r','180','-f','1','-l',str(max_pages), pdf_path, f"{TMPDIR}/p"], capture_output=True, timeout=120)
-    pages = sorted([f for f in os.listdir(TMPDIR) if f.startswith('p-') and f.endswith('.png')])
-    if not pages: return ""
-    texts = []
-    for p in pages:
-        try:
-            # Lê bytes e regrava sem xattr de quarantine
-            src = f"{TMPDIR}/{p}"
-            clean = f"{TMPDIR}/clean_{p}"
-            with open(src,'rb') as f: data = f.read()
-            with open(clean,'wb') as f: f.write(data)
-            base = f"{TMPDIR}/out_{p[:-4]}"
-            subprocess.run(['tesseract', p, p[:-4]+'_out', '-l', 'por', '--psm', '6'], capture_output=True, timeout=120, cwd=TMPDIR)
-            txt_path = Path(f"{TMPDIR}/{p[:-4]}_out.txt")
-            if txt_path.exists():
-                texts.append(txt_path.read_text(errors='replace'))
-        except Exception:
-            pass
-    return "\n\n".join(texts)
+def extract_pdf(pdf,max_pages=3):
+    with tempfile.TemporaryDirectory(prefix='te-ocr-') as folder:
+        p=Path(folder)
+        document=p/'in.pdf'
+        document.write_bytes(pdf)
+        result=subprocess.run(['pdftotext','-f','1','-l',str(max_pages),'-layout',str(document),'-'],capture_output=True,timeout=90)
+        text=result.stdout.decode('utf-8',errors='replace').strip()
+        if len(text)>=100:
+            return text,'pdftotext'
+        subprocess.run(['pdftoppm','-png','-r','160','-f','1','-l',str(max_pages),str(document),str(p/'p')],capture_output=True,check=True,timeout=120)
+        pages=[]
+        for page in sorted(p.glob('p-*.png')):
+            result=subprocess.run(['tesseract',str(page),'stdout','-l','por','--psm','6'],capture_output=True,check=True,timeout=90)
+            pages.append(result.stdout.decode('utf-8',errors='replace'))
+        text='\n\n'.join(pages).strip()
+        if len(text)<100:
+            raise ValueError('OCR retornou menos de 100 caracteres')
+        return text,'tesseract'
 
-def call_worker(url, titulo, ano, text):
-    body = json.dumps({'url': url, 'titulo': titulo, 'ano': ano, 'text': text[:8000]}).encode()
-    req = urllib.request.Request(WORKER, data=body, method='POST', headers={
-        'Content-Type': 'application/json',
-        'User-Agent': UA,
-    })
-    try:
-        with urllib.request.urlopen(req, timeout=180) as r:
-            return json.loads(r.read())
-    except Exception as e:
-        return {'erro': str(e)}
+def eligible(row):
+    if row.get('text_ocr') or row.get('dados'):
+        return False
+    if row.get('tentativas',0)>=3:
+        return False
+    last=row.get('ultima_tentativa')
+    if last:
+        return (now()-datetime.datetime.fromisoformat(last)).total_seconds()>=7*86400
+    return True
+
+def persist(rows,source):
+    c=Counter(r.get('status_processamento') for r in rows)
+    out={'processed_at':now().isoformat(),'extracted_at':source.get('extracted_at'),
+         'total':len(rows),'contagem_processamento':dict(c),'relatorios':rows}
+    tmp=OUT_FILE.with_suffix('.tmp')
+    tmp.write_text(json.dumps(out,ensure_ascii=False,indent=2))
+    tmp.replace(OUT_FILE)
+
+def reconcile(source,old):
+    cache={r['url']:r for r in old}
+    rows=[]
+    for r in source['relatorios']:
+        cached=cache.pop(r['url'],{})
+        extras={k:v for k,v in cached.items() if k not in r}
+        row={**extras,**r}
+        if row.get('dados'):
+            row['status_processamento']='resumo_disponivel'
+        elif row.get('text_ocr'):
+            row['status_processamento']='texto_disponivel'
+        elif row.get('erro'):
+            row['status_processamento']='falha'
+        else:
+            row['status_processamento']='pendente'
+        rows.append(row)
+    # Preserva resumos e registros históricos mesmo quando uma URL sai do índice.
+    for r in cache.values():
+        rows.append({**r,'fora_listagem_atual':True})
+    return rows
 
 def main():
-    data = json.loads(RELS_FILE.read_text())
-    rels = data['relatorios']
-    cache = {}
-    if OUT_FILE.exists():
+    source=json.loads(RELS_FILE.read_text())
+    old=json.loads(OUT_FILE.read_text()).get('relatorios',[]) if OUT_FILE.exists() else []
+    rows=reconcile(source,old)
+    limit=int(os.environ.get('LIMIT','30'))
+    if limit<0 or limit>100:
+        raise ValueError('LIMIT deve ser entre 0 e 100 (0 apenas reconcilia o inventário)')
+    # Repara falhas antigas em primeiro lugar, depois novos relatórios por ano.
+    pending=sorted([r for r in rows if eligible(r)],key=lambda r:(0 if r.get('erro') else 1,-(r.get('ano') or 0),r.get('op_num') or 0))[:limit]
+    persist(rows,source)
+    for i,row in enumerate(pending,1):
+        row['tentativas']=row.get('tentativas',0)+1
+        row['ultima_tentativa']=now().isoformat()
         try:
-            prev = json.loads(OUT_FILE.read_text())
-            for r in prev.get('relatorios', []):
-                cache[r['url']] = r
-        except: pass
+            text,method=extract_pdf(download(row['url']))
+            row.update(text_ocr=text[:15000],metodo_extracao=method,paginas_maximas=3,status_processamento='texto_disponivel')
+            row.pop('erro',None)
+        except Exception as e:
+            row.update(status_processamento='falha',erro=type(e).__name__+': '+str(e)[:100])
+        print(f'{i}/{len(pending)}: {row["status_processamento"]}: {row["titulo"][:80]}',flush=True)
+        if i%5==0:
+            persist(rows,source)
+    persist(rows,source)
+    print(dict(Counter(r.get('status_processamento') for r in rows)),flush=True)
 
-    LIMIT = int(os.environ.get('LIMIT', '5'))
-    todos = rels[:LIMIT] if LIMIT > 0 else rels
-
-    results = []
-    ok = falha = pulado = 0
-    start = time.time()
-
-    for i, r in enumerate(todos, 1):
-        url = r['url']
-        titulo = r['titulo']
-        ano = r.get('ano')
-
-        if url in cache and cache[url].get('dados'):
-            results.append(cache[url])
-            pulado += 1
-            continue
-
-        elapsed = time.time() - start
-        print(f"[{i}/{len(todos)}] ({elapsed/60:.1f}m) {ano} · {titulo[:55]}", flush=True)
-
-        pdf = download(url)
-        if not pdf:
-            falha += 1
-            print(f"   ❌ download falhou")
-            results.append({**r, 'erro': 'download_falhou'})
-            continue
-
-        text = ocr_pdf(pdf, max_pages=3)
-        if len(text) < 100:
-            falha += 1
-            print(f"   ❌ OCR retornou só {len(text)} chars")
-            results.append({**r, 'erro': 'ocr_vazio', 'text_chars': len(text)})
-            continue
-
-        resp = call_worker(url, titulo, ano, text)
-        if resp.get('erro'):
-            falha += 1
-            print(f"   ❌ worker: {resp['erro'][:60]}")
-            results.append({**r, 'erro': 'worker:' + str(resp.get('erro', ''))[:50]})
-            continue
-
-        dados = resp.get('dados') or {}
-        ok += 1
-        emp = (dados.get('empresa') or '?')[:35]
-        trab = dados.get('trabalhadores_resgatados', 0)
-        print(f"   ✅ {emp} | {trab} trab.")
-        results.append({**r, 'dados': dados, 'resumo': dados.get('resumo',''), 'text_ocr': text[:15000]})
-
-        if i % 10 == 0:
-            OUT_FILE.write_text(json.dumps({'processed_at': time.strftime('%Y-%m-%dT%H:%M:%SZ'), 'total': len(results), 'relatorios': results}, ensure_ascii=False, indent=2))
-            print(f"   💾 checkpoint {len(results)}")
-        time.sleep(0.3)
-
-    OUT_FILE.write_text(json.dumps({'processed_at': time.strftime('%Y-%m-%dT%H:%M:%SZ'), 'total': len(results), 'relatorios': results}, ensure_ascii=False, indent=2))
-    print(f"\n✅ {ok} ok | 📋 {pulado} cache | ❌ {falha} falhas | tempo: {(time.time()-start)/60:.1f}m")
-
-if __name__ == '__main__':
+if __name__=='__main__':
     main()

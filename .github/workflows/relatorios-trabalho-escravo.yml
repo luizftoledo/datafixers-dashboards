@@ -2,8 +2,7 @@ name: Relatórios Trabalho Escravo (MTE)
 
 on:
   schedule:
-    # Toda primeira segunda-feira do mês (cron faz dia 1-7 que cair em segunda)
-    # Simplificado: dia 1 do mês às 14h UTC
+    # Dia 1 do mês às 14h UTC
     - cron: "0 14 1 * *"
   workflow_dispatch: {}
 
@@ -28,10 +27,10 @@ jobs:
       - name: Scrape lista de relatórios
         run: python scripts/scrape_relatorios_te.py
 
-      - name: Processa OCR + IA dos PDFs novos
+      - name: Extrai texto localmente (lote limitado, sem IA/D1)
         run: |
-          # Cache automático via relatorios_ocr.json (só processa PDFs ainda não vistos)
-          LIMIT=0 python scripts/processa_te_pdfs.py
+          # Preserva resumos anteriores, até 30 documentos por execução
+          LIMIT=30 python scripts/processa_te_pdfs.py
         timeout-minutes: 120
 
       - name: Commit + push se mudou
@@ -43,7 +42,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add relatorios-trabalho-escravo/data
-          git commit -m "data(relatorios-te): atualiza snapshot + resumos IA"
+          git commit -m "data(relatorios-te): atualiza inventário e texto local"
           for attempt in 1 2 3; do
             git pull --rebase origin main || true
             if git push origin HEAD:main; then exit 0; fi
@@ -68,7 +67,7 @@ jobs:
           d = json.loads(f.read_text())
           total = len(d['relatorios'])
           # Manda resumo + 3 mais novos
-          lines = [f"<b>🚨 Relatórios Trabalho Escravo · snapshot mensal</b>", "", f"Total: {total} relatórios no banco"]
+          lines = [f"<b>🚨 Relatórios Trabalho Escravo · snapshot mensal</b>", "", f"Total: {total} relatórios no inventário", f"Texto pesquisável: {sum(bool(r.get('text_ocr')) for r in d['relatorios'])}", f"Falhas de extração: {sum(bool(r.get('erro')) for r in d['relatorios'])}"]
           recentes = sorted([r for r in d['relatorios'] if r.get('ano')], key=lambda r:(-r['ano'], -(r.get('op_num') or 0)))[:5]
           if recentes:
               lines.append("")

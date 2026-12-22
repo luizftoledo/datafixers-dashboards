@@ -49,7 +49,7 @@
 <main class="df-container df-content">
 
 <div class="ai-warn">
-  ⚠️ <strong>Resumos, número de resgatados e punições foram extraídos por IA</strong> a partir do OCR de PDFs oficiais do MTE/SIT. Podem conter erros de leitura ou interpretação — <strong>sempre confira no PDF original</strong> antes de usar como fonte. Sem avaliação editorial humana; nenhum trecho é opinião do Data Fixers.
+  ⚠️ <strong>Resumos antigos, números de resgatados e punições foram extraídos por IA</strong> a partir do OCR de PDFs oficiais do MTE/SIT. Podem conter erros de leitura ou interpretação — <strong>sempre confira no PDF original</strong> antes de usar como fonte. Sem avaliação editorial humana; nenhum trecho é opinião do Data Fixers.
 </div>
 
 <div class="meta" id="meta">Carregando…</div>
@@ -63,15 +63,17 @@
 
 <p role="status" id="count"></p>
 <div id="anos"><div class="loading">Carregando relatórios…</div></div>
+<button id="more" hidden style="padding:11px 18px;margin:16px 0;border:1px solid #ddd;background:white;border-radius:6px;cursor:pointer">Mostrar mais relatórios</button>
 
 <div class="footer">
-<p>A data acima indica o processamento desta cópia, não a última fiscalização.</p>
+<p>O inventário reúne os PDFs localizados nos índices do MTE. A busca no texto é parcial e aumenta por lotes gratuitos. As datas acima não indicam a última fiscalização.</p>
 <p><a href="https://dashboards.datafixers.org">← Voltar pra dashboards</a></p>
 </div>
 
 </main>
 <script>
 let DATA = null;
+let visibleLimit = 100;
 const ocrBtn = document.getElementById('fts-btn');
 const normalize = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 function escapeHtml(value) {
@@ -101,12 +103,15 @@ fetch('./data/relatorios_ocr.json').then(r=>r.ok?r.json():null).catch(_=>null).t
   const comResgate = d.relatorios.filter(r=>(r.dados?.trabalhadores_resgatados||0) > 0).length;
   const anosVal = d.relatorios.filter(r=>r.ano).map(r=>r.ano);
   const updateDate = d.extracted_at || d.processed_at;
+  const failed = d.relatorios.filter(r=>r.status_processamento==='falha'||r.erro).length;
+  const withSummary = d.relatorios.filter(r=>r.dados && Object.keys(r.dados).length).length;
   document.getElementById('meta').innerHTML = `
     <span><strong>Total:</strong> ${d.relatorios.length} relatórios</span>
     <span><strong>Período:</strong> ${Math.min(...anosVal)}–${Math.max(...anosVal)}</span>
     <span>Texto pesquisável em ${withText} de ${d.relatorios.length} relatórios. A extração pode ser parcial.</span>
+    <span>Resumos disponíveis: ${withSummary}. Falhas de extração: ${failed}.</span>
     ${comResgate ? `<span>Resgates identificados pela IA: ${somaResgatados.toLocaleString('pt-BR')} em ${comResgate} relatórios. Não é o total oficial.</span>` : ''}
-    ${updateDate ? `<span><strong>Processamento:</strong> ${new Date(updateDate).toLocaleDateString('pt-BR')}</span>` : ''}
+    ${updateDate ? `<span><strong>Consulta à fonte:</strong> ${new Date(updateDate).toLocaleDateString('pt-BR')}</span>` : ''}
   `;
   const anos = [...new Set(d.relatorios.map(r=>r.ano).filter(Boolean))].sort((a,b)=>b-a);
   const ufs = [...new Set(d.relatorios.flatMap(r=>r.ufs||[]))].sort();
@@ -159,10 +164,11 @@ function render() {
     return true;
   });
 
-  document.getElementById('count').textContent = filtered.length + ' de ' + DATA.relatorios.length + ' relatórios neste recorte.';
+  document.getElementById('count').textContent = filtered.length + ' de ' + DATA.relatorios.length + ' relatórios neste recorte. Exibindo ' + Math.min(visibleLimit, filtered.length) + '.';
+  document.getElementById('more').hidden = filtered.length <= visibleLimit;
   // Agrupa por ano
   const byYear = {};
-  filtered.forEach(r => { const a = r.ano || 'sem ano'; (byYear[a] = byYear[a] || []).push(r); });
+  filtered.slice(0,visibleLimit).forEach(r => { const a = r.ano || 'sem ano'; (byYear[a] = byYear[a] || []).push(r); });
   const anos = Object.keys(byYear).sort((a,b) => String(b).localeCompare(String(a)));
 
   if (filtered.length === 0) {
@@ -172,7 +178,7 @@ function render() {
 
   document.getElementById('anos').innerHTML = anos.map(ano => `
     <div class="year-block">
-      <h3>${escapeHtml(ano)} <span style="font-size:0.6em;color:#888;font-weight:400;">${byYear[ano].length} operações</span></h3>
+      <h3>${escapeHtml(ano)} <span style="font-size:0.6em;color:#888;font-weight:400;">${byYear[ano].length} exibidos</span></h3>
       <div class="grid">${byYear[ano].map(r => {
         const d = r.dados || {};
         return `
@@ -180,7 +186,7 @@ function render() {
           <div class="card-meta">
             ${r.op_num ? `<span class="pill">Op. ${escapeHtml(String(r.op_num).padStart(2,'0'))}</span>` : ''}
             ${(r.ufs||[]).map(u=>`<span class="uf-tag">${escapeHtml(u)}</span>`).join('')}
-            ${resgatadosPill(d)}
+            ${r.dados ? resgatadosPill(d) : r.status_processamento==='texto_disponivel' ? '<span class="pill">Texto pesquisável</span>' : r.erro ? '<span class="pill">Extração pendente de revisão</span>' : '<span class="pill">PDF indexado</span>'}
           </div>
           <h4>${escapeHtml(d.empresa || r.titulo.replace(/^Op[\.\s\-]+\d+[\s\-]+de[\s\-]+\d{4}[\s\-]*/, '').trim() || r.titulo)}</h4>
           ${d.cnpj_cpf ? `<div style="font-size:0.78em;color:#666"><code>${escapeHtml(d.cnpj_cpf)}</code> · ${tipoPessoa(d.cnpj_cpf)} · ${escapeHtml(d.municipio || '?')}</div>` : ''}
@@ -196,10 +202,12 @@ function render() {
   `).join('');
 }
 
-['q','ano','uf'].forEach(id => document.getElementById(id).addEventListener('input', render));
+['q','ano','uf'].forEach(id => document.getElementById(id).addEventListener('input', () => { visibleLimit=100; render(); }));
+document.getElementById('more').addEventListener('click',()=>{ visibleLimit+=100; render(); });
 
 // A busca local usa o OCR já baixado e respeita os mesmos filtros.
 ocrBtn.addEventListener('click', () => {
+  visibleLimit=100;
   const active = ocrBtn.getAttribute('aria-pressed') !== 'true';
   ocrBtn.setAttribute('aria-pressed', String(active));
   ocrBtn.textContent = active ? '✓ Texto dos PDFs incluído' : 'Incluir texto dos PDFs';
