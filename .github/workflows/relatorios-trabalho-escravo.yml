@@ -2,12 +2,16 @@ name: Relatórios Trabalho Escravo (MTE)
 
 on:
   schedule:
-    # Dia 1 do mês às 14h UTC
-    - cron: "0 14 1 * *"
+    # Inventário no primeiro dia do mês; até 30 PDFs/dia.
+    - cron: "0 14 * * *"
   workflow_dispatch: {}
 
 permissions:
   contents: write
+
+concurrency:
+  group: relatorios-te-local
+  cancel-in-progress: false
 
 jobs:
   scrape-and-process:
@@ -25,12 +29,19 @@ jobs:
           sudo apt-get install -y poppler-utils tesseract-ocr tesseract-ocr-por
 
       - name: Scrape lista de relatórios
-        run: python scripts/scrape_relatorios_te.py
+        run: |
+          if [ "${{ github.event_name }}" = workflow_dispatch ] || [ "$(date -u +%d)" = "01" ]; then
+            python scripts/scrape_relatorios_te.py
+          fi
 
       - name: Extrai texto localmente (lote limitado, sem IA/D1)
         run: |
           # Preserva resumos anteriores, até 30 documentos por execução
-          LIMIT=30 python scripts/processa_te_pdfs.py
+          if [ "$(wc -c < relatorios-trabalho-escravo/data/relatorios_ocr.json)" -lt 20000000 ]; then
+            LIMIT=30 python scripts/processa_te_pdfs.py
+          else
+            echo "Limite conservador de tamanho; aguarda divisão de arquivo."
+          fi
         timeout-minutes: 120
 
       - name: Commit + push se mudou
@@ -57,6 +68,8 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           if [ -z "$TELEGRAM_BOT_TOKEN" ]; then exit 0; fi
+          # Preserve periodicidade mensal, sem criar notificações diárias.
+          if [ "${{ github.event_name }}" = schedule ] && [ "$(date -u +%d)" != "01" ]; then exit 0; fi
           python - <<'PY'
           import json, os, urllib.parse, urllib.request
           from pathlib import Path
