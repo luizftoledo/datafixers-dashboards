@@ -116,22 +116,23 @@ def dispatch(payload):
     )
 
 
-def delta_sql(changed, existing):
+def delta_sql(changed, existing, columns):
     """Update only these rows and their FTS entries in the same D1 import."""
     from upsert_lulometro_to_d1 import esc, build_upsert_sql
+    fields = ",".join(columns)
     lines = []
     for row in changed:
         rid = esc(row["id"])
         if row["id"] in existing:
             lines.append(
-                "INSERT INTO lulometro_fts(lulometro_fts,rowid,title,description,text) "
-                "SELECT 'delete',rowid,title,description,text FROM lulometro_records "
+                f"INSERT INTO lulometro_fts(lulometro_fts,rowid,{fields}) "
+                f"SELECT 'delete',rowid,{fields} FROM lulometro_records "
                 f"WHERE id={rid};"
             )
         lines.append(build_upsert_sql([row]))
         lines.append(
-            "INSERT INTO lulometro_fts(rowid,title,description,text) "
-            "SELECT rowid,title,description,text FROM lulometro_records "
+            f"INSERT INTO lulometro_fts(rowid,{fields}) "
+            f"SELECT rowid,{fields} FROM lulometro_records "
             f"WHERE id={rid};"
         )
     return "\n".join(lines)
@@ -164,7 +165,14 @@ def receive(payload):
             or any(r.get("type") == "trigger" and "lulometro_fts" in str(r.get("sql", "")).lower()
                    for r in entries)):
         raise RuntimeError("Unexpected FTS schema; no changes made.")
-    sql = delta_sql(changed, existing)
+    raw_columns = wrangler_exec("PRAGMA table_info(lulometro_fts)")
+    columns = [row.get("name") for part in raw_columns for row in part.get("results", [])]
+    if (not {"title", "text"}.issubset(columns)
+            or not all(c in FIELDS for c in columns)
+            or len(columns) != len(set(columns))):
+        raise RuntimeError("Unexpected FTS columns; no changes made.")
+    print("Verified production FTS columns:", ", ".join(columns))
+    sql = delta_sql(changed, existing, columns)
     with tempfile.NamedTemporaryFile("w", suffix=".sql", encoding="utf-8") as tmp:
         tmp.write(sql)
         tmp.flush()

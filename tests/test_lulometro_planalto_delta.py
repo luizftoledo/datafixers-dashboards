@@ -68,7 +68,7 @@ class DeltaTest(unittest.TestCase):
             m.receive(m.pack([a, b]))
             self.assertEqual(self.hits("alpha"), 1)
             self.assertEqual(self.hits("unrelated"), 1)
-            self.assertEqual(len(self.calls), 3)
+            self.assertEqual(len(self.calls), 4)
             self.assertIn("WHERE id IN", self.calls[0][0])
             self.assertTrue(self.calls[-1][1])
             self.calls.clear()
@@ -80,7 +80,18 @@ class DeltaTest(unittest.TestCase):
             self.assertEqual(self.hits("changed"), 1)
             self.assertEqual(self.hits("unrelated"), 1)
             self.assertEqual(self.conn.execute("select count(*) from lulometro_records").fetchone()[0], 2)
-            self.assertEqual(len(self.calls), 3)
+            self.assertEqual(len(self.calls), 4)
+
+    def test_existing_fts_variant_without_description(self):
+        self.conn.execute("DROP TABLE lulometro_fts")
+        self.conn.execute("CREATE VIRTUAL TABLE lulometro_fts USING fts5(title,president,text,content='lulometro_records',content_rowid='rowid')")
+        r = record("variant")
+        with patch.object(d1, "wrangler_exec", self.fake_wrangler):
+            m.receive(m.pack([r]))
+            self.assertEqual(self.hits("alpha"), 1)
+            m.receive(m.pack([{**r, "text": "new speech " * 30, "updated_at": "new"}]))
+            self.assertEqual(self.hits("alpha"), 0)
+            self.assertEqual(self.hits("new"), 1)
 
     def test_unexpected_schema_refuses_before_write(self):
         self.conn.execute("DROP TABLE lulometro_fts")
