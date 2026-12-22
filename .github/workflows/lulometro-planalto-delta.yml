@@ -1,0 +1,39 @@
+name: Sync official Planalto speeches (bounded delta)
+on:
+  workflow_dispatch:
+    inputs:
+      payload:
+        description: Gzip/base64 record delta from local Planalto collector
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: lulometro-d1-write
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Install Wrangler
+        run: npm install -g wrangler@4
+      - name: Validate and sync official records
+        env:
+          PLANALTO_PAYLOAD: ${{ inputs.payload }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/sync_lulometro_planalto_delta.py receive
