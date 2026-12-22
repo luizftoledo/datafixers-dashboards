@@ -81,23 +81,20 @@ async function aggregateCache(req: Request, build: () => Promise<Response>): Pro
 }
 
 export default {
-  async scheduled(event: ScheduledEvent, env: Env, ctx: ExecutionContext) {
-    // Cron 06:00 UTC = scrape + check watchlist; cron 11:00 UTC = digest
-    const hour = new Date(event.scheduledTime).getUTCHours();
-    if (hour === 11) {
-      ctx.waitUntil(sendDigest(env));
-    } else {
-      ctx.waitUntil((async () => {
-        await runUpdate(env, 'cron');
-        await checkWatchlist(env);
-      })());
-    }
-  },
+  // Ibama data and scheduled research now live only on the local computer.
+  async scheduled() {},
 
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
     const path = url.pathname;
     if (req.method === 'OPTIONS') return new Response(null, { headers: CORS });
+
+    // Retired public Ibama API, while retaining shared Lulômetro and work reports.
+    if (path === '/') return Response.json({ endpoints: ['/api/lul/stats', '/api/lul/busca', '/api/te/busca', '/api/te/doc'] }, {headers: CORS});
+    if (!path.startsWith('/api/lul/') && !path.startsWith('/api/te/')) {
+      return Response.json({ erro: 'Consulta pública do Ibama desativada.' }, { status: 410, headers: {...CORS, 'cache-control': 'no-store'} });
+    }
+
 
     try {
       // Atualização pesada ocorre no GitHub Actions: o ZIP oficial é grande
