@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:52:52.075289+00:00",
-  "snapshot_date": "2026-12-22",
+  "generated_at": "2026-12-23T19:32:21.371386+00:00",
+  "snapshot_date": "2026-12-23",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 32929623305.2,
     "total_pago": 43680682446.43
   },
-  "run_date": "2026-12-22",
+  "run_date": "2026-12-23",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1051,7 +1051,7 @@
       "available": true,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
       "last_update": "",
-      "base_siafi_date": "21/12/2026",
+      "base_siafi_date": "22/12/2026",
       "filters": {
         "year": 2026,
         "rp": [
@@ -1063,9 +1063,9 @@
       "totals": {
         "dotacao_inicial_emenda": 49689024395.0,
         "dotacao_atual_emenda": 49836833087.0,
-        "empenhado": 44492250169.0,
-        "liquidado": 33782431778.0,
-        "pago": 32967820710.0
+        "empenhado": 44745285695.0,
+        "liquidado": 33839810532.0,
+        "pago": 33308004547.0
       },
       "per_rp": [
         {
@@ -1074,9 +1074,9 @@
           "totals": {
             "dotacao_inicial_emenda": 26560925142.0,
             "dotacao_atual_emenda": 26560925142.0,
-            "empenhado": 25501542428.0,
-            "liquidado": 22358490390.0,
-            "pago": 21920887342.0
+            "empenhado": 25591418048.0,
+            "liquidado": 22382791775.0,
+            "pago": 22199145716.0
           },
           "error": ""
         },
@@ -1086,9 +1086,9 @@
           "totals": {
             "dotacao_inicial_emenda": 11096182586.0,
             "dotacao_atual_emenda": 11183742551.0,
-            "empenhado": 8073787307.0,
-            "liquidado": 5392183817.0,
-            "pago": 5130223104.0
+            "empenhado": 8166214811.0,
+            "liquidado": 5393374361.0,
+            "pago": 5166108407.0
           },
           "error": ""
         },
@@ -1098,9 +1098,9 @@
           "totals": {
             "dotacao_inicial_emenda": 12031916667.0,
             "dotacao_atual_emenda": 12092165394.0,
-            "empenhado": 10916920434.0,
-            "liquidado": 6031757571.0,
-            "pago": 5916710264.0
+            "empenhado": 10987652836.0,
+            "liquidado": 6063644396.0,
+            "pago": 5942750424.0
           },
           "error": ""
         }
@@ -1110,7 +1110,7 @@
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "21/12/2026",
+      "base_siafi_date": "22/12/2026",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -6972,6 +6972,17 @@
       "previous_snapshot_date": "2026-12-21",
       "interval_days": 1,
       "source_changed": false
+    },
+    {
+      "date": "2026-12-23",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 346481016924.39,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-22",
+      "interval_days": 1,
+      "source_changed": false
     }
   ],
   "siop_daily_history": [
@@ -9664,7 +9675,17 @@
       "empenhado": 44492250169.0,
       "liquidado": 33782431778.0,
       "pago": 32967820710.0
+    },
+    {
+      "date": "2026-12-23",
+      "last_update": "",
+      "base_siafi_date": "22/12/2026",
+      "dotacao_inicial_emenda": 49689024395.0,
+      "dotacao_atual_emenda": 49836833087.0,
+      "empenhado": 44745285695.0,
+      "liquidado": 33839810532.0,
+      "pago": 33308004547.0
     }
   ],
-  "updated_at": "2026-12-22T19:52:52.075289+00:00"
+  "updated_at": "2026-12-23T19:32:21.371386+00:00"
 }
