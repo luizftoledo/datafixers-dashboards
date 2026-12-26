@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-25T19:29:39.873266+00:00",
+  "generated_at": "2026-12-26T18:26:41.711512+00:00",
   "counts": {
-    "items": 93,
-    "domains": 24,
+    "items": 61,
+    "domains": 22,
     "categories": {
-      "reportagem_autoral": 65,
+      "reportagem_autoral": 38,
       "republicacao": 0,
       "eco_repercussao": 1,
-      "citacao_fonte": 2,
-      "mencao": 7,
+      "citacao_fonte": 0,
+      "mencao": 4,
       "entrevista": 1,
       "palestra_curso": 0,
       "perfil_bio": 17
@@ -20,7 +20,7 @@
     }
   },
   "date_range": {
-    "min": "2019-09-16",
+    "min": "2020-06-26",
     "max": "2026-12-11"
   },
   "methodology": {
@@ -36,32 +36,31 @@
         "known_external_sources": 47
       },
       "searches": {
-        "google-news-rss:\"Luiz Fernando Toledo\"": 40,
+        "google-news-rss:\"Luiz Fernando Toledo\"": 0,
         "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 1,
         "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 4,
         "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 17
       }
     },
     "enrich": {
-      "fetched": 67,
-      "reused": 31,
-      "kept": 93,
-      "dropped": 5,
+      "fetched": 42,
+      "reused": 23,
+      "kept": 61,
+      "dropped": 4,
       "categories": {
         "perfil_bio": 17,
-        "reportagem_autoral": 65,
-        "mencao": 7,
+        "reportagem_autoral": 38,
+        "mencao": 4,
         "entrevista": 1,
-        "citacao_fonte": 2,
         "eco_repercussao": 1
       },
       "domains": {
-        "bbc.com": 61,
+        "bbc.com": 35,
         "intercept.com.br": 1,
         "piaui.folha.uol.com.br": 1,
         "apublica.org": 3,
         "ojoioeotrigo.com.br": 1,
-        "estadao.com.br": 2,
+        "estadao.com.br": 3,
         "g1.globo.com": 1,
         "escavador.com": 1,
         "icfj.org": 1,
@@ -75,11 +74,9 @@
         "talks.ox.ac.uk": 1,
         "cima.ned.org": 1,
         "scielo.br": 1,
-        "abraji.org.br": 3,
-        "sbtnews.sbt.com.br": 1,
-        "fiquemsabendo.com.br": 1,
-        "piaui.uol.com.br": 3,
-        "cnnbrasil.com.br": 3
+        "abraji.org.br": 1,
+        "piaui.uol.com.br": 1,
+        "cnnbrasil.com.br": 2
       },
       "errors": [
         {
