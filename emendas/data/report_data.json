@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T19:16:15.096810+00:00",
-  "snapshot_date": "2026-12-25",
+  "generated_at": "2026-12-26T17:59:50.557728+00:00",
+  "snapshot_date": "2026-12-26",
   "source": {
     "label": "Portal da Transparência (CGU) - Emendas Parlamentares",
     "requested_url": "https://portaldatransparencia.gov.br/download-de-dados/emendas-parlamentares/UNICO",
@@ -1021,7 +1021,7 @@
     "total_liquidado": 32929623305.2,
     "total_pago": 43680682446.43
   },
-  "run_date": "2026-12-25",
+  "run_date": "2026-12-26",
   "parallel_monitor": {
     "year": 2026,
     "execucao_ano_corrente": {
@@ -1105,12 +1105,13 @@
           "error": ""
         }
       ],
-      "error": ""
+      "error": "HTTPConnectionPool(host='localhost', port=48171): Read timed out. (read timeout=120)",
+      "fallback_from_previous": true
     },
     "siop_details": {
       "available": false,
       "source_url": "https://www1.siop.planejamento.gov.br/QvAJAXZfc/opendoc.htm?document=IAS%2FExecucao_Orcamentaria.qvw&host=QVS%40pqlk04&anonymous=true",
-      "base_siafi_date": "24/12/2026",
+      "base_siafi_date": "",
       "rows_count": 0,
       "error": "Varredura detalhada não executada na rotina diária; use EMENDAS_SIOP_DETAILS=1."
     },
@@ -3739,7 +3740,7 @@
         },
         {
           "author": "FERNANDO COELHO FILHO",
-          "party": "UNIÃO",
+          "party": "Nao identificado",
           "empenhado": 3744630.85
         },
         {
@@ -3749,17 +3750,17 @@
         },
         {
           "author": "TEREZA CRISTINA",
-          "party": "PP",
+          "party": "Nao identificado",
           "empenhado": 2552308.77
         },
         {
           "author": "DANIELLA RIBEIRO",
-          "party": "PP",
+          "party": "Nao identificado",
           "empenhado": 2199000.0
         },
         {
           "author": "JANDIRA FEGHALI",
-          "party": "PCdoB",
+          "party": "Nao identificado",
           "empenhado": 1861880.0
         },
         {
@@ -3774,12 +3775,12 @@
         },
         {
           "author": "DUDA SALABERT",
-          "party": "PSOL",
+          "party": "Nao identificado",
           "empenhado": 1703900.16
         },
         {
           "author": "LUIZ PHILIPPE DE ORLEANS E BRAGANCA",
-          "party": "PL",
+          "party": "Nao identificado",
           "empenhado": 1493570.7
         },
         {
@@ -3794,12 +3795,12 @@
         },
         {
           "author": "DAMARES ALVES",
-          "party": "REPUBLICANOS",
+          "party": "Nao identificado",
           "empenhado": 1337362.95
         },
         {
           "author": "EDUARDO GIRAO",
-          "party": "NOVO",
+          "party": "Nao identificado",
           "empenhado": 1250000.0
         }
       ],
@@ -4400,8 +4401,8 @@
       }
     },
     "party_lookup": {
-      "camara_mapeados": 513,
-      "senado_mapeados": 81
+      "camara_mapeados": 0,
+      "senado_mapeados": 0
     }
   },
   "daily_history": [
@@ -7003,6 +7004,17 @@
       "autores_com_aumento": 0,
       "destinos_com_aumento": 0,
       "previous_snapshot_date": "2026-12-24",
+      "interval_days": 1,
+      "source_changed": false
+    },
+    {
+      "date": "2026-12-26",
+      "delta_positivo": 0.0,
+      "delta_liquido": 0.0,
+      "total_empenhado_atual": 346481016924.39,
+      "autores_com_aumento": 0,
+      "destinos_com_aumento": 0,
+      "previous_snapshot_date": "2026-12-25",
       "interval_days": 1,
       "source_changed": false
     }
@@ -9727,7 +9739,17 @@
       "empenhado": 45413220707.0,
       "liquidado": 34006908893.0,
       "pago": 33428307963.0
+    },
+    {
+      "date": "2026-12-26",
+      "last_update": "",
+      "base_siafi_date": "24/12/2026",
+      "dotacao_inicial_emenda": 49689024395.0,
+      "dotacao_atual_emenda": 49836833087.0,
+      "empenhado": 45413220707.0,
+      "liquidado": 34006908893.0,
+      "pago": 33428307963.0
     }
   ],
-  "updated_at": "2026-12-25T19:16:15.096810+00:00"
+  "updated_at": "2026-12-26T17:59:50.557728+00:00"
 }
