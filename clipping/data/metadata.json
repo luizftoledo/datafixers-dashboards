@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-29T20:59:50.117804+00:00",
+  "generated_at": "2026-12-30T20:28:41.381277+00:00",
   "counts": {
-    "items": 93,
-    "domains": 25,
+    "items": 95,
+    "domains": 24,
     "categories": {
-      "reportagem_autoral": 64,
-      "republicacao": 1,
+      "reportagem_autoral": 66,
+      "republicacao": 0,
       "eco_repercussao": 1,
       "citacao_fonte": 2,
-      "mencao": 7,
+      "mencao": 8,
       "entrevista": 1,
       "palestra_curso": 0,
       "perfil_bio": 17
@@ -16,7 +16,7 @@
     "recent": {
       "last_1_day": 0,
       "last_7_days": 0,
-      "last_30_days": 3
+      "last_30_days": 2
     }
   },
   "date_range": {
@@ -33,36 +33,35 @@
   "sources": {
     "discovery": {
       "seeds": {
-        "known_external_sources": 46
+        "known_external_sources": 47
       },
       "searches": {
         "google-news-rss:\"Luiz Fernando Toledo\"": 40,
-        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 1,
+        "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 2,
         "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 4,
-        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 17
+        "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 19
       }
     },
     "enrich": {
-      "fetched": 74,
-      "reused": 24,
-      "kept": 93,
+      "fetched": 68,
+      "reused": 32,
+      "kept": 95,
       "dropped": 5,
       "categories": {
         "perfil_bio": 17,
-        "reportagem_autoral": 64,
-        "mencao": 7,
+        "reportagem_autoral": 66,
+        "mencao": 8,
         "entrevista": 1,
-        "republicacao": 1,
         "citacao_fonte": 2,
         "eco_repercussao": 1
       },
       "domains": {
-        "bbc.com": 58,
+        "bbc.com": 59,
         "intercept.com.br": 1,
         "piaui.folha.uol.com.br": 1,
         "apublica.org": 3,
         "ojoioeotrigo.com.br": 1,
-        "estadao.com.br": 3,
+        "estadao.com.br": 5,
         "g1.globo.com": 1,
         "escavador.com": 1,
         "icfj.org": 1,
@@ -76,7 +75,6 @@
         "talks.ox.ac.uk": 1,
         "cima.ned.org": 1,
         "scielo.br": 1,
-        "agazeta.com.br": 1,
         "abraji.org.br": 3,
         "sbtnews.sbt.com.br": 1,
         "fiquemsabendo.com.br": 1,
