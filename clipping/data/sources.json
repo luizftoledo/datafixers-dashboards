@@ -7,29 +7,28 @@
       "google-news-rss:\"Luiz Fernando Toledo\"": 40,
       "google-news-rss:\"Luiz Fernando Toledo Antunes\"": 2,
       "google-news-rss:\"segundo reportagem\" \"Luiz Fernando Toledo\"": 5,
-      "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 19
+      "google-news-rss:\"levantamento\" \"Luiz Fernando Toledo\"": 0
     }
   },
   "enrich": {
-    "fetched": 66,
-    "reused": 35,
-    "kept": 95,
-    "dropped": 6,
+    "fetched": 61,
+    "reused": 28,
+    "kept": 81,
+    "dropped": 8,
     "categories": {
       "perfil_bio": 17,
-      "reportagem_autoral": 66,
-      "mencao": 8,
+      "reportagem_autoral": 55,
+      "mencao": 6,
       "entrevista": 1,
-      "citacao_fonte": 2,
-      "eco_repercussao": 1
+      "citacao_fonte": 2
     },
     "domains": {
-      "bbc.com": 59,
+      "bbc.com": 51,
       "intercept.com.br": 1,
       "piaui.folha.uol.com.br": 1,
       "apublica.org": 3,
       "ojoioeotrigo.com.br": 1,
-      "estadao.com.br": 5,
+      "estadao.com.br": 3,
       "g1.globo.com": 1,
       "escavador.com": 1,
       "icfj.org": 1,
@@ -43,11 +42,10 @@
       "talks.ox.ac.uk": 1,
       "cima.ned.org": 1,
       "scielo.br": 1,
-      "abraji.org.br": 3,
-      "fiquemsabendo.com.br": 1,
+      "abraji.org.br": 2,
       "sbtnews.sbt.com.br": 1,
-      "piaui.uol.com.br": 4,
-      "cnnbrasil.com.br": 3
+      "fiquemsabendo.com.br": 1,
+      "piaui.uol.com.br": 4
     },
     "errors": [
       {
